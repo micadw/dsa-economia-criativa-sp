@@ -1,0 +1,4097 @@
+regiao,subprefeitura,grupo,ano,medida,valor
+Centro,Sé,ampliada,2010,aberturas,603
+Centro,Sé,ampliada,2010,ativos,5466
+Centro,Sé,ampliada,2011,aberturas,662
+Centro,Sé,ampliada,2011,ativos,5986
+Centro,Sé,ampliada,2012,aberturas,597
+Centro,Sé,ampliada,2012,ativos,6405
+Centro,Sé,ampliada,2013,aberturas,505
+Centro,Sé,ampliada,2013,ativos,6731
+Centro,Sé,ampliada,2014,aberturas,474
+Centro,Sé,ampliada,2014,ativos,6989
+Centro,Sé,ampliada,2015,aberturas,489
+Centro,Sé,ampliada,2015,ativos,6509
+Centro,Sé,ampliada,2016,aberturas,592
+Centro,Sé,ampliada,2016,ativos,6789
+Centro,Sé,ampliada,2017,aberturas,559
+Centro,Sé,ampliada,2017,ativos,7010
+Centro,Sé,ampliada,2018,aberturas,658
+Centro,Sé,ampliada,2018,ativos,5627
+Centro,Sé,ampliada,2019,aberturas,771
+Centro,Sé,ampliada,2019,ativos,5828
+Centro,Sé,ampliada,2020,aberturas,744
+Centro,Sé,ampliada,2020,ativos,6092
+Centro,Sé,ampliada,2021,aberturas,924
+Centro,Sé,ampliada,2021,ativos,5461
+Centro,Sé,ampliada,2022,aberturas,840
+Centro,Sé,ampliada,2022,ativos,5523
+Centro,Sé,ampliada,2023,aberturas,872
+Centro,Sé,ampliada,2023,ativos,5562
+Centro,Sé,ampliada,2024,aberturas,1085
+Centro,Sé,ampliada,2024,ativos,5703
+Centro,Sé,ampliada,2025,aberturas,922
+Centro,Sé,ampliada,2025,ativos,6094
+Centro,Sé,criativa,2010,aberturas,599
+Centro,Sé,criativa,2010,ativos,6927
+Centro,Sé,criativa,2011,aberturas,761
+Centro,Sé,criativa,2011,ativos,7474
+Centro,Sé,criativa,2012,aberturas,711
+Centro,Sé,criativa,2012,ativos,7943
+Centro,Sé,criativa,2013,aberturas,704
+Centro,Sé,criativa,2013,ativos,8365
+Centro,Sé,criativa,2014,aberturas,714
+Centro,Sé,criativa,2014,ativos,8768
+Centro,Sé,criativa,2015,aberturas,644
+Centro,Sé,criativa,2015,ativos,8437
+Centro,Sé,criativa,2016,aberturas,692
+Centro,Sé,criativa,2016,ativos,8703
+Centro,Sé,criativa,2017,aberturas,715
+Centro,Sé,criativa,2017,ativos,8940
+Centro,Sé,criativa,2018,aberturas,874
+Centro,Sé,criativa,2018,ativos,7734
+Centro,Sé,criativa,2019,aberturas,919
+Centro,Sé,criativa,2019,ativos,7884
+Centro,Sé,criativa,2020,aberturas,788
+Centro,Sé,criativa,2020,ativos,8125
+Centro,Sé,criativa,2021,aberturas,1248
+Centro,Sé,criativa,2021,ativos,8032
+Centro,Sé,criativa,2022,aberturas,1221
+Centro,Sé,criativa,2022,ativos,8377
+Centro,Sé,criativa,2023,aberturas,1094
+Centro,Sé,criativa,2023,ativos,8539
+Centro,Sé,criativa,2024,aberturas,1394
+Centro,Sé,criativa,2024,ativos,8931
+Centro,Sé,criativa,2025,aberturas,1640
+Centro,Sé,criativa,2025,ativos,9766
+Centro,Sé,nucleo,2010,aberturas,562
+Centro,Sé,nucleo,2010,ativos,4572
+Centro,Sé,nucleo,2011,aberturas,773
+Centro,Sé,nucleo,2011,ativos,5260
+Centro,Sé,nucleo,2012,aberturas,943
+Centro,Sé,nucleo,2012,ativos,6095
+Centro,Sé,nucleo,2013,aberturas,1051
+Centro,Sé,nucleo,2013,ativos,6977
+Centro,Sé,nucleo,2014,aberturas,1107
+Centro,Sé,nucleo,2014,ativos,7846
+Centro,Sé,nucleo,2015,aberturas,1161
+Centro,Sé,nucleo,2015,ativos,8352
+Centro,Sé,nucleo,2016,aberturas,1266
+Centro,Sé,nucleo,2016,ativos,9197
+Centro,Sé,nucleo,2017,aberturas,1169
+Centro,Sé,nucleo,2017,ativos,9904
+Centro,Sé,nucleo,2018,aberturas,1513
+Centro,Sé,nucleo,2018,ativos,9785
+Centro,Sé,nucleo,2019,aberturas,1662
+Centro,Sé,nucleo,2019,ativos,10792
+Centro,Sé,nucleo,2020,aberturas,1321
+Centro,Sé,nucleo,2020,ativos,11528
+Centro,Sé,nucleo,2021,aberturas,1965
+Centro,Sé,nucleo,2021,ativos,12236
+Centro,Sé,nucleo,2022,aberturas,1952
+Centro,Sé,nucleo,2022,ativos,13226
+Centro,Sé,nucleo,2023,aberturas,1896
+Centro,Sé,nucleo,2023,ativos,13963
+Centro,Sé,nucleo,2024,aberturas,2101
+Centro,Sé,nucleo,2024,ativos,14678
+Centro,Sé,nucleo,2025,aberturas,2217
+Centro,Sé,nucleo,2025,ativos,15707
+Centro,Sé,total,2010,aberturas,10563
+Centro,Sé,total,2010,ativos,122549
+Centro,Sé,total,2011,aberturas,13841
+Centro,Sé,total,2011,ativos,133406
+Centro,Sé,total,2012,aberturas,12700
+Centro,Sé,total,2012,ativos,142865
+Centro,Sé,total,2013,aberturas,12339
+Centro,Sé,total,2013,ativos,151316
+Centro,Sé,total,2014,aberturas,12892
+Centro,Sé,total,2014,ativos,159504
+Centro,Sé,total,2015,aberturas,13523
+Centro,Sé,total,2015,ativos,155206
+Centro,Sé,total,2016,aberturas,14408
+Centro,Sé,total,2016,ativos,162659
+Centro,Sé,total,2017,aberturas,15550
+Centro,Sé,total,2017,ativos,170870
+Centro,Sé,total,2018,aberturas,18621
+Centro,Sé,total,2018,ativos,149357
+Centro,Sé,total,2019,aberturas,21073
+Centro,Sé,total,2019,ativos,158163
+Centro,Sé,total,2020,aberturas,18789
+Centro,Sé,total,2020,ativos,166785
+Centro,Sé,total,2021,aberturas,24970
+Centro,Sé,total,2021,ativos,165045
+Centro,Sé,total,2022,aberturas,25020
+Centro,Sé,total,2022,ativos,171720
+Centro,Sé,total,2023,aberturas,26277
+Centro,Sé,total,2023,ativos,177941
+Centro,Sé,total,2024,aberturas,33884
+Centro,Sé,total,2024,ativos,188012
+Centro,Sé,total,2025,aberturas,33922
+Centro,Sé,total,2025,ativos,204018
+Leste,Aricanduva/Formosa/Carrão,ampliada,2010,aberturas,70
+Leste,Aricanduva/Formosa/Carrão,ampliada,2010,ativos,981
+Leste,Aricanduva/Formosa/Carrão,ampliada,2011,aberturas,98
+Leste,Aricanduva/Formosa/Carrão,ampliada,2011,ativos,1055
+Leste,Aricanduva/Formosa/Carrão,ampliada,2012,aberturas,91
+Leste,Aricanduva/Formosa/Carrão,ampliada,2012,ativos,1117
+Leste,Aricanduva/Formosa/Carrão,ampliada,2013,aberturas,101
+Leste,Aricanduva/Formosa/Carrão,ampliada,2013,ativos,1191
+Leste,Aricanduva/Formosa/Carrão,ampliada,2014,aberturas,72
+Leste,Aricanduva/Formosa/Carrão,ampliada,2014,ativos,1224
+Leste,Aricanduva/Formosa/Carrão,ampliada,2015,aberturas,96
+Leste,Aricanduva/Formosa/Carrão,ampliada,2015,ativos,1191
+Leste,Aricanduva/Formosa/Carrão,ampliada,2016,aberturas,95
+Leste,Aricanduva/Formosa/Carrão,ampliada,2016,ativos,1215
+Leste,Aricanduva/Formosa/Carrão,ampliada,2017,aberturas,88
+Leste,Aricanduva/Formosa/Carrão,ampliada,2017,ativos,1243
+Leste,Aricanduva/Formosa/Carrão,ampliada,2018,aberturas,126
+Leste,Aricanduva/Formosa/Carrão,ampliada,2018,ativos,1041
+Leste,Aricanduva/Formosa/Carrão,ampliada,2019,aberturas,135
+Leste,Aricanduva/Formosa/Carrão,ampliada,2019,ativos,1083
+Leste,Aricanduva/Formosa/Carrão,ampliada,2020,aberturas,140
+Leste,Aricanduva/Formosa/Carrão,ampliada,2020,ativos,1135
+Leste,Aricanduva/Formosa/Carrão,ampliada,2021,aberturas,172
+Leste,Aricanduva/Formosa/Carrão,ampliada,2021,ativos,1097
+Leste,Aricanduva/Formosa/Carrão,ampliada,2022,aberturas,165
+Leste,Aricanduva/Formosa/Carrão,ampliada,2022,ativos,1131
+Leste,Aricanduva/Formosa/Carrão,ampliada,2023,aberturas,135
+Leste,Aricanduva/Formosa/Carrão,ampliada,2023,ativos,1122
+Leste,Aricanduva/Formosa/Carrão,ampliada,2024,aberturas,175
+Leste,Aricanduva/Formosa/Carrão,ampliada,2024,ativos,1122
+Leste,Aricanduva/Formosa/Carrão,ampliada,2025,aberturas,143
+Leste,Aricanduva/Formosa/Carrão,ampliada,2025,ativos,1141
+Leste,Aricanduva/Formosa/Carrão,criativa,2010,aberturas,96
+Leste,Aricanduva/Formosa/Carrão,criativa,2010,ativos,1198
+Leste,Aricanduva/Formosa/Carrão,criativa,2011,aberturas,129
+Leste,Aricanduva/Formosa/Carrão,criativa,2011,ativos,1284
+Leste,Aricanduva/Formosa/Carrão,criativa,2012,aberturas,112
+Leste,Aricanduva/Formosa/Carrão,criativa,2012,ativos,1352
+Leste,Aricanduva/Formosa/Carrão,criativa,2013,aberturas,101
+Leste,Aricanduva/Formosa/Carrão,criativa,2013,ativos,1409
+Leste,Aricanduva/Formosa/Carrão,criativa,2014,aberturas,129
+Leste,Aricanduva/Formosa/Carrão,criativa,2014,ativos,1495
+Leste,Aricanduva/Formosa/Carrão,criativa,2015,aberturas,117
+Leste,Aricanduva/Formosa/Carrão,criativa,2015,ativos,1453
+Leste,Aricanduva/Formosa/Carrão,criativa,2016,aberturas,104
+Leste,Aricanduva/Formosa/Carrão,criativa,2016,ativos,1477
+Leste,Aricanduva/Formosa/Carrão,criativa,2017,aberturas,126
+Leste,Aricanduva/Formosa/Carrão,criativa,2017,ativos,1513
+Leste,Aricanduva/Formosa/Carrão,criativa,2018,aberturas,149
+Leste,Aricanduva/Formosa/Carrão,criativa,2018,ativos,1301
+Leste,Aricanduva/Formosa/Carrão,criativa,2019,aberturas,156
+Leste,Aricanduva/Formosa/Carrão,criativa,2019,ativos,1335
+Leste,Aricanduva/Formosa/Carrão,criativa,2020,aberturas,152
+Leste,Aricanduva/Formosa/Carrão,criativa,2020,ativos,1381
+Leste,Aricanduva/Formosa/Carrão,criativa,2021,aberturas,205
+Leste,Aricanduva/Formosa/Carrão,criativa,2021,ativos,1361
+Leste,Aricanduva/Formosa/Carrão,criativa,2022,aberturas,196
+Leste,Aricanduva/Formosa/Carrão,criativa,2022,ativos,1429
+Leste,Aricanduva/Formosa/Carrão,criativa,2023,aberturas,152
+Leste,Aricanduva/Formosa/Carrão,criativa,2023,ativos,1427
+Leste,Aricanduva/Formosa/Carrão,criativa,2024,aberturas,193
+Leste,Aricanduva/Formosa/Carrão,criativa,2024,ativos,1460
+Leste,Aricanduva/Formosa/Carrão,criativa,2025,aberturas,185
+Leste,Aricanduva/Formosa/Carrão,criativa,2025,ativos,1505
+Leste,Aricanduva/Formosa/Carrão,nucleo,2010,aberturas,79
+Leste,Aricanduva/Formosa/Carrão,nucleo,2010,ativos,436
+Leste,Aricanduva/Formosa/Carrão,nucleo,2011,aberturas,90
+Leste,Aricanduva/Formosa/Carrão,nucleo,2011,ativos,517
+Leste,Aricanduva/Formosa/Carrão,nucleo,2012,aberturas,103
+Leste,Aricanduva/Formosa/Carrão,nucleo,2012,ativos,610
+Leste,Aricanduva/Formosa/Carrão,nucleo,2013,aberturas,143
+Leste,Aricanduva/Formosa/Carrão,nucleo,2013,ativos,729
+Leste,Aricanduva/Formosa/Carrão,nucleo,2014,aberturas,120
+Leste,Aricanduva/Formosa/Carrão,nucleo,2014,ativos,827
+Leste,Aricanduva/Formosa/Carrão,nucleo,2015,aberturas,164
+Leste,Aricanduva/Formosa/Carrão,nucleo,2015,ativos,935
+Leste,Aricanduva/Formosa/Carrão,nucleo,2016,aberturas,153
+Leste,Aricanduva/Formosa/Carrão,nucleo,2016,ativos,1032
+Leste,Aricanduva/Formosa/Carrão,nucleo,2017,aberturas,166
+Leste,Aricanduva/Formosa/Carrão,nucleo,2017,ativos,1126
+Leste,Aricanduva/Formosa/Carrão,nucleo,2018,aberturas,206
+Leste,Aricanduva/Formosa/Carrão,nucleo,2018,ativos,1114
+Leste,Aricanduva/Formosa/Carrão,nucleo,2019,aberturas,248
+Leste,Aricanduva/Formosa/Carrão,nucleo,2019,ativos,1272
+Leste,Aricanduva/Formosa/Carrão,nucleo,2020,aberturas,210
+Leste,Aricanduva/Formosa/Carrão,nucleo,2020,ativos,1420
+Leste,Aricanduva/Formosa/Carrão,nucleo,2021,aberturas,305
+Leste,Aricanduva/Formosa/Carrão,nucleo,2021,ativos,1554
+Leste,Aricanduva/Formosa/Carrão,nucleo,2022,aberturas,330
+Leste,Aricanduva/Formosa/Carrão,nucleo,2022,ativos,1728
+Leste,Aricanduva/Formosa/Carrão,nucleo,2023,aberturas,292
+Leste,Aricanduva/Formosa/Carrão,nucleo,2023,ativos,1850
+Leste,Aricanduva/Formosa/Carrão,nucleo,2024,aberturas,336
+Leste,Aricanduva/Formosa/Carrão,nucleo,2024,ativos,1940
+Leste,Aricanduva/Formosa/Carrão,nucleo,2025,aberturas,361
+Leste,Aricanduva/Formosa/Carrão,nucleo,2025,ativos,2099
+Leste,Aricanduva/Formosa/Carrão,total,2010,aberturas,2916
+Leste,Aricanduva/Formosa/Carrão,total,2010,ativos,29653
+Leste,Aricanduva/Formosa/Carrão,total,2011,aberturas,3889
+Leste,Aricanduva/Formosa/Carrão,total,2011,ativos,32888
+Leste,Aricanduva/Formosa/Carrão,total,2012,aberturas,3637
+Leste,Aricanduva/Formosa/Carrão,total,2012,ativos,35776
+Leste,Aricanduva/Formosa/Carrão,total,2013,aberturas,3987
+Leste,Aricanduva/Formosa/Carrão,total,2013,ativos,38804
+Leste,Aricanduva/Formosa/Carrão,total,2014,aberturas,4041
+Leste,Aricanduva/Formosa/Carrão,total,2014,ativos,41700
+Leste,Aricanduva/Formosa/Carrão,total,2015,aberturas,4658
+Leste,Aricanduva/Formosa/Carrão,total,2015,ativos,42098
+Leste,Aricanduva/Formosa/Carrão,total,2016,aberturas,4783
+Leste,Aricanduva/Formosa/Carrão,total,2016,ativos,44865
+Leste,Aricanduva/Formosa/Carrão,total,2017,aberturas,5093
+Leste,Aricanduva/Formosa/Carrão,total,2017,ativos,47664
+Leste,Aricanduva/Formosa/Carrão,total,2018,aberturas,5847
+Leste,Aricanduva/Formosa/Carrão,total,2018,ativos,41762
+Leste,Aricanduva/Formosa/Carrão,total,2019,aberturas,7549
+Leste,Aricanduva/Formosa/Carrão,total,2019,ativos,45779
+Leste,Aricanduva/Formosa/Carrão,total,2020,aberturas,7596
+Leste,Aricanduva/Formosa/Carrão,total,2020,ativos,50352
+Leste,Aricanduva/Formosa/Carrão,total,2021,aberturas,8912
+Leste,Aricanduva/Formosa/Carrão,total,2021,ativos,50986
+Leste,Aricanduva/Formosa/Carrão,total,2022,aberturas,8511
+Leste,Aricanduva/Formosa/Carrão,total,2022,ativos,53407
+Leste,Aricanduva/Formosa/Carrão,total,2023,aberturas,8693
+Leste,Aricanduva/Formosa/Carrão,total,2023,ativos,55471
+Leste,Aricanduva/Formosa/Carrão,total,2024,aberturas,10163
+Leste,Aricanduva/Formosa/Carrão,total,2024,ativos,57955
+Leste,Aricanduva/Formosa/Carrão,total,2025,aberturas,11015
+Leste,Aricanduva/Formosa/Carrão,total,2025,ativos,63130
+Leste,Cidade Tiradentes,ampliada,2010,aberturas,35
+Leste,Cidade Tiradentes,ampliada,2010,ativos,117
+Leste,Cidade Tiradentes,ampliada,2011,aberturas,42
+Leste,Cidade Tiradentes,ampliada,2011,ativos,159
+Leste,Cidade Tiradentes,ampliada,2012,aberturas,48
+Leste,Cidade Tiradentes,ampliada,2012,ativos,205
+Leste,Cidade Tiradentes,ampliada,2013,aberturas,36
+Leste,Cidade Tiradentes,ampliada,2013,ativos,229
+Leste,Cidade Tiradentes,ampliada,2014,aberturas,31
+Leste,Cidade Tiradentes,ampliada,2014,ativos,251
+Leste,Cidade Tiradentes,ampliada,2015,aberturas,39
+Leste,Cidade Tiradentes,ampliada,2015,ativos,261
+Leste,Cidade Tiradentes,ampliada,2016,aberturas,27
+Leste,Cidade Tiradentes,ampliada,2016,ativos,272
+Leste,Cidade Tiradentes,ampliada,2017,aberturas,24
+Leste,Cidade Tiradentes,ampliada,2017,ativos,283
+Leste,Cidade Tiradentes,ampliada,2018,aberturas,30
+Leste,Cidade Tiradentes,ampliada,2018,ativos,181
+Leste,Cidade Tiradentes,ampliada,2019,aberturas,43
+Leste,Cidade Tiradentes,ampliada,2019,ativos,208
+Leste,Cidade Tiradentes,ampliada,2020,aberturas,47
+Leste,Cidade Tiradentes,ampliada,2020,ativos,241
+Leste,Cidade Tiradentes,ampliada,2021,aberturas,52
+Leste,Cidade Tiradentes,ampliada,2021,ativos,229
+Leste,Cidade Tiradentes,ampliada,2022,aberturas,59
+Leste,Cidade Tiradentes,ampliada,2022,ativos,243
+Leste,Cidade Tiradentes,ampliada,2023,aberturas,38
+Leste,Cidade Tiradentes,ampliada,2023,ativos,225
+Leste,Cidade Tiradentes,ampliada,2024,aberturas,47
+Leste,Cidade Tiradentes,ampliada,2024,ativos,224
+Leste,Cidade Tiradentes,ampliada,2025,aberturas,60
+Leste,Cidade Tiradentes,ampliada,2025,ativos,250
+Leste,Cidade Tiradentes,criativa,2010,aberturas,14
+Leste,Cidade Tiradentes,criativa,2010,ativos,142
+Leste,Cidade Tiradentes,criativa,2011,aberturas,32
+Leste,Cidade Tiradentes,criativa,2011,ativos,172
+Leste,Cidade Tiradentes,criativa,2012,aberturas,28
+Leste,Cidade Tiradentes,criativa,2012,ativos,197
+Leste,Cidade Tiradentes,criativa,2013,aberturas,21
+Leste,Cidade Tiradentes,criativa,2013,ativos,212
+Leste,Cidade Tiradentes,criativa,2014,aberturas,42
+Leste,Cidade Tiradentes,criativa,2014,ativos,245
+Leste,Cidade Tiradentes,criativa,2015,aberturas,26
+Leste,Cidade Tiradentes,criativa,2015,ativos,244
+Leste,Cidade Tiradentes,criativa,2016,aberturas,21
+Leste,Cidade Tiradentes,criativa,2016,ativos,244
+Leste,Cidade Tiradentes,criativa,2017,aberturas,14
+Leste,Cidade Tiradentes,criativa,2017,ativos,248
+Leste,Cidade Tiradentes,criativa,2018,aberturas,21
+Leste,Cidade Tiradentes,criativa,2018,ativos,185
+Leste,Cidade Tiradentes,criativa,2019,aberturas,27
+Leste,Cidade Tiradentes,criativa,2019,ativos,198
+Leste,Cidade Tiradentes,criativa,2020,aberturas,25
+Leste,Cidade Tiradentes,criativa,2020,ativos,206
+Leste,Cidade Tiradentes,criativa,2021,aberturas,45
+Leste,Cidade Tiradentes,criativa,2021,ativos,200
+Leste,Cidade Tiradentes,criativa,2022,aberturas,42
+Leste,Cidade Tiradentes,criativa,2022,ativos,207
+Leste,Cidade Tiradentes,criativa,2023,aberturas,41
+Leste,Cidade Tiradentes,criativa,2023,ativos,215
+Leste,Cidade Tiradentes,criativa,2024,aberturas,46
+Leste,Cidade Tiradentes,criativa,2024,ativos,218
+Leste,Cidade Tiradentes,criativa,2025,aberturas,43
+Leste,Cidade Tiradentes,criativa,2025,ativos,234
+Leste,Cidade Tiradentes,nucleo,2010,aberturas,18
+Leste,Cidade Tiradentes,nucleo,2010,ativos,46
+Leste,Cidade Tiradentes,nucleo,2011,aberturas,22
+Leste,Cidade Tiradentes,nucleo,2011,ativos,67
+Leste,Cidade Tiradentes,nucleo,2012,aberturas,26
+Leste,Cidade Tiradentes,nucleo,2012,ativos,92
+Leste,Cidade Tiradentes,nucleo,2013,aberturas,24
+Leste,Cidade Tiradentes,nucleo,2013,ativos,114
+Leste,Cidade Tiradentes,nucleo,2014,aberturas,38
+Leste,Cidade Tiradentes,nucleo,2014,ativos,144
+Leste,Cidade Tiradentes,nucleo,2015,aberturas,46
+Leste,Cidade Tiradentes,nucleo,2015,ativos,179
+Leste,Cidade Tiradentes,nucleo,2016,aberturas,35
+Leste,Cidade Tiradentes,nucleo,2016,ativos,199
+Leste,Cidade Tiradentes,nucleo,2017,aberturas,39
+Leste,Cidade Tiradentes,nucleo,2017,ativos,223
+Leste,Cidade Tiradentes,nucleo,2018,aberturas,41
+Leste,Cidade Tiradentes,nucleo,2018,ativos,197
+Leste,Cidade Tiradentes,nucleo,2019,aberturas,48
+Leste,Cidade Tiradentes,nucleo,2019,ativos,232
+Leste,Cidade Tiradentes,nucleo,2020,aberturas,44
+Leste,Cidade Tiradentes,nucleo,2020,ativos,260
+Leste,Cidade Tiradentes,nucleo,2021,aberturas,84
+Leste,Cidade Tiradentes,nucleo,2021,ativos,300
+Leste,Cidade Tiradentes,nucleo,2022,aberturas,105
+Leste,Cidade Tiradentes,nucleo,2022,ativos,368
+Leste,Cidade Tiradentes,nucleo,2023,aberturas,70
+Leste,Cidade Tiradentes,nucleo,2023,ativos,371
+Leste,Cidade Tiradentes,nucleo,2024,aberturas,101
+Leste,Cidade Tiradentes,nucleo,2024,ativos,390
+Leste,Cidade Tiradentes,nucleo,2025,aberturas,110
+Leste,Cidade Tiradentes,nucleo,2025,ativos,442
+Leste,Cidade Tiradentes,total,2010,aberturas,1263
+Leste,Cidade Tiradentes,total,2010,ativos,5850
+Leste,Cidade Tiradentes,total,2011,aberturas,2102
+Leste,Cidade Tiradentes,total,2011,ativos,7852
+Leste,Cidade Tiradentes,total,2012,aberturas,1634
+Leste,Cidade Tiradentes,total,2012,ativos,9343
+Leste,Cidade Tiradentes,total,2013,aberturas,1672
+Leste,Cidade Tiradentes,total,2013,ativos,10700
+Leste,Cidade Tiradentes,total,2014,aberturas,2070
+Leste,Cidade Tiradentes,total,2014,ativos,12366
+Leste,Cidade Tiradentes,total,2015,aberturas,2000
+Leste,Cidade Tiradentes,total,2015,ativos,13148
+Leste,Cidade Tiradentes,total,2016,aberturas,1713
+Leste,Cidade Tiradentes,total,2016,ativos,14177
+Leste,Cidade Tiradentes,total,2017,aberturas,1782
+Leste,Cidade Tiradentes,total,2017,ativos,15190
+Leste,Cidade Tiradentes,total,2018,aberturas,2290
+Leste,Cidade Tiradentes,total,2018,ativos,12459
+Leste,Cidade Tiradentes,total,2019,aberturas,3024
+Leste,Cidade Tiradentes,total,2019,ativos,14400
+Leste,Cidade Tiradentes,total,2020,aberturas,3286
+Leste,Cidade Tiradentes,total,2020,ativos,16775
+Leste,Cidade Tiradentes,total,2021,aberturas,3963
+Leste,Cidade Tiradentes,total,2021,ativos,16781
+Leste,Cidade Tiradentes,total,2022,aberturas,3923
+Leste,Cidade Tiradentes,total,2022,ativos,17740
+Leste,Cidade Tiradentes,total,2023,aberturas,3717
+Leste,Cidade Tiradentes,total,2023,ativos,17777
+Leste,Cidade Tiradentes,total,2024,aberturas,4529
+Leste,Cidade Tiradentes,total,2024,ativos,18181
+Leste,Cidade Tiradentes,total,2025,aberturas,5272
+Leste,Cidade Tiradentes,total,2025,ativos,20600
+Leste,Ermelino Matarazzo,ampliada,2010,aberturas,53
+Leste,Ermelino Matarazzo,ampliada,2010,ativos,445
+Leste,Ermelino Matarazzo,ampliada,2011,aberturas,51
+Leste,Ermelino Matarazzo,ampliada,2011,ativos,487
+Leste,Ermelino Matarazzo,ampliada,2012,aberturas,51
+Leste,Ermelino Matarazzo,ampliada,2012,ativos,524
+Leste,Ermelino Matarazzo,ampliada,2013,aberturas,50
+Leste,Ermelino Matarazzo,ampliada,2013,ativos,560
+Leste,Ermelino Matarazzo,ampliada,2014,aberturas,46
+Leste,Ermelino Matarazzo,ampliada,2014,ativos,593
+Leste,Ermelino Matarazzo,ampliada,2015,aberturas,46
+Leste,Ermelino Matarazzo,ampliada,2015,ativos,574
+Leste,Ermelino Matarazzo,ampliada,2016,aberturas,50
+Leste,Ermelino Matarazzo,ampliada,2016,ativos,585
+Leste,Ermelino Matarazzo,ampliada,2017,aberturas,38
+Leste,Ermelino Matarazzo,ampliada,2017,ativos,588
+Leste,Ermelino Matarazzo,ampliada,2018,aberturas,78
+Leste,Ermelino Matarazzo,ampliada,2018,ativos,479
+Leste,Ermelino Matarazzo,ampliada,2019,aberturas,90
+Leste,Ermelino Matarazzo,ampliada,2019,ativos,523
+Leste,Ermelino Matarazzo,ampliada,2020,aberturas,89
+Leste,Ermelino Matarazzo,ampliada,2020,ativos,572
+Leste,Ermelino Matarazzo,ampliada,2021,aberturas,109
+Leste,Ermelino Matarazzo,ampliada,2021,ativos,558
+Leste,Ermelino Matarazzo,ampliada,2022,aberturas,105
+Leste,Ermelino Matarazzo,ampliada,2022,ativos,576
+Leste,Ermelino Matarazzo,ampliada,2023,aberturas,83
+Leste,Ermelino Matarazzo,ampliada,2023,ativos,565
+Leste,Ermelino Matarazzo,ampliada,2024,aberturas,110
+Leste,Ermelino Matarazzo,ampliada,2024,ativos,591
+Leste,Ermelino Matarazzo,ampliada,2025,aberturas,96
+Leste,Ermelino Matarazzo,ampliada,2025,ativos,618
+Leste,Ermelino Matarazzo,criativa,2010,aberturas,40
+Leste,Ermelino Matarazzo,criativa,2010,ativos,528
+Leste,Ermelino Matarazzo,criativa,2011,aberturas,65
+Leste,Ermelino Matarazzo,criativa,2011,ativos,582
+Leste,Ermelino Matarazzo,criativa,2012,aberturas,56
+Leste,Ermelino Matarazzo,criativa,2012,ativos,614
+Leste,Ermelino Matarazzo,criativa,2013,aberturas,49
+Leste,Ermelino Matarazzo,criativa,2013,ativos,640
+Leste,Ermelino Matarazzo,criativa,2014,aberturas,51
+Leste,Ermelino Matarazzo,criativa,2014,ativos,669
+Leste,Ermelino Matarazzo,criativa,2015,aberturas,54
+Leste,Ermelino Matarazzo,criativa,2015,ativos,651
+Leste,Ermelino Matarazzo,criativa,2016,aberturas,59
+Leste,Ermelino Matarazzo,criativa,2016,ativos,664
+Leste,Ermelino Matarazzo,criativa,2017,aberturas,44
+Leste,Ermelino Matarazzo,criativa,2017,ativos,670
+Leste,Ermelino Matarazzo,criativa,2018,aberturas,65
+Leste,Ermelino Matarazzo,criativa,2018,ativos,537
+Leste,Ermelino Matarazzo,criativa,2019,aberturas,57
+Leste,Ermelino Matarazzo,criativa,2019,ativos,546
+Leste,Ermelino Matarazzo,criativa,2020,aberturas,74
+Leste,Ermelino Matarazzo,criativa,2020,ativos,583
+Leste,Ermelino Matarazzo,criativa,2021,aberturas,92
+Leste,Ermelino Matarazzo,criativa,2021,ativos,563
+Leste,Ermelino Matarazzo,criativa,2022,aberturas,106
+Leste,Ermelino Matarazzo,criativa,2022,ativos,596
+Leste,Ermelino Matarazzo,criativa,2023,aberturas,72
+Leste,Ermelino Matarazzo,criativa,2023,ativos,601
+Leste,Ermelino Matarazzo,criativa,2024,aberturas,110
+Leste,Ermelino Matarazzo,criativa,2024,ativos,618
+Leste,Ermelino Matarazzo,criativa,2025,aberturas,119
+Leste,Ermelino Matarazzo,criativa,2025,ativos,664
+Leste,Ermelino Matarazzo,nucleo,2010,aberturas,38
+Leste,Ermelino Matarazzo,nucleo,2010,ativos,137
+Leste,Ermelino Matarazzo,nucleo,2011,aberturas,53
+Leste,Ermelino Matarazzo,nucleo,2011,ativos,189
+Leste,Ermelino Matarazzo,nucleo,2012,aberturas,58
+Leste,Ermelino Matarazzo,nucleo,2012,ativos,239
+Leste,Ermelino Matarazzo,nucleo,2013,aberturas,56
+Leste,Ermelino Matarazzo,nucleo,2013,ativos,289
+Leste,Ermelino Matarazzo,nucleo,2014,aberturas,66
+Leste,Ermelino Matarazzo,nucleo,2014,ativos,340
+Leste,Ermelino Matarazzo,nucleo,2015,aberturas,90
+Leste,Ermelino Matarazzo,nucleo,2015,ativos,408
+Leste,Ermelino Matarazzo,nucleo,2016,aberturas,87
+Leste,Ermelino Matarazzo,nucleo,2016,ativos,458
+Leste,Ermelino Matarazzo,nucleo,2017,aberturas,67
+Leste,Ermelino Matarazzo,nucleo,2017,ativos,493
+Leste,Ermelino Matarazzo,nucleo,2018,aberturas,101
+Leste,Ermelino Matarazzo,nucleo,2018,ativos,468
+Leste,Ermelino Matarazzo,nucleo,2019,aberturas,132
+Leste,Ermelino Matarazzo,nucleo,2019,ativos,565
+Leste,Ermelino Matarazzo,nucleo,2020,aberturas,115
+Leste,Ermelino Matarazzo,nucleo,2020,ativos,644
+Leste,Ermelino Matarazzo,nucleo,2021,aberturas,143
+Leste,Ermelino Matarazzo,nucleo,2021,ativos,686
+Leste,Ermelino Matarazzo,nucleo,2022,aberturas,139
+Leste,Ermelino Matarazzo,nucleo,2022,ativos,746
+Leste,Ermelino Matarazzo,nucleo,2023,aberturas,138
+Leste,Ermelino Matarazzo,nucleo,2023,ativos,801
+Leste,Ermelino Matarazzo,nucleo,2024,aberturas,194
+Leste,Ermelino Matarazzo,nucleo,2024,ativos,878
+Leste,Ermelino Matarazzo,nucleo,2025,aberturas,185
+Leste,Ermelino Matarazzo,nucleo,2025,ativos,960
+Leste,Ermelino Matarazzo,total,2010,aberturas,1872
+Leste,Ermelino Matarazzo,total,2010,ativos,13995
+Leste,Ermelino Matarazzo,total,2011,aberturas,2644
+Leste,Ermelino Matarazzo,total,2011,ativos,16345
+Leste,Ermelino Matarazzo,total,2012,aberturas,2376
+Leste,Ermelino Matarazzo,total,2012,ativos,18370
+Leste,Ermelino Matarazzo,total,2013,aberturas,2562
+Leste,Ermelino Matarazzo,total,2013,ativos,20350
+Leste,Ermelino Matarazzo,total,2014,aberturas,2642
+Leste,Ermelino Matarazzo,total,2014,ativos,22306
+Leste,Ermelino Matarazzo,total,2015,aberturas,2962
+Leste,Ermelino Matarazzo,total,2015,ativos,22932
+Leste,Ermelino Matarazzo,total,2016,aberturas,2863
+Leste,Ermelino Matarazzo,total,2016,ativos,24611
+Leste,Ermelino Matarazzo,total,2017,aberturas,3008
+Leste,Ermelino Matarazzo,total,2017,ativos,26292
+Leste,Ermelino Matarazzo,total,2018,aberturas,3575
+Leste,Ermelino Matarazzo,total,2018,ativos,22573
+Leste,Ermelino Matarazzo,total,2019,aberturas,4772
+Leste,Ermelino Matarazzo,total,2019,ativos,25366
+Leste,Ermelino Matarazzo,total,2020,aberturas,4870
+Leste,Ermelino Matarazzo,total,2020,ativos,28597
+Leste,Ermelino Matarazzo,total,2021,aberturas,5734
+Leste,Ermelino Matarazzo,total,2021,ativos,28817
+Leste,Ermelino Matarazzo,total,2022,aberturas,5488
+Leste,Ermelino Matarazzo,total,2022,ativos,30283
+Leste,Ermelino Matarazzo,total,2023,aberturas,5433
+Leste,Ermelino Matarazzo,total,2023,ativos,31081
+Leste,Ermelino Matarazzo,total,2024,aberturas,6378
+Leste,Ermelino Matarazzo,total,2024,ativos,32247
+Leste,Ermelino Matarazzo,total,2025,aberturas,7198
+Leste,Ermelino Matarazzo,total,2025,ativos,35266
+Leste,Guaianases,ampliada,2010,aberturas,35
+Leste,Guaianases,ampliada,2010,ativos,218
+Leste,Guaianases,ampliada,2011,aberturas,71
+Leste,Guaianases,ampliada,2011,ativos,287
+Leste,Guaianases,ampliada,2012,aberturas,59
+Leste,Guaianases,ampliada,2012,ativos,338
+Leste,Guaianases,ampliada,2013,aberturas,40
+Leste,Guaianases,ampliada,2013,ativos,369
+Leste,Guaianases,ampliada,2014,aberturas,55
+Leste,Guaianases,ampliada,2014,ativos,411
+Leste,Guaianases,ampliada,2015,aberturas,48
+Leste,Guaianases,ampliada,2015,ativos,409
+Leste,Guaianases,ampliada,2016,aberturas,44
+Leste,Guaianases,ampliada,2016,ativos,426
+Leste,Guaianases,ampliada,2017,aberturas,55
+Leste,Guaianases,ampliada,2017,ativos,455
+Leste,Guaianases,ampliada,2018,aberturas,56
+Leste,Guaianases,ampliada,2018,ativos,355
+Leste,Guaianases,ampliada,2019,aberturas,73
+Leste,Guaianases,ampliada,2019,ativos,392
+Leste,Guaianases,ampliada,2020,aberturas,76
+Leste,Guaianases,ampliada,2020,ativos,423
+Leste,Guaianases,ampliada,2021,aberturas,108
+Leste,Guaianases,ampliada,2021,ativos,389
+Leste,Guaianases,ampliada,2022,aberturas,112
+Leste,Guaianases,ampliada,2022,ativos,419
+Leste,Guaianases,ampliada,2023,aberturas,113
+Leste,Guaianases,ampliada,2023,ativos,441
+Leste,Guaianases,ampliada,2024,aberturas,115
+Leste,Guaianases,ampliada,2024,ativos,451
+Leste,Guaianases,ampliada,2025,aberturas,114
+Leste,Guaianases,ampliada,2025,ativos,491
+Leste,Guaianases,criativa,2010,aberturas,45
+Leste,Guaianases,criativa,2010,ativos,249
+Leste,Guaianases,criativa,2011,aberturas,57
+Leste,Guaianases,criativa,2011,ativos,299
+Leste,Guaianases,criativa,2012,aberturas,51
+Leste,Guaianases,criativa,2012,ativos,346
+Leste,Guaianases,criativa,2013,aberturas,34
+Leste,Guaianases,criativa,2013,ativos,369
+Leste,Guaianases,criativa,2014,aberturas,47
+Leste,Guaianases,criativa,2014,ativos,404
+Leste,Guaianases,criativa,2015,aberturas,33
+Leste,Guaianases,criativa,2015,ativos,400
+Leste,Guaianases,criativa,2016,aberturas,31
+Leste,Guaianases,criativa,2016,ativos,404
+Leste,Guaianases,criativa,2017,aberturas,34
+Leste,Guaianases,criativa,2017,ativos,409
+Leste,Guaianases,criativa,2018,aberturas,34
+Leste,Guaianases,criativa,2018,ativos,323
+Leste,Guaianases,criativa,2019,aberturas,41
+Leste,Guaianases,criativa,2019,ativos,340
+Leste,Guaianases,criativa,2020,aberturas,51
+Leste,Guaianases,criativa,2020,ativos,374
+Leste,Guaianases,criativa,2021,aberturas,79
+Leste,Guaianases,criativa,2021,ativos,340
+Leste,Guaianases,criativa,2022,aberturas,76
+Leste,Guaianases,criativa,2022,ativos,368
+Leste,Guaianases,criativa,2023,aberturas,71
+Leste,Guaianases,criativa,2023,ativos,378
+Leste,Guaianases,criativa,2024,aberturas,89
+Leste,Guaianases,criativa,2024,ativos,384
+Leste,Guaianases,criativa,2025,aberturas,77
+Leste,Guaianases,criativa,2025,ativos,415
+Leste,Guaianases,nucleo,2010,aberturas,18
+Leste,Guaianases,nucleo,2010,ativos,56
+Leste,Guaianases,nucleo,2011,aberturas,34
+Leste,Guaianases,nucleo,2011,ativos,90
+Leste,Guaianases,nucleo,2012,aberturas,23
+Leste,Guaianases,nucleo,2012,ativos,112
+Leste,Guaianases,nucleo,2013,aberturas,46
+Leste,Guaianases,nucleo,2013,ativos,153
+Leste,Guaianases,nucleo,2014,aberturas,47
+Leste,Guaianases,nucleo,2014,ativos,194
+Leste,Guaianases,nucleo,2015,aberturas,49
+Leste,Guaianases,nucleo,2015,ativos,226
+Leste,Guaianases,nucleo,2016,aberturas,46
+Leste,Guaianases,nucleo,2016,ativos,258
+Leste,Guaianases,nucleo,2017,aberturas,47
+Leste,Guaianases,nucleo,2017,ativos,284
+Leste,Guaianases,nucleo,2018,aberturas,75
+Leste,Guaianases,nucleo,2018,ativos,268
+Leste,Guaianases,nucleo,2019,aberturas,87
+Leste,Guaianases,nucleo,2019,ativos,334
+Leste,Guaianases,nucleo,2020,aberturas,80
+Leste,Guaianases,nucleo,2020,ativos,400
+Leste,Guaianases,nucleo,2021,aberturas,113
+Leste,Guaianases,nucleo,2021,ativos,447
+Leste,Guaianases,nucleo,2022,aberturas,127
+Leste,Guaianases,nucleo,2022,ativos,509
+Leste,Guaianases,nucleo,2023,aberturas,131
+Leste,Guaianases,nucleo,2023,ativos,569
+Leste,Guaianases,nucleo,2024,aberturas,156
+Leste,Guaianases,nucleo,2024,ativos,614
+Leste,Guaianases,nucleo,2025,aberturas,149
+Leste,Guaianases,nucleo,2025,ativos,699
+Leste,Guaianases,total,2010,aberturas,1698
+Leste,Guaianases,total,2010,ativos,9203
+Leste,Guaianases,total,2011,aberturas,2888
+Leste,Guaianases,total,2011,ativos,11900
+Leste,Guaianases,total,2012,aberturas,2564
+Leste,Guaianases,total,2012,ativos,14214
+Leste,Guaianases,total,2013,aberturas,2568
+Leste,Guaianases,total,2013,ativos,16322
+Leste,Guaianases,total,2014,aberturas,2661
+Leste,Guaianases,total,2014,ativos,18423
+Leste,Guaianases,total,2015,aberturas,2970
+Leste,Guaianases,total,2015,ativos,19550
+Leste,Guaianases,total,2016,aberturas,2732
+Leste,Guaianases,total,2016,ativos,21255
+Leste,Guaianases,total,2017,aberturas,3002
+Leste,Guaianases,total,2017,ativos,23076
+Leste,Guaianases,total,2018,aberturas,3796
+Leste,Guaianases,total,2018,ativos,19860
+Leste,Guaianases,total,2019,aberturas,4734
+Leste,Guaianases,total,2019,ativos,22882
+Leste,Guaianases,total,2020,aberturas,5364
+Leste,Guaianases,total,2020,ativos,26732
+Leste,Guaianases,total,2021,aberturas,6264
+Leste,Guaianases,total,2021,ativos,26878
+Leste,Guaianases,total,2022,aberturas,6211
+Leste,Guaianases,total,2022,ativos,28286
+Leste,Guaianases,total,2023,aberturas,6346
+Leste,Guaianases,total,2023,ativos,29192
+Leste,Guaianases,total,2024,aberturas,7289
+Leste,Guaianases,total,2024,ativos,30146
+Leste,Guaianases,total,2025,aberturas,8778
+Leste,Guaianases,total,2025,ativos,34292
+Leste,Itaim Paulista,ampliada,2010,aberturas,58
+Leste,Itaim Paulista,ampliada,2010,ativos,407
+Leste,Itaim Paulista,ampliada,2011,aberturas,110
+Leste,Itaim Paulista,ampliada,2011,ativos,505
+Leste,Itaim Paulista,ampliada,2012,aberturas,85
+Leste,Itaim Paulista,ampliada,2012,ativos,577
+Leste,Itaim Paulista,ampliada,2013,aberturas,67
+Leste,Itaim Paulista,ampliada,2013,ativos,623
+Leste,Itaim Paulista,ampliada,2014,aberturas,67
+Leste,Itaim Paulista,ampliada,2014,ativos,661
+Leste,Itaim Paulista,ampliada,2015,aberturas,59
+Leste,Itaim Paulista,ampliada,2015,ativos,658
+Leste,Itaim Paulista,ampliada,2016,aberturas,58
+Leste,Itaim Paulista,ampliada,2016,ativos,679
+Leste,Itaim Paulista,ampliada,2017,aberturas,60
+Leste,Itaim Paulista,ampliada,2017,ativos,709
+Leste,Itaim Paulista,ampliada,2018,aberturas,76
+Leste,Itaim Paulista,ampliada,2018,ativos,508
+Leste,Itaim Paulista,ampliada,2019,aberturas,91
+Leste,Itaim Paulista,ampliada,2019,ativos,548
+Leste,Itaim Paulista,ampliada,2020,aberturas,112
+Leste,Itaim Paulista,ampliada,2020,ativos,622
+Leste,Itaim Paulista,ampliada,2021,aberturas,133
+Leste,Itaim Paulista,ampliada,2021,ativos,595
+Leste,Itaim Paulista,ampliada,2022,aberturas,131
+Leste,Itaim Paulista,ampliada,2022,ativos,621
+Leste,Itaim Paulista,ampliada,2023,aberturas,101
+Leste,Itaim Paulista,ampliada,2023,ativos,613
+Leste,Itaim Paulista,ampliada,2024,aberturas,133
+Leste,Itaim Paulista,ampliada,2024,ativos,624
+Leste,Itaim Paulista,ampliada,2025,aberturas,129
+Leste,Itaim Paulista,ampliada,2025,ativos,678
+Leste,Itaim Paulista,criativa,2010,aberturas,53
+Leste,Itaim Paulista,criativa,2010,ativos,399
+Leste,Itaim Paulista,criativa,2011,aberturas,75
+Leste,Itaim Paulista,criativa,2011,ativos,462
+Leste,Itaim Paulista,criativa,2012,aberturas,61
+Leste,Itaim Paulista,criativa,2012,ativos,508
+Leste,Itaim Paulista,criativa,2013,aberturas,74
+Leste,Itaim Paulista,criativa,2013,ativos,565
+Leste,Itaim Paulista,criativa,2014,aberturas,52
+Leste,Itaim Paulista,criativa,2014,ativos,581
+Leste,Itaim Paulista,criativa,2015,aberturas,56
+Leste,Itaim Paulista,criativa,2015,ativos,561
+Leste,Itaim Paulista,criativa,2016,aberturas,51
+Leste,Itaim Paulista,criativa,2016,ativos,574
+Leste,Itaim Paulista,criativa,2017,aberturas,49
+Leste,Itaim Paulista,criativa,2017,ativos,583
+Leste,Itaim Paulista,criativa,2018,aberturas,42
+Leste,Itaim Paulista,criativa,2018,ativos,449
+Leste,Itaim Paulista,criativa,2019,aberturas,93
+Leste,Itaim Paulista,criativa,2019,ativos,484
+Leste,Itaim Paulista,criativa,2020,aberturas,80
+Leste,Itaim Paulista,criativa,2020,ativos,527
+Leste,Itaim Paulista,criativa,2021,aberturas,105
+Leste,Itaim Paulista,criativa,2021,ativos,502
+Leste,Itaim Paulista,criativa,2022,aberturas,107
+Leste,Itaim Paulista,criativa,2022,ativos,546
+Leste,Itaim Paulista,criativa,2023,aberturas,90
+Leste,Itaim Paulista,criativa,2023,ativos,538
+Leste,Itaim Paulista,criativa,2024,aberturas,89
+Leste,Itaim Paulista,criativa,2024,ativos,547
+Leste,Itaim Paulista,criativa,2025,aberturas,96
+Leste,Itaim Paulista,criativa,2025,ativos,580
+Leste,Itaim Paulista,nucleo,2010,aberturas,21
+Leste,Itaim Paulista,nucleo,2010,ativos,82
+Leste,Itaim Paulista,nucleo,2011,aberturas,44
+Leste,Itaim Paulista,nucleo,2011,ativos,126
+Leste,Itaim Paulista,nucleo,2012,aberturas,68
+Leste,Itaim Paulista,nucleo,2012,ativos,192
+Leste,Itaim Paulista,nucleo,2013,aberturas,67
+Leste,Itaim Paulista,nucleo,2013,ativos,254
+Leste,Itaim Paulista,nucleo,2014,aberturas,83
+Leste,Itaim Paulista,nucleo,2014,ativos,319
+Leste,Itaim Paulista,nucleo,2015,aberturas,64
+Leste,Itaim Paulista,nucleo,2015,ativos,354
+Leste,Itaim Paulista,nucleo,2016,aberturas,69
+Leste,Itaim Paulista,nucleo,2016,ativos,396
+Leste,Itaim Paulista,nucleo,2017,aberturas,85
+Leste,Itaim Paulista,nucleo,2017,ativos,455
+Leste,Itaim Paulista,nucleo,2018,aberturas,98
+Leste,Itaim Paulista,nucleo,2018,ativos,432
+Leste,Itaim Paulista,nucleo,2019,aberturas,125
+Leste,Itaim Paulista,nucleo,2019,ativos,525
+Leste,Itaim Paulista,nucleo,2020,aberturas,123
+Leste,Itaim Paulista,nucleo,2020,ativos,609
+Leste,Itaim Paulista,nucleo,2021,aberturas,162
+Leste,Itaim Paulista,nucleo,2021,ativos,660
+Leste,Itaim Paulista,nucleo,2022,aberturas,175
+Leste,Itaim Paulista,nucleo,2022,ativos,735
+Leste,Itaim Paulista,nucleo,2023,aberturas,171
+Leste,Itaim Paulista,nucleo,2023,ativos,790
+Leste,Itaim Paulista,nucleo,2024,aberturas,201
+Leste,Itaim Paulista,nucleo,2024,ativos,870
+Leste,Itaim Paulista,nucleo,2025,aberturas,245
+Leste,Itaim Paulista,nucleo,2025,ativos,1013
+Leste,Itaim Paulista,total,2010,aberturas,2451
+Leste,Itaim Paulista,total,2010,ativos,14423
+Leste,Itaim Paulista,total,2011,aberturas,4056
+Leste,Itaim Paulista,total,2011,ativos,18159
+Leste,Itaim Paulista,total,2012,aberturas,3534
+Leste,Itaim Paulista,total,2012,ativos,21294
+Leste,Itaim Paulista,total,2013,aberturas,3679
+Leste,Itaim Paulista,total,2013,ativos,24254
+Leste,Itaim Paulista,total,2014,aberturas,3676
+Leste,Itaim Paulista,total,2014,ativos,27103
+Leste,Itaim Paulista,total,2015,aberturas,4036
+Leste,Itaim Paulista,total,2015,ativos,28365
+Leste,Itaim Paulista,total,2016,aberturas,3734
+Leste,Itaim Paulista,total,2016,ativos,30575
+Leste,Itaim Paulista,total,2017,aberturas,4108
+Leste,Itaim Paulista,total,2017,ativos,32982
+Leste,Itaim Paulista,total,2018,aberturas,4836
+Leste,Itaim Paulista,total,2018,ativos,27668
+Leste,Itaim Paulista,total,2019,aberturas,6744
+Leste,Itaim Paulista,total,2019,ativos,31875
+Leste,Itaim Paulista,total,2020,aberturas,7138
+Leste,Itaim Paulista,total,2020,ativos,36897
+Leste,Itaim Paulista,total,2021,aberturas,8605
+Leste,Itaim Paulista,total,2021,ativos,37490
+Leste,Itaim Paulista,total,2022,aberturas,8353
+Leste,Itaim Paulista,total,2022,ativos,39569
+Leste,Itaim Paulista,total,2023,aberturas,8134
+Leste,Itaim Paulista,total,2023,ativos,40394
+Leste,Itaim Paulista,total,2024,aberturas,9479
+Leste,Itaim Paulista,total,2024,ativos,41557
+Leste,Itaim Paulista,total,2025,aberturas,10828
+Leste,Itaim Paulista,total,2025,ativos,46354
+Leste,Itaquera,ampliada,2010,aberturas,91
+Leste,Itaquera,ampliada,2010,ativos,851
+Leste,Itaquera,ampliada,2011,aberturas,143
+Leste,Itaquera,ampliada,2011,ativos,976
+Leste,Itaquera,ampliada,2012,aberturas,123
+Leste,Itaquera,ampliada,2012,ativos,1078
+Leste,Itaquera,ampliada,2013,aberturas,115
+Leste,Itaquera,ampliada,2013,ativos,1155
+Leste,Itaquera,ampliada,2014,aberturas,117
+Leste,Itaquera,ampliada,2014,ativos,1234
+Leste,Itaquera,ampliada,2015,aberturas,101
+Leste,Itaquera,ampliada,2015,ativos,1189
+Leste,Itaquera,ampliada,2016,aberturas,103
+Leste,Itaquera,ampliada,2016,ativos,1220
+Leste,Itaquera,ampliada,2017,aberturas,111
+Leste,Itaquera,ampliada,2017,ativos,1270
+Leste,Itaquera,ampliada,2018,aberturas,146
+Leste,Itaquera,ampliada,2018,ativos,999
+Leste,Itaquera,ampliada,2019,aberturas,222
+Leste,Itaquera,ampliada,2019,ativos,1105
+Leste,Itaquera,ampliada,2020,aberturas,215
+Leste,Itaquera,ampliada,2020,ativos,1228
+Leste,Itaquera,ampliada,2021,aberturas,267
+Leste,Itaquera,ampliada,2021,ativos,1203
+Leste,Itaquera,ampliada,2022,aberturas,241
+Leste,Itaquera,ampliada,2022,ativos,1269
+Leste,Itaquera,ampliada,2023,aberturas,242
+Leste,Itaquera,ampliada,2023,ativos,1285
+Leste,Itaquera,ampliada,2024,aberturas,236
+Leste,Itaquera,ampliada,2024,ativos,1271
+Leste,Itaquera,ampliada,2025,aberturas,233
+Leste,Itaquera,ampliada,2025,ativos,1328
+Leste,Itaquera,criativa,2010,aberturas,119
+Leste,Itaquera,criativa,2010,ativos,1277
+Leste,Itaquera,criativa,2011,aberturas,144
+Leste,Itaquera,criativa,2011,ativos,1383
+Leste,Itaquera,criativa,2012,aberturas,133
+Leste,Itaquera,criativa,2012,ativos,1476
+Leste,Itaquera,criativa,2013,aberturas,125
+Leste,Itaquera,criativa,2013,ativos,1554
+Leste,Itaquera,criativa,2014,aberturas,117
+Leste,Itaquera,criativa,2014,ativos,1631
+Leste,Itaquera,criativa,2015,aberturas,98
+Leste,Itaquera,criativa,2015,ativos,1512
+Leste,Itaquera,criativa,2016,aberturas,130
+Leste,Itaquera,criativa,2016,ativos,1543
+Leste,Itaquera,criativa,2017,aberturas,119
+Leste,Itaquera,criativa,2017,ativos,1565
+Leste,Itaquera,criativa,2018,aberturas,112
+Leste,Itaquera,criativa,2018,ativos,1220
+Leste,Itaquera,criativa,2019,aberturas,161
+Leste,Itaquera,criativa,2019,ativos,1231
+Leste,Itaquera,criativa,2020,aberturas,185
+Leste,Itaquera,criativa,2020,ativos,1312
+Leste,Itaquera,criativa,2021,aberturas,215
+Leste,Itaquera,criativa,2021,ativos,1241
+Leste,Itaquera,criativa,2022,aberturas,225
+Leste,Itaquera,criativa,2022,ativos,1303
+Leste,Itaquera,criativa,2023,aberturas,169
+Leste,Itaquera,criativa,2023,ativos,1318
+Leste,Itaquera,criativa,2024,aberturas,234
+Leste,Itaquera,criativa,2024,ativos,1348
+Leste,Itaquera,criativa,2025,aberturas,240
+Leste,Itaquera,criativa,2025,ativos,1428
+Leste,Itaquera,nucleo,2010,aberturas,77
+Leste,Itaquera,nucleo,2010,ativos,412
+Leste,Itaquera,nucleo,2011,aberturas,92
+Leste,Itaquera,nucleo,2011,ativos,498
+Leste,Itaquera,nucleo,2012,aberturas,134
+Leste,Itaquera,nucleo,2012,ativos,621
+Leste,Itaquera,nucleo,2013,aberturas,125
+Leste,Itaquera,nucleo,2013,ativos,734
+Leste,Itaquera,nucleo,2014,aberturas,154
+Leste,Itaquera,nucleo,2014,ativos,850
+Leste,Itaquera,nucleo,2015,aberturas,179
+Leste,Itaquera,nucleo,2015,ativos,933
+Leste,Itaquera,nucleo,2016,aberturas,186
+Leste,Itaquera,nucleo,2016,ativos,1064
+Leste,Itaquera,nucleo,2017,aberturas,164
+Leste,Itaquera,nucleo,2017,ativos,1166
+Leste,Itaquera,nucleo,2018,aberturas,242
+Leste,Itaquera,nucleo,2018,ativos,1104
+Leste,Itaquera,nucleo,2019,aberturas,267
+Leste,Itaquera,nucleo,2019,ativos,1284
+Leste,Itaquera,nucleo,2020,aberturas,251
+Leste,Itaquera,nucleo,2020,ativos,1458
+Leste,Itaquera,nucleo,2021,aberturas,367
+Leste,Itaquera,nucleo,2021,ativos,1594
+Leste,Itaquera,nucleo,2022,aberturas,422
+Leste,Itaquera,nucleo,2022,ativos,1823
+Leste,Itaquera,nucleo,2023,aberturas,417
+Leste,Itaquera,nucleo,2023,ativos,2008
+Leste,Itaquera,nucleo,2024,aberturas,454
+Leste,Itaquera,nucleo,2024,ativos,2174
+Leste,Itaquera,nucleo,2025,aberturas,510
+Leste,Itaquera,nucleo,2025,ativos,2409
+Leste,Itaquera,total,2010,aberturas,4040
+Leste,Itaquera,total,2010,ativos,40922
+Leste,Itaquera,total,2011,aberturas,6388
+Leste,Itaquera,total,2011,ativos,46603
+Leste,Itaquera,total,2012,aberturas,5655
+Leste,Itaquera,total,2012,ativos,51443
+Leste,Itaquera,total,2013,aberturas,6002
+Leste,Itaquera,total,2013,ativos,56113
+Leste,Itaquera,total,2014,aberturas,6360
+Leste,Itaquera,total,2014,ativos,60936
+Leste,Itaquera,total,2015,aberturas,7004
+Leste,Itaquera,total,2015,ativos,60107
+Leste,Itaquera,total,2016,aberturas,6819
+Leste,Itaquera,total,2016,ativos,64097
+Leste,Itaquera,total,2017,aberturas,6998
+Leste,Itaquera,total,2017,ativos,68065
+Leste,Itaquera,total,2018,aberturas,8713
+Leste,Itaquera,total,2018,ativos,54442
+Leste,Itaquera,total,2019,aberturas,11953
+Leste,Itaquera,total,2019,ativos,61470
+Leste,Itaquera,total,2020,aberturas,12594
+Leste,Itaquera,total,2020,ativos,69792
+Leste,Itaquera,total,2021,aberturas,14760
+Leste,Itaquera,total,2021,ativos,70860
+Leste,Itaquera,total,2022,aberturas,14403
+Leste,Itaquera,total,2022,ativos,74409
+Leste,Itaquera,total,2023,aberturas,14350
+Leste,Itaquera,total,2023,ativos,76474
+Leste,Itaquera,total,2024,aberturas,16557
+Leste,Itaquera,total,2024,ativos,78928
+Leste,Itaquera,total,2025,aberturas,19764
+Leste,Itaquera,total,2025,ativos,87595
+Leste,Mooca,ampliada,2010,aberturas,171
+Leste,Mooca,ampliada,2010,ativos,2073
+Leste,Mooca,ampliada,2011,aberturas,221
+Leste,Mooca,ampliada,2011,ativos,2238
+Leste,Mooca,ampliada,2012,aberturas,193
+Leste,Mooca,ampliada,2012,ativos,2365
+Leste,Mooca,ampliada,2013,aberturas,156
+Leste,Mooca,ampliada,2013,ativos,2458
+Leste,Mooca,ampliada,2014,aberturas,165
+Leste,Mooca,ampliada,2014,ativos,2547
+Leste,Mooca,ampliada,2015,aberturas,160
+Leste,Mooca,ampliada,2015,ativos,2393
+Leste,Mooca,ampliada,2016,aberturas,165
+Leste,Mooca,ampliada,2016,ativos,2437
+Leste,Mooca,ampliada,2017,aberturas,211
+Leste,Mooca,ampliada,2017,ativos,2552
+Leste,Mooca,ampliada,2018,aberturas,296
+Leste,Mooca,ampliada,2018,ativos,2079
+Leste,Mooca,ampliada,2019,aberturas,380
+Leste,Mooca,ampliada,2019,ativos,2245
+Leste,Mooca,ampliada,2020,aberturas,359
+Leste,Mooca,ampliada,2020,ativos,2422
+Leste,Mooca,ampliada,2021,aberturas,434
+Leste,Mooca,ampliada,2021,ativos,2421
+Leste,Mooca,ampliada,2022,aberturas,461
+Leste,Mooca,ampliada,2022,ativos,2566
+Leste,Mooca,ampliada,2023,aberturas,493
+Leste,Mooca,ampliada,2023,ativos,2721
+Leste,Mooca,ampliada,2024,aberturas,616
+Leste,Mooca,ampliada,2024,ativos,2889
+Leste,Mooca,ampliada,2025,aberturas,544
+Leste,Mooca,ampliada,2025,ativos,3167
+Leste,Mooca,criativa,2010,aberturas,266
+Leste,Mooca,criativa,2010,ativos,2939
+Leste,Mooca,criativa,2011,aberturas,295
+Leste,Mooca,criativa,2011,ativos,3144
+Leste,Mooca,criativa,2012,aberturas,282
+Leste,Mooca,criativa,2012,ativos,3326
+Leste,Mooca,criativa,2013,aberturas,293
+Leste,Mooca,criativa,2013,ativos,3511
+Leste,Mooca,criativa,2014,aberturas,272
+Leste,Mooca,criativa,2014,ativos,3647
+Leste,Mooca,criativa,2015,aberturas,249
+Leste,Mooca,criativa,2015,ativos,3515
+Leste,Mooca,criativa,2016,aberturas,249
+Leste,Mooca,criativa,2016,ativos,3534
+Leste,Mooca,criativa,2017,aberturas,296
+Leste,Mooca,criativa,2017,ativos,3606
+Leste,Mooca,criativa,2018,aberturas,417
+Leste,Mooca,criativa,2018,ativos,3219
+Leste,Mooca,criativa,2019,aberturas,393
+Leste,Mooca,criativa,2019,ativos,3285
+Leste,Mooca,criativa,2020,aberturas,352
+Leste,Mooca,criativa,2020,ativos,3370
+Leste,Mooca,criativa,2021,aberturas,439
+Leste,Mooca,criativa,2021,ativos,3268
+Leste,Mooca,criativa,2022,aberturas,419
+Leste,Mooca,criativa,2022,ativos,3294
+Leste,Mooca,criativa,2023,aberturas,421
+Leste,Mooca,criativa,2023,ativos,3380
+Leste,Mooca,criativa,2024,aberturas,498
+Leste,Mooca,criativa,2024,ativos,3483
+Leste,Mooca,criativa,2025,aberturas,537
+Leste,Mooca,criativa,2025,ativos,3673
+Leste,Mooca,nucleo,2010,aberturas,158
+Leste,Mooca,nucleo,2010,ativos,1136
+Leste,Mooca,nucleo,2011,aberturas,210
+Leste,Mooca,nucleo,2011,ativos,1322
+Leste,Mooca,nucleo,2012,aberturas,271
+Leste,Mooca,nucleo,2012,ativos,1571
+Leste,Mooca,nucleo,2013,aberturas,306
+Leste,Mooca,nucleo,2013,ativos,1820
+Leste,Mooca,nucleo,2014,aberturas,298
+Leste,Mooca,nucleo,2014,ativos,2041
+Leste,Mooca,nucleo,2015,aberturas,327
+Leste,Mooca,nucleo,2015,ativos,2201
+Leste,Mooca,nucleo,2016,aberturas,360
+Leste,Mooca,nucleo,2016,ativos,2446
+Leste,Mooca,nucleo,2017,aberturas,356
+Leste,Mooca,nucleo,2017,ativos,2663
+Leste,Mooca,nucleo,2018,aberturas,483
+Leste,Mooca,nucleo,2018,ativos,2691
+Leste,Mooca,nucleo,2019,aberturas,563
+Leste,Mooca,nucleo,2019,ativos,3041
+Leste,Mooca,nucleo,2020,aberturas,486
+Leste,Mooca,nucleo,2020,ativos,3359
+Leste,Mooca,nucleo,2021,aberturas,712
+Leste,Mooca,nucleo,2021,ativos,3685
+Leste,Mooca,nucleo,2022,aberturas,722
+Leste,Mooca,nucleo,2022,ativos,4065
+Leste,Mooca,nucleo,2023,aberturas,687
+Leste,Mooca,nucleo,2023,ativos,4356
+Leste,Mooca,nucleo,2024,aberturas,776
+Leste,Mooca,nucleo,2024,ativos,4659
+Leste,Mooca,nucleo,2025,aberturas,787
+Leste,Mooca,nucleo,2025,ativos,4986
+Leste,Mooca,total,2010,aberturas,6953
+Leste,Mooca,total,2010,ativos,75423
+Leste,Mooca,total,2011,aberturas,9858
+Leste,Mooca,total,2011,ativos,83450
+Leste,Mooca,total,2012,aberturas,8913
+Leste,Mooca,total,2012,ativos,90483
+Leste,Mooca,total,2013,aberturas,9272
+Leste,Mooca,total,2013,ativos,97318
+Leste,Mooca,total,2014,aberturas,9624
+Leste,Mooca,total,2014,ativos,103905
+Leste,Mooca,total,2015,aberturas,10466
+Leste,Mooca,total,2015,ativos,102974
+Leste,Mooca,total,2016,aberturas,10439
+Leste,Mooca,total,2016,ativos,108620
+Leste,Mooca,total,2017,aberturas,11710
+Leste,Mooca,total,2017,ativos,115192
+Leste,Mooca,total,2018,aberturas,13560
+Leste,Mooca,total,2018,ativos,100932
+Leste,Mooca,total,2019,aberturas,16065
+Leste,Mooca,total,2019,ativos,108796
+Leste,Mooca,total,2020,aberturas,15381
+Leste,Mooca,total,2020,ativos,117014
+Leste,Mooca,total,2021,aberturas,18985
+Leste,Mooca,total,2021,ativos,117040
+Leste,Mooca,total,2022,aberturas,19372
+Leste,Mooca,total,2022,ativos,122997
+Leste,Mooca,total,2023,aberturas,20133
+Leste,Mooca,total,2023,ativos,128949
+Leste,Mooca,total,2024,aberturas,24229
+Leste,Mooca,total,2024,ativos,136092
+Leste,Mooca,total,2025,aberturas,26876
+Leste,Mooca,total,2025,ativos,150524
+Leste,Penha,ampliada,2010,aberturas,145
+Leste,Penha,ampliada,2010,ativos,1429
+Leste,Penha,ampliada,2011,aberturas,168
+Leste,Penha,ampliada,2011,ativos,1557
+Leste,Penha,ampliada,2012,aberturas,155
+Leste,Penha,ampliada,2012,ativos,1681
+Leste,Penha,ampliada,2013,aberturas,154
+Leste,Penha,ampliada,2013,ativos,1781
+Leste,Penha,ampliada,2014,aberturas,134
+Leste,Penha,ampliada,2014,ativos,1870
+Leste,Penha,ampliada,2015,aberturas,148
+Leste,Penha,ampliada,2015,ativos,1776
+Leste,Penha,ampliada,2016,aberturas,150
+Leste,Penha,ampliada,2016,ativos,1816
+Leste,Penha,ampliada,2017,aberturas,148
+Leste,Penha,ampliada,2017,ativos,1877
+Leste,Penha,ampliada,2018,aberturas,181
+Leste,Penha,ampliada,2018,ativos,1510
+Leste,Penha,ampliada,2019,aberturas,244
+Leste,Penha,ampliada,2019,ativos,1606
+Leste,Penha,ampliada,2020,aberturas,245
+Leste,Penha,ampliada,2020,ativos,1713
+Leste,Penha,ampliada,2021,aberturas,256
+Leste,Penha,ampliada,2021,ativos,1593
+Leste,Penha,ampliada,2022,aberturas,290
+Leste,Penha,ampliada,2022,ativos,1659
+Leste,Penha,ampliada,2023,aberturas,297
+Leste,Penha,ampliada,2023,ativos,1718
+Leste,Penha,ampliada,2024,aberturas,329
+Leste,Penha,ampliada,2024,ativos,1782
+Leste,Penha,ampliada,2025,aberturas,288
+Leste,Penha,ampliada,2025,ativos,1849
+Leste,Penha,criativa,2010,aberturas,186
+Leste,Penha,criativa,2010,ativos,1789
+Leste,Penha,criativa,2011,aberturas,219
+Leste,Penha,criativa,2011,ativos,1947
+Leste,Penha,criativa,2012,aberturas,185
+Leste,Penha,criativa,2012,ativos,2074
+Leste,Penha,criativa,2013,aberturas,170
+Leste,Penha,criativa,2013,ativos,2185
+Leste,Penha,criativa,2014,aberturas,189
+Leste,Penha,criativa,2014,ativos,2292
+Leste,Penha,criativa,2015,aberturas,183
+Leste,Penha,criativa,2015,ativos,2218
+Leste,Penha,criativa,2016,aberturas,183
+Leste,Penha,criativa,2016,ativos,2277
+Leste,Penha,criativa,2017,aberturas,166
+Leste,Penha,criativa,2017,ativos,2329
+Leste,Penha,criativa,2018,aberturas,199
+Leste,Penha,criativa,2018,ativos,1936
+Leste,Penha,criativa,2019,aberturas,237
+Leste,Penha,criativa,2019,ativos,2006
+Leste,Penha,criativa,2020,aberturas,237
+Leste,Penha,criativa,2020,ativos,2064
+Leste,Penha,criativa,2021,aberturas,310
+Leste,Penha,criativa,2021,ativos,2006
+Leste,Penha,criativa,2022,aberturas,260
+Leste,Penha,criativa,2022,ativos,2020
+Leste,Penha,criativa,2023,aberturas,257
+Leste,Penha,criativa,2023,ativos,2065
+Leste,Penha,criativa,2024,aberturas,307
+Leste,Penha,criativa,2024,ativos,2101
+Leste,Penha,criativa,2025,aberturas,315
+Leste,Penha,criativa,2025,ativos,2208
+Leste,Penha,nucleo,2010,aberturas,114
+Leste,Penha,nucleo,2010,ativos,552
+Leste,Penha,nucleo,2011,aberturas,148
+Leste,Penha,nucleo,2011,ativos,693
+Leste,Penha,nucleo,2012,aberturas,194
+Leste,Penha,nucleo,2012,ativos,875
+Leste,Penha,nucleo,2013,aberturas,183
+Leste,Penha,nucleo,2013,ativos,1033
+Leste,Penha,nucleo,2014,aberturas,244
+Leste,Penha,nucleo,2014,ativos,1233
+Leste,Penha,nucleo,2015,aberturas,232
+Leste,Penha,nucleo,2015,ativos,1376
+Leste,Penha,nucleo,2016,aberturas,244
+Leste,Penha,nucleo,2016,ativos,1534
+Leste,Penha,nucleo,2017,aberturas,264
+Leste,Penha,nucleo,2017,ativos,1719
+Leste,Penha,nucleo,2018,aberturas,324
+Leste,Penha,nucleo,2018,ativos,1671
+Leste,Penha,nucleo,2019,aberturas,354
+Leste,Penha,nucleo,2019,ativos,1892
+Leste,Penha,nucleo,2020,aberturas,356
+Leste,Penha,nucleo,2020,ativos,2117
+Leste,Penha,nucleo,2021,aberturas,511
+Leste,Penha,nucleo,2021,ativos,2306
+Leste,Penha,nucleo,2022,aberturas,528
+Leste,Penha,nucleo,2022,ativos,2543
+Leste,Penha,nucleo,2023,aberturas,499
+Leste,Penha,nucleo,2023,ativos,2728
+Leste,Penha,nucleo,2024,aberturas,604
+Leste,Penha,nucleo,2024,ativos,2980
+Leste,Penha,nucleo,2025,aberturas,662
+Leste,Penha,nucleo,2025,ativos,3320
+Leste,Penha,total,2010,aberturas,4773
+Leste,Penha,total,2010,ativos,40554
+Leste,Penha,total,2011,aberturas,6977
+Leste,Penha,total,2011,ativos,46611
+Leste,Penha,total,2012,aberturas,6208
+Leste,Penha,total,2012,ativos,51859
+Leste,Penha,total,2013,aberturas,6585
+Leste,Penha,total,2013,ativos,56956
+Leste,Penha,total,2014,aberturas,6939
+Leste,Penha,total,2014,ativos,62078
+Leste,Penha,total,2015,aberturas,7517
+Leste,Penha,total,2015,ativos,62731
+Leste,Penha,total,2016,aberturas,7509
+Leste,Penha,total,2016,ativos,66984
+Leste,Penha,total,2017,aberturas,7987
+Leste,Penha,total,2017,ativos,71438
+Leste,Penha,total,2018,aberturas,9432
+Leste,Penha,total,2018,ativos,61412
+Leste,Penha,total,2019,aberturas,11912
+Leste,Penha,total,2019,ativos,67962
+Leste,Penha,total,2020,aberturas,12568
+Leste,Penha,total,2020,ativos,75795
+Leste,Penha,total,2021,aberturas,14793
+Leste,Penha,total,2021,ativos,76686
+Leste,Penha,total,2022,aberturas,14330
+Leste,Penha,total,2022,ativos,80622
+Leste,Penha,total,2023,aberturas,14911
+Leste,Penha,total,2023,ativos,83690
+Leste,Penha,total,2024,aberturas,16627
+Leste,Penha,total,2024,ativos,87082
+Leste,Penha,total,2025,aberturas,19134
+Leste,Penha,total,2025,ativos,95719
+Leste,Sapopemba,ampliada,2010,aberturas,51
+Leste,Sapopemba,ampliada,2010,ativos,323
+Leste,Sapopemba,ampliada,2011,aberturas,59
+Leste,Sapopemba,ampliada,2011,ativos,378
+Leste,Sapopemba,ampliada,2012,aberturas,39
+Leste,Sapopemba,ampliada,2012,ativos,408
+Leste,Sapopemba,ampliada,2013,aberturas,40
+Leste,Sapopemba,ampliada,2013,ativos,435
+Leste,Sapopemba,ampliada,2014,aberturas,56
+Leste,Sapopemba,ampliada,2014,ativos,474
+Leste,Sapopemba,ampliada,2015,aberturas,36
+Leste,Sapopemba,ampliada,2015,ativos,465
+Leste,Sapopemba,ampliada,2016,aberturas,51
+Leste,Sapopemba,ampliada,2016,ativos,489
+Leste,Sapopemba,ampliada,2017,aberturas,58
+Leste,Sapopemba,ampliada,2017,ativos,506
+Leste,Sapopemba,ampliada,2018,aberturas,61
+Leste,Sapopemba,ampliada,2018,ativos,394
+Leste,Sapopemba,ampliada,2019,aberturas,89
+Leste,Sapopemba,ampliada,2019,ativos,440
+Leste,Sapopemba,ampliada,2020,aberturas,80
+Leste,Sapopemba,ampliada,2020,ativos,484
+Leste,Sapopemba,ampliada,2021,aberturas,96
+Leste,Sapopemba,ampliada,2021,ativos,479
+Leste,Sapopemba,ampliada,2022,aberturas,101
+Leste,Sapopemba,ampliada,2022,ativos,495
+Leste,Sapopemba,ampliada,2023,aberturas,86
+Leste,Sapopemba,ampliada,2023,ativos,489
+Leste,Sapopemba,ampliada,2024,aberturas,88
+Leste,Sapopemba,ampliada,2024,ativos,493
+Leste,Sapopemba,ampliada,2025,aberturas,106
+Leste,Sapopemba,ampliada,2025,ativos,521
+Leste,Sapopemba,criativa,2010,aberturas,56
+Leste,Sapopemba,criativa,2010,ativos,400
+Leste,Sapopemba,criativa,2011,aberturas,55
+Leste,Sapopemba,criativa,2011,ativos,441
+Leste,Sapopemba,criativa,2012,aberturas,55
+Leste,Sapopemba,criativa,2012,ativos,479
+Leste,Sapopemba,criativa,2013,aberturas,46
+Leste,Sapopemba,criativa,2013,ativos,504
+Leste,Sapopemba,criativa,2014,aberturas,50
+Leste,Sapopemba,criativa,2014,ativos,540
+Leste,Sapopemba,criativa,2015,aberturas,39
+Leste,Sapopemba,criativa,2015,ativos,513
+Leste,Sapopemba,criativa,2016,aberturas,41
+Leste,Sapopemba,criativa,2016,ativos,520
+Leste,Sapopemba,criativa,2017,aberturas,44
+Leste,Sapopemba,criativa,2017,ativos,536
+Leste,Sapopemba,criativa,2018,aberturas,43
+Leste,Sapopemba,criativa,2018,ativos,444
+Leste,Sapopemba,criativa,2019,aberturas,75
+Leste,Sapopemba,criativa,2019,ativos,466
+Leste,Sapopemba,criativa,2020,aberturas,53
+Leste,Sapopemba,criativa,2020,ativos,479
+Leste,Sapopemba,criativa,2021,aberturas,93
+Leste,Sapopemba,criativa,2021,ativos,454
+Leste,Sapopemba,criativa,2022,aberturas,78
+Leste,Sapopemba,criativa,2022,ativos,488
+Leste,Sapopemba,criativa,2023,aberturas,77
+Leste,Sapopemba,criativa,2023,ativos,498
+Leste,Sapopemba,criativa,2024,aberturas,73
+Leste,Sapopemba,criativa,2024,ativos,493
+Leste,Sapopemba,criativa,2025,aberturas,83
+Leste,Sapopemba,criativa,2025,ativos,524
+Leste,Sapopemba,nucleo,2010,aberturas,30
+Leste,Sapopemba,nucleo,2010,ativos,107
+Leste,Sapopemba,nucleo,2011,aberturas,44
+Leste,Sapopemba,nucleo,2011,ativos,149
+Leste,Sapopemba,nucleo,2012,aberturas,36
+Leste,Sapopemba,nucleo,2012,ativos,178
+Leste,Sapopemba,nucleo,2013,aberturas,67
+Leste,Sapopemba,nucleo,2013,ativos,240
+Leste,Sapopemba,nucleo,2014,aberturas,61
+Leste,Sapopemba,nucleo,2014,ativos,288
+Leste,Sapopemba,nucleo,2015,aberturas,55
+Leste,Sapopemba,nucleo,2015,ativos,321
+Leste,Sapopemba,nucleo,2016,aberturas,62
+Leste,Sapopemba,nucleo,2016,ativos,357
+Leste,Sapopemba,nucleo,2017,aberturas,70
+Leste,Sapopemba,nucleo,2017,ativos,405
+Leste,Sapopemba,nucleo,2018,aberturas,108
+Leste,Sapopemba,nucleo,2018,ativos,409
+Leste,Sapopemba,nucleo,2019,aberturas,138
+Leste,Sapopemba,nucleo,2019,ativos,493
+Leste,Sapopemba,nucleo,2020,aberturas,112
+Leste,Sapopemba,nucleo,2020,ativos,572
+Leste,Sapopemba,nucleo,2021,aberturas,153
+Leste,Sapopemba,nucleo,2021,ativos,647
+Leste,Sapopemba,nucleo,2022,aberturas,169
+Leste,Sapopemba,nucleo,2022,ativos,716
+Leste,Sapopemba,nucleo,2023,aberturas,172
+Leste,Sapopemba,nucleo,2023,ativos,790
+Leste,Sapopemba,nucleo,2024,aberturas,210
+Leste,Sapopemba,nucleo,2024,ativos,868
+Leste,Sapopemba,nucleo,2025,aberturas,228
+Leste,Sapopemba,nucleo,2025,ativos,988
+Leste,Sapopemba,total,2010,aberturas,1908
+Leste,Sapopemba,total,2010,ativos,12798
+Leste,Sapopemba,total,2011,aberturas,2640
+Leste,Sapopemba,total,2011,ativos,15180
+Leste,Sapopemba,total,2012,aberturas,2528
+Leste,Sapopemba,total,2012,ativos,17379
+Leste,Sapopemba,total,2013,aberturas,2642
+Leste,Sapopemba,total,2013,ativos,19516
+Leste,Sapopemba,total,2014,aberturas,2860
+Leste,Sapopemba,total,2014,ativos,21706
+Leste,Sapopemba,total,2015,aberturas,3148
+Leste,Sapopemba,total,2015,ativos,22577
+Leste,Sapopemba,total,2016,aberturas,3150
+Leste,Sapopemba,total,2016,ativos,24566
+Leste,Sapopemba,total,2017,aberturas,3277
+Leste,Sapopemba,total,2017,ativos,26482
+Leste,Sapopemba,total,2018,aberturas,4216
+Leste,Sapopemba,total,2018,ativos,23394
+Leste,Sapopemba,total,2019,aberturas,5375
+Leste,Sapopemba,total,2019,ativos,26641
+Leste,Sapopemba,total,2020,aberturas,5842
+Leste,Sapopemba,total,2020,ativos,30726
+Leste,Sapopemba,total,2021,aberturas,6650
+Leste,Sapopemba,total,2021,ativos,31443
+Leste,Sapopemba,total,2022,aberturas,6398
+Leste,Sapopemba,total,2022,ativos,33040
+Leste,Sapopemba,total,2023,aberturas,6459
+Leste,Sapopemba,total,2023,ativos,34000
+Leste,Sapopemba,total,2024,aberturas,7237
+Leste,Sapopemba,total,2024,ativos,35046
+Leste,Sapopemba,total,2025,aberturas,8626
+Leste,Sapopemba,total,2025,ativos,38785
+Leste,São Mateus,ampliada,2010,aberturas,60
+Leste,São Mateus,ampliada,2010,ativos,474
+Leste,São Mateus,ampliada,2011,aberturas,90
+Leste,São Mateus,ampliada,2011,ativos,550
+Leste,São Mateus,ampliada,2012,aberturas,71
+Leste,São Mateus,ampliada,2012,ativos,613
+Leste,São Mateus,ampliada,2013,aberturas,71
+Leste,São Mateus,ampliada,2013,ativos,666
+Leste,São Mateus,ampliada,2014,aberturas,54
+Leste,São Mateus,ampliada,2014,ativos,696
+Leste,São Mateus,ampliada,2015,aberturas,75
+Leste,São Mateus,ampliada,2015,ativos,698
+Leste,São Mateus,ampliada,2016,aberturas,72
+Leste,São Mateus,ampliada,2016,ativos,741
+Leste,São Mateus,ampliada,2017,aberturas,83
+Leste,São Mateus,ampliada,2017,ativos,768
+Leste,São Mateus,ampliada,2018,aberturas,95
+Leste,São Mateus,ampliada,2018,ativos,618
+Leste,São Mateus,ampliada,2019,aberturas,122
+Leste,São Mateus,ampliada,2019,ativos,667
+Leste,São Mateus,ampliada,2020,aberturas,121
+Leste,São Mateus,ampliada,2020,ativos,731
+Leste,São Mateus,ampliada,2021,aberturas,178
+Leste,São Mateus,ampliada,2021,ativos,721
+Leste,São Mateus,ampliada,2022,aberturas,150
+Leste,São Mateus,ampliada,2022,ativos,765
+Leste,São Mateus,ampliada,2023,aberturas,160
+Leste,São Mateus,ampliada,2023,ativos,788
+Leste,São Mateus,ampliada,2024,aberturas,155
+Leste,São Mateus,ampliada,2024,ativos,797
+Leste,São Mateus,ampliada,2025,aberturas,182
+Leste,São Mateus,ampliada,2025,ativos,859
+Leste,São Mateus,criativa,2010,aberturas,64
+Leste,São Mateus,criativa,2010,ativos,542
+Leste,São Mateus,criativa,2011,aberturas,91
+Leste,São Mateus,criativa,2011,ativos,619
+Leste,São Mateus,criativa,2012,aberturas,68
+Leste,São Mateus,criativa,2012,ativos,666
+Leste,São Mateus,criativa,2013,aberturas,67
+Leste,São Mateus,criativa,2013,ativos,703
+Leste,São Mateus,criativa,2014,aberturas,104
+Leste,São Mateus,criativa,2014,ativos,775
+Leste,São Mateus,criativa,2015,aberturas,91
+Leste,São Mateus,criativa,2015,ativos,772
+Leste,São Mateus,criativa,2016,aberturas,77
+Leste,São Mateus,criativa,2016,ativos,794
+Leste,São Mateus,criativa,2017,aberturas,69
+Leste,São Mateus,criativa,2017,ativos,823
+Leste,São Mateus,criativa,2018,aberturas,76
+Leste,São Mateus,criativa,2018,ativos,699
+Leste,São Mateus,criativa,2019,aberturas,90
+Leste,São Mateus,criativa,2019,ativos,715
+Leste,São Mateus,criativa,2020,aberturas,94
+Leste,São Mateus,criativa,2020,ativos,708
+Leste,São Mateus,criativa,2021,aberturas,104
+Leste,São Mateus,criativa,2021,ativos,638
+Leste,São Mateus,criativa,2022,aberturas,122
+Leste,São Mateus,criativa,2022,ativos,693
+Leste,São Mateus,criativa,2023,aberturas,120
+Leste,São Mateus,criativa,2023,ativos,722
+Leste,São Mateus,criativa,2024,aberturas,140
+Leste,São Mateus,criativa,2024,ativos,773
+Leste,São Mateus,criativa,2025,aberturas,129
+Leste,São Mateus,criativa,2025,ativos,802
+Leste,São Mateus,nucleo,2010,aberturas,42
+Leste,São Mateus,nucleo,2010,ativos,142
+Leste,São Mateus,nucleo,2011,aberturas,59
+Leste,São Mateus,nucleo,2011,ativos,199
+Leste,São Mateus,nucleo,2012,aberturas,67
+Leste,São Mateus,nucleo,2012,ativos,262
+Leste,São Mateus,nucleo,2013,aberturas,73
+Leste,São Mateus,nucleo,2013,ativos,326
+Leste,São Mateus,nucleo,2014,aberturas,87
+Leste,São Mateus,nucleo,2014,ativos,394
+Leste,São Mateus,nucleo,2015,aberturas,91
+Leste,São Mateus,nucleo,2015,ativos,456
+Leste,São Mateus,nucleo,2016,aberturas,92
+Leste,São Mateus,nucleo,2016,ativos,510
+Leste,São Mateus,nucleo,2017,aberturas,96
+Leste,São Mateus,nucleo,2017,ativos,581
+Leste,São Mateus,nucleo,2018,aberturas,114
+Leste,São Mateus,nucleo,2018,ativos,548
+Leste,São Mateus,nucleo,2019,aberturas,140
+Leste,São Mateus,nucleo,2019,ativos,628
+Leste,São Mateus,nucleo,2020,aberturas,112
+Leste,São Mateus,nucleo,2020,ativos,697
+Leste,São Mateus,nucleo,2021,aberturas,186
+Leste,São Mateus,nucleo,2021,ativos,756
+Leste,São Mateus,nucleo,2022,aberturas,247
+Leste,São Mateus,nucleo,2022,ativos,884
+Leste,São Mateus,nucleo,2023,aberturas,230
+Leste,São Mateus,nucleo,2023,ativos,984
+Leste,São Mateus,nucleo,2024,aberturas,252
+Leste,São Mateus,nucleo,2024,ativos,1059
+Leste,São Mateus,nucleo,2025,aberturas,265
+Leste,São Mateus,nucleo,2025,ativos,1180
+Leste,São Mateus,total,2010,aberturas,2914
+Leste,São Mateus,total,2010,ativos,17615
+Leste,São Mateus,total,2011,aberturas,4357
+Leste,São Mateus,total,2011,ativos,21576
+Leste,São Mateus,total,2012,aberturas,4001
+Leste,São Mateus,total,2012,ativos,25119
+Leste,São Mateus,total,2013,aberturas,4233
+Leste,São Mateus,total,2013,ativos,28493
+Leste,São Mateus,total,2014,aberturas,4188
+Leste,São Mateus,total,2014,ativos,31649
+Leste,São Mateus,total,2015,aberturas,4656
+Leste,São Mateus,total,2015,ativos,33250
+Leste,São Mateus,total,2016,aberturas,4662
+Leste,São Mateus,total,2016,ativos,36069
+Leste,São Mateus,total,2017,aberturas,4605
+Leste,São Mateus,total,2017,ativos,38677
+Leste,São Mateus,total,2018,aberturas,5842
+Leste,São Mateus,total,2018,ativos,33912
+Leste,São Mateus,total,2019,aberturas,7704
+Leste,São Mateus,total,2019,ativos,38619
+Leste,São Mateus,total,2020,aberturas,8452
+Leste,São Mateus,total,2020,ativos,44394
+Leste,São Mateus,total,2021,aberturas,10192
+Leste,São Mateus,total,2021,ativos,45627
+Leste,São Mateus,total,2022,aberturas,9680
+Leste,São Mateus,total,2022,ativos,48370
+Leste,São Mateus,total,2023,aberturas,9840
+Leste,São Mateus,total,2023,ativos,50008
+Leste,São Mateus,total,2024,aberturas,11082
+Leste,São Mateus,total,2024,ativos,51826
+Leste,São Mateus,total,2025,aberturas,13408
+Leste,São Mateus,total,2025,ativos,58002
+Leste,São Miguel,ampliada,2010,aberturas,63
+Leste,São Miguel,ampliada,2010,ativos,452
+Leste,São Miguel,ampliada,2011,aberturas,100
+Leste,São Miguel,ampliada,2011,ativos,542
+Leste,São Miguel,ampliada,2012,aberturas,76
+Leste,São Miguel,ampliada,2012,ativos,609
+Leste,São Miguel,ampliada,2013,aberturas,61
+Leste,São Miguel,ampliada,2013,ativos,641
+Leste,São Miguel,ampliada,2014,aberturas,54
+Leste,São Miguel,ampliada,2014,ativos,673
+Leste,São Miguel,ampliada,2015,aberturas,65
+Leste,São Miguel,ampliada,2015,ativos,652
+Leste,São Miguel,ampliada,2016,aberturas,70
+Leste,São Miguel,ampliada,2016,ativos,681
+Leste,São Miguel,ampliada,2017,aberturas,52
+Leste,São Miguel,ampliada,2017,ativos,700
+Leste,São Miguel,ampliada,2018,aberturas,89
+Leste,São Miguel,ampliada,2018,ativos,549
+Leste,São Miguel,ampliada,2019,aberturas,107
+Leste,São Miguel,ampliada,2019,ativos,598
+Leste,São Miguel,ampliada,2020,aberturas,118
+Leste,São Miguel,ampliada,2020,ativos,662
+Leste,São Miguel,ampliada,2021,aberturas,147
+Leste,São Miguel,ampliada,2021,ativos,652
+Leste,São Miguel,ampliada,2022,aberturas,148
+Leste,São Miguel,ampliada,2022,ativos,698
+Leste,São Miguel,ampliada,2023,aberturas,128
+Leste,São Miguel,ampliada,2023,ativos,714
+Leste,São Miguel,ampliada,2024,aberturas,146
+Leste,São Miguel,ampliada,2024,ativos,715
+Leste,São Miguel,ampliada,2025,aberturas,130
+Leste,São Miguel,ampliada,2025,ativos,757
+Leste,São Miguel,criativa,2010,aberturas,60
+Leste,São Miguel,criativa,2010,ativos,517
+Leste,São Miguel,criativa,2011,aberturas,82
+Leste,São Miguel,criativa,2011,ativos,584
+Leste,São Miguel,criativa,2012,aberturas,58
+Leste,São Miguel,criativa,2012,ativos,624
+Leste,São Miguel,criativa,2013,aberturas,57
+Leste,São Miguel,criativa,2013,ativos,663
+Leste,São Miguel,criativa,2014,aberturas,64
+Leste,São Miguel,criativa,2014,ativos,697
+Leste,São Miguel,criativa,2015,aberturas,58
+Leste,São Miguel,criativa,2015,ativos,658
+Leste,São Miguel,criativa,2016,aberturas,38
+Leste,São Miguel,criativa,2016,ativos,663
+Leste,São Miguel,criativa,2017,aberturas,56
+Leste,São Miguel,criativa,2017,ativos,675
+Leste,São Miguel,criativa,2018,aberturas,58
+Leste,São Miguel,criativa,2018,ativos,537
+Leste,São Miguel,criativa,2019,aberturas,78
+Leste,São Miguel,criativa,2019,ativos,571
+Leste,São Miguel,criativa,2020,aberturas,65
+Leste,São Miguel,criativa,2020,ativos,594
+Leste,São Miguel,criativa,2021,aberturas,116
+Leste,São Miguel,criativa,2021,ativos,563
+Leste,São Miguel,criativa,2022,aberturas,108
+Leste,São Miguel,criativa,2022,ativos,592
+Leste,São Miguel,criativa,2023,aberturas,103
+Leste,São Miguel,criativa,2023,ativos,609
+Leste,São Miguel,criativa,2024,aberturas,116
+Leste,São Miguel,criativa,2024,ativos,623
+Leste,São Miguel,criativa,2025,aberturas,114
+Leste,São Miguel,criativa,2025,ativos,662
+Leste,São Miguel,nucleo,2010,aberturas,32
+Leste,São Miguel,nucleo,2010,ativos,155
+Leste,São Miguel,nucleo,2011,aberturas,49
+Leste,São Miguel,nucleo,2011,ativos,202
+Leste,São Miguel,nucleo,2012,aberturas,58
+Leste,São Miguel,nucleo,2012,ativos,255
+Leste,São Miguel,nucleo,2013,aberturas,61
+Leste,São Miguel,nucleo,2013,ativos,308
+Leste,São Miguel,nucleo,2014,aberturas,79
+Leste,São Miguel,nucleo,2014,ativos,378
+Leste,São Miguel,nucleo,2015,aberturas,72
+Leste,São Miguel,nucleo,2015,ativos,423
+Leste,São Miguel,nucleo,2016,aberturas,96
+Leste,São Miguel,nucleo,2016,ativos,494
+Leste,São Miguel,nucleo,2017,aberturas,88
+Leste,São Miguel,nucleo,2017,ativos,541
+Leste,São Miguel,nucleo,2018,aberturas,139
+Leste,São Miguel,nucleo,2018,ativos,537
+Leste,São Miguel,nucleo,2019,aberturas,144
+Leste,São Miguel,nucleo,2019,ativos,635
+Leste,São Miguel,nucleo,2020,aberturas,137
+Leste,São Miguel,nucleo,2020,ativos,722
+Leste,São Miguel,nucleo,2021,aberturas,183
+Leste,São Miguel,nucleo,2021,ativos,781
+Leste,São Miguel,nucleo,2022,aberturas,214
+Leste,São Miguel,nucleo,2022,ativos,901
+Leste,São Miguel,nucleo,2023,aberturas,211
+Leste,São Miguel,nucleo,2023,ativos,983
+Leste,São Miguel,nucleo,2024,aberturas,225
+Leste,São Miguel,nucleo,2024,ativos,1075
+Leste,São Miguel,nucleo,2025,aberturas,240
+Leste,São Miguel,nucleo,2025,ativos,1169
+Leste,São Miguel,total,2010,aberturas,2658
+Leste,São Miguel,total,2010,ativos,17592
+Leste,São Miguel,total,2011,aberturas,4414
+Leste,São Miguel,total,2011,ativos,21612
+Leste,São Miguel,total,2012,aberturas,3797
+Leste,São Miguel,total,2012,ativos,24943
+Leste,São Miguel,total,2013,aberturas,3918
+Leste,São Miguel,total,2013,ativos,28086
+Leste,São Miguel,total,2014,aberturas,4087
+Leste,São Miguel,total,2014,ativos,31184
+Leste,São Miguel,total,2015,aberturas,4179
+Leste,São Miguel,total,2015,ativos,32177
+Leste,São Miguel,total,2016,aberturas,3943
+Leste,São Miguel,total,2016,ativos,34441
+Leste,São Miguel,total,2017,aberturas,4230
+Leste,São Miguel,total,2017,ativos,36811
+Leste,São Miguel,total,2018,aberturas,5337
+Leste,São Miguel,total,2018,ativos,31080
+Leste,São Miguel,total,2019,aberturas,6986
+Leste,São Miguel,total,2019,ativos,35335
+Leste,São Miguel,total,2020,aberturas,7231
+Leste,São Miguel,total,2020,ativos,40217
+Leste,São Miguel,total,2021,aberturas,8667
+Leste,São Miguel,total,2021,ativos,40228
+Leste,São Miguel,total,2022,aberturas,8722
+Leste,São Miguel,total,2022,ativos,42499
+Leste,São Miguel,total,2023,aberturas,8569
+Leste,São Miguel,total,2023,ativos,43534
+Leste,São Miguel,total,2024,aberturas,9910
+Leste,São Miguel,total,2024,ativos,45121
+Leste,São Miguel,total,2025,aberturas,10942
+Leste,São Miguel,total,2025,ativos,49932
+Leste,Vila Prudente,ampliada,2010,aberturas,68
+Leste,Vila Prudente,ampliada,2010,ativos,713
+Leste,Vila Prudente,ampliada,2011,aberturas,80
+Leste,Vila Prudente,ampliada,2011,ativos,775
+Leste,Vila Prudente,ampliada,2012,aberturas,62
+Leste,Vila Prudente,ampliada,2012,ativos,818
+Leste,Vila Prudente,ampliada,2013,aberturas,58
+Leste,Vila Prudente,ampliada,2013,ativos,853
+Leste,Vila Prudente,ampliada,2014,aberturas,74
+Leste,Vila Prudente,ampliada,2014,ativos,895
+Leste,Vila Prudente,ampliada,2015,aberturas,75
+Leste,Vila Prudente,ampliada,2015,ativos,868
+Leste,Vila Prudente,ampliada,2016,aberturas,81
+Leste,Vila Prudente,ampliada,2016,ativos,908
+Leste,Vila Prudente,ampliada,2017,aberturas,85
+Leste,Vila Prudente,ampliada,2017,ativos,952
+Leste,Vila Prudente,ampliada,2018,aberturas,90
+Leste,Vila Prudente,ampliada,2018,ativos,815
+Leste,Vila Prudente,ampliada,2019,aberturas,131
+Leste,Vila Prudente,ampliada,2019,ativos,863
+Leste,Vila Prudente,ampliada,2020,aberturas,114
+Leste,Vila Prudente,ampliada,2020,ativos,915
+Leste,Vila Prudente,ampliada,2021,aberturas,151
+Leste,Vila Prudente,ampliada,2021,ativos,898
+Leste,Vila Prudente,ampliada,2022,aberturas,144
+Leste,Vila Prudente,ampliada,2022,ativos,933
+Leste,Vila Prudente,ampliada,2023,aberturas,157
+Leste,Vila Prudente,ampliada,2023,ativos,958
+Leste,Vila Prudente,ampliada,2024,aberturas,192
+Leste,Vila Prudente,ampliada,2024,ativos,993
+Leste,Vila Prudente,ampliada,2025,aberturas,1419
+Leste,Vila Prudente,ampliada,2025,ativos,2188
+Leste,Vila Prudente,criativa,2010,aberturas,90
+Leste,Vila Prudente,criativa,2010,ativos,939
+Leste,Vila Prudente,criativa,2011,aberturas,112
+Leste,Vila Prudente,criativa,2011,ativos,1015
+Leste,Vila Prudente,criativa,2012,aberturas,104
+Leste,Vila Prudente,criativa,2012,ativos,1077
+Leste,Vila Prudente,criativa,2013,aberturas,102
+Leste,Vila Prudente,criativa,2013,ativos,1151
+Leste,Vila Prudente,criativa,2014,aberturas,91
+Leste,Vila Prudente,criativa,2014,ativos,1194
+Leste,Vila Prudente,criativa,2015,aberturas,98
+Leste,Vila Prudente,criativa,2015,ativos,1167
+Leste,Vila Prudente,criativa,2016,aberturas,91
+Leste,Vila Prudente,criativa,2016,ativos,1194
+Leste,Vila Prudente,criativa,2017,aberturas,122
+Leste,Vila Prudente,criativa,2017,ativos,1251
+Leste,Vila Prudente,criativa,2018,aberturas,123
+Leste,Vila Prudente,criativa,2018,ativos,1072
+Leste,Vila Prudente,criativa,2019,aberturas,154
+Leste,Vila Prudente,criativa,2019,ativos,1113
+Leste,Vila Prudente,criativa,2020,aberturas,148
+Leste,Vila Prudente,criativa,2020,ativos,1160
+Leste,Vila Prudente,criativa,2021,aberturas,200
+Leste,Vila Prudente,criativa,2021,ativos,1162
+Leste,Vila Prudente,criativa,2022,aberturas,165
+Leste,Vila Prudente,criativa,2022,ativos,1198
+Leste,Vila Prudente,criativa,2023,aberturas,195
+Leste,Vila Prudente,criativa,2023,ativos,1267
+Leste,Vila Prudente,criativa,2024,aberturas,238
+Leste,Vila Prudente,criativa,2024,ativos,1339
+Leste,Vila Prudente,criativa,2025,aberturas,218
+Leste,Vila Prudente,criativa,2025,ativos,1431
+Leste,Vila Prudente,nucleo,2010,aberturas,59
+Leste,Vila Prudente,nucleo,2010,ativos,310
+Leste,Vila Prudente,nucleo,2011,aberturas,69
+Leste,Vila Prudente,nucleo,2011,ativos,370
+Leste,Vila Prudente,nucleo,2012,aberturas,94
+Leste,Vila Prudente,nucleo,2012,ativos,459
+Leste,Vila Prudente,nucleo,2013,aberturas,105
+Leste,Vila Prudente,nucleo,2013,ativos,554
+Leste,Vila Prudente,nucleo,2014,aberturas,117
+Leste,Vila Prudente,nucleo,2014,ativos,648
+Leste,Vila Prudente,nucleo,2015,aberturas,132
+Leste,Vila Prudente,nucleo,2015,ativos,736
+Leste,Vila Prudente,nucleo,2016,aberturas,152
+Leste,Vila Prudente,nucleo,2016,ativos,855
+Leste,Vila Prudente,nucleo,2017,aberturas,161
+Leste,Vila Prudente,nucleo,2017,ativos,972
+Leste,Vila Prudente,nucleo,2018,aberturas,169
+Leste,Vila Prudente,nucleo,2018,ativos,978
+Leste,Vila Prudente,nucleo,2019,aberturas,241
+Leste,Vila Prudente,nucleo,2019,ativos,1154
+Leste,Vila Prudente,nucleo,2020,aberturas,241
+Leste,Vila Prudente,nucleo,2020,ativos,1321
+Leste,Vila Prudente,nucleo,2021,aberturas,318
+Leste,Vila Prudente,nucleo,2021,ativos,1461
+Leste,Vila Prudente,nucleo,2022,aberturas,319
+Leste,Vila Prudente,nucleo,2022,ativos,1658
+Leste,Vila Prudente,nucleo,2023,aberturas,317
+Leste,Vila Prudente,nucleo,2023,ativos,1798
+Leste,Vila Prudente,nucleo,2024,aberturas,350
+Leste,Vila Prudente,nucleo,2024,ativos,1945
+Leste,Vila Prudente,nucleo,2025,aberturas,393
+Leste,Vila Prudente,nucleo,2025,ativos,2141
+Leste,Vila Prudente,total,2010,aberturas,2331
+Leste,Vila Prudente,total,2010,ativos,21385
+Leste,Vila Prudente,total,2011,aberturas,3077
+Leste,Vila Prudente,total,2011,ativos,23944
+Leste,Vila Prudente,total,2012,aberturas,2758
+Leste,Vila Prudente,total,2012,ativos,26125
+Leste,Vila Prudente,total,2013,aberturas,3113
+Leste,Vila Prudente,total,2013,ativos,28479
+Leste,Vila Prudente,total,2014,aberturas,3339
+Leste,Vila Prudente,total,2014,ativos,30827
+Leste,Vila Prudente,total,2015,aberturas,3748
+Leste,Vila Prudente,total,2015,ativos,31252
+Leste,Vila Prudente,total,2016,aberturas,3937
+Leste,Vila Prudente,total,2016,ativos,33564
+Leste,Vila Prudente,total,2017,aberturas,4167
+Leste,Vila Prudente,total,2017,ativos,35924
+Leste,Vila Prudente,total,2018,aberturas,4960
+Leste,Vila Prudente,total,2018,ativos,32213
+Leste,Vila Prudente,total,2019,aberturas,6357
+Leste,Vila Prudente,total,2019,ativos,35719
+Leste,Vila Prudente,total,2020,aberturas,6571
+Leste,Vila Prudente,total,2020,ativos,39737
+Leste,Vila Prudente,total,2021,aberturas,7624
+Leste,Vila Prudente,total,2021,ativos,40726
+Leste,Vila Prudente,total,2022,aberturas,7354
+Leste,Vila Prudente,total,2022,ativos,42985
+Leste,Vila Prudente,total,2023,aberturas,7564
+Leste,Vila Prudente,total,2023,ativos,44914
+Leste,Vila Prudente,total,2024,aberturas,8596
+Leste,Vila Prudente,total,2024,ativos,47053
+Leste,Vila Prudente,total,2025,aberturas,10859
+Leste,Vila Prudente,total,2025,ativos,52503
+Norte,Casa Verde/Cachoeirinha,ampliada,2010,aberturas,84
+Norte,Casa Verde/Cachoeirinha,ampliada,2010,ativos,947
+Norte,Casa Verde/Cachoeirinha,ampliada,2011,aberturas,107
+Norte,Casa Verde/Cachoeirinha,ampliada,2011,ativos,1023
+Norte,Casa Verde/Cachoeirinha,ampliada,2012,aberturas,111
+Norte,Casa Verde/Cachoeirinha,ampliada,2012,ativos,1113
+Norte,Casa Verde/Cachoeirinha,ampliada,2013,aberturas,90
+Norte,Casa Verde/Cachoeirinha,ampliada,2013,ativos,1174
+Norte,Casa Verde/Cachoeirinha,ampliada,2014,aberturas,70
+Norte,Casa Verde/Cachoeirinha,ampliada,2014,ativos,1198
+Norte,Casa Verde/Cachoeirinha,ampliada,2015,aberturas,87
+Norte,Casa Verde/Cachoeirinha,ampliada,2015,ativos,1142
+Norte,Casa Verde/Cachoeirinha,ampliada,2016,aberturas,84
+Norte,Casa Verde/Cachoeirinha,ampliada,2016,ativos,1175
+Norte,Casa Verde/Cachoeirinha,ampliada,2017,aberturas,93
+Norte,Casa Verde/Cachoeirinha,ampliada,2017,ativos,1206
+Norte,Casa Verde/Cachoeirinha,ampliada,2018,aberturas,111
+Norte,Casa Verde/Cachoeirinha,ampliada,2018,ativos,975
+Norte,Casa Verde/Cachoeirinha,ampliada,2019,aberturas,158
+Norte,Casa Verde/Cachoeirinha,ampliada,2019,ativos,1038
+Norte,Casa Verde/Cachoeirinha,ampliada,2020,aberturas,117
+Norte,Casa Verde/Cachoeirinha,ampliada,2020,ativos,1075
+Norte,Casa Verde/Cachoeirinha,ampliada,2021,aberturas,159
+Norte,Casa Verde/Cachoeirinha,ampliada,2021,ativos,1018
+Norte,Casa Verde/Cachoeirinha,ampliada,2022,aberturas,169
+Norte,Casa Verde/Cachoeirinha,ampliada,2022,ativos,1009
+Norte,Casa Verde/Cachoeirinha,ampliada,2023,aberturas,155
+Norte,Casa Verde/Cachoeirinha,ampliada,2023,ativos,1010
+Norte,Casa Verde/Cachoeirinha,ampliada,2024,aberturas,178
+Norte,Casa Verde/Cachoeirinha,ampliada,2024,ativos,1028
+Norte,Casa Verde/Cachoeirinha,ampliada,2025,aberturas,186
+Norte,Casa Verde/Cachoeirinha,ampliada,2025,ativos,1094
+Norte,Casa Verde/Cachoeirinha,criativa,2010,aberturas,106
+Norte,Casa Verde/Cachoeirinha,criativa,2010,ativos,1107
+Norte,Casa Verde/Cachoeirinha,criativa,2011,aberturas,127
+Norte,Casa Verde/Cachoeirinha,criativa,2011,ativos,1203
+Norte,Casa Verde/Cachoeirinha,criativa,2012,aberturas,126
+Norte,Casa Verde/Cachoeirinha,criativa,2012,ativos,1303
+Norte,Casa Verde/Cachoeirinha,criativa,2013,aberturas,128
+Norte,Casa Verde/Cachoeirinha,criativa,2013,ativos,1383
+Norte,Casa Verde/Cachoeirinha,criativa,2014,aberturas,115
+Norte,Casa Verde/Cachoeirinha,criativa,2014,ativos,1440
+Norte,Casa Verde/Cachoeirinha,criativa,2015,aberturas,127
+Norte,Casa Verde/Cachoeirinha,criativa,2015,ativos,1408
+Norte,Casa Verde/Cachoeirinha,criativa,2016,aberturas,122
+Norte,Casa Verde/Cachoeirinha,criativa,2016,ativos,1451
+Norte,Casa Verde/Cachoeirinha,criativa,2017,aberturas,126
+Norte,Casa Verde/Cachoeirinha,criativa,2017,ativos,1513
+Norte,Casa Verde/Cachoeirinha,criativa,2018,aberturas,121
+Norte,Casa Verde/Cachoeirinha,criativa,2018,ativos,1234
+Norte,Casa Verde/Cachoeirinha,criativa,2019,aberturas,158
+Norte,Casa Verde/Cachoeirinha,criativa,2019,ativos,1252
+Norte,Casa Verde/Cachoeirinha,criativa,2020,aberturas,145
+Norte,Casa Verde/Cachoeirinha,criativa,2020,ativos,1305
+Norte,Casa Verde/Cachoeirinha,criativa,2021,aberturas,182
+Norte,Casa Verde/Cachoeirinha,criativa,2021,ativos,1265
+Norte,Casa Verde/Cachoeirinha,criativa,2022,aberturas,186
+Norte,Casa Verde/Cachoeirinha,criativa,2022,ativos,1293
+Norte,Casa Verde/Cachoeirinha,criativa,2023,aberturas,174
+Norte,Casa Verde/Cachoeirinha,criativa,2023,ativos,1321
+Norte,Casa Verde/Cachoeirinha,criativa,2024,aberturas,180
+Norte,Casa Verde/Cachoeirinha,criativa,2024,ativos,1331
+Norte,Casa Verde/Cachoeirinha,criativa,2025,aberturas,198
+Norte,Casa Verde/Cachoeirinha,criativa,2025,ativos,1400
+Norte,Casa Verde/Cachoeirinha,nucleo,2010,aberturas,81
+Norte,Casa Verde/Cachoeirinha,nucleo,2010,ativos,512
+Norte,Casa Verde/Cachoeirinha,nucleo,2011,aberturas,84
+Norte,Casa Verde/Cachoeirinha,nucleo,2011,ativos,592
+Norte,Casa Verde/Cachoeirinha,nucleo,2012,aberturas,143
+Norte,Casa Verde/Cachoeirinha,nucleo,2012,ativos,718
+Norte,Casa Verde/Cachoeirinha,nucleo,2013,aberturas,161
+Norte,Casa Verde/Cachoeirinha,nucleo,2013,ativos,856
+Norte,Casa Verde/Cachoeirinha,nucleo,2014,aberturas,166
+Norte,Casa Verde/Cachoeirinha,nucleo,2014,ativos,994
+Norte,Casa Verde/Cachoeirinha,nucleo,2015,aberturas,179
+Norte,Casa Verde/Cachoeirinha,nucleo,2015,ativos,1098
+Norte,Casa Verde/Cachoeirinha,nucleo,2016,aberturas,183
+Norte,Casa Verde/Cachoeirinha,nucleo,2016,ativos,1219
+Norte,Casa Verde/Cachoeirinha,nucleo,2017,aberturas,185
+Norte,Casa Verde/Cachoeirinha,nucleo,2017,ativos,1319
+Norte,Casa Verde/Cachoeirinha,nucleo,2018,aberturas,250
+Norte,Casa Verde/Cachoeirinha,nucleo,2018,ativos,1308
+Norte,Casa Verde/Cachoeirinha,nucleo,2019,aberturas,309
+Norte,Casa Verde/Cachoeirinha,nucleo,2019,ativos,1516
+Norte,Casa Verde/Cachoeirinha,nucleo,2020,aberturas,272
+Norte,Casa Verde/Cachoeirinha,nucleo,2020,ativos,1703
+Norte,Casa Verde/Cachoeirinha,nucleo,2021,aberturas,363
+Norte,Casa Verde/Cachoeirinha,nucleo,2021,ativos,1841
+Norte,Casa Verde/Cachoeirinha,nucleo,2022,aberturas,372
+Norte,Casa Verde/Cachoeirinha,nucleo,2022,ativos,2039
+Norte,Casa Verde/Cachoeirinha,nucleo,2023,aberturas,381
+Norte,Casa Verde/Cachoeirinha,nucleo,2023,ativos,2196
+Norte,Casa Verde/Cachoeirinha,nucleo,2024,aberturas,430
+Norte,Casa Verde/Cachoeirinha,nucleo,2024,ativos,2351
+Norte,Casa Verde/Cachoeirinha,nucleo,2025,aberturas,395
+Norte,Casa Verde/Cachoeirinha,nucleo,2025,ativos,2528
+Norte,Casa Verde/Cachoeirinha,total,2010,aberturas,2939
+Norte,Casa Verde/Cachoeirinha,total,2010,ativos,26447
+Norte,Casa Verde/Cachoeirinha,total,2011,aberturas,4147
+Norte,Casa Verde/Cachoeirinha,total,2011,ativos,30042
+Norte,Casa Verde/Cachoeirinha,total,2012,aberturas,4182
+Norte,Casa Verde/Cachoeirinha,total,2012,ativos,33600
+Norte,Casa Verde/Cachoeirinha,total,2013,aberturas,4321
+Norte,Casa Verde/Cachoeirinha,total,2013,ativos,37009
+Norte,Casa Verde/Cachoeirinha,total,2014,aberturas,4395
+Norte,Casa Verde/Cachoeirinha,total,2014,ativos,40243
+Norte,Casa Verde/Cachoeirinha,total,2015,aberturas,4762
+Norte,Casa Verde/Cachoeirinha,total,2015,ativos,40623
+Norte,Casa Verde/Cachoeirinha,total,2016,aberturas,4834
+Norte,Casa Verde/Cachoeirinha,total,2016,ativos,43518
+Norte,Casa Verde/Cachoeirinha,total,2017,aberturas,5211
+Norte,Casa Verde/Cachoeirinha,total,2017,ativos,46508
+Norte,Casa Verde/Cachoeirinha,total,2018,aberturas,6393
+Norte,Casa Verde/Cachoeirinha,total,2018,ativos,40524
+Norte,Casa Verde/Cachoeirinha,total,2019,aberturas,8078
+Norte,Casa Verde/Cachoeirinha,total,2019,ativos,45115
+Norte,Casa Verde/Cachoeirinha,total,2020,aberturas,7882
+Norte,Casa Verde/Cachoeirinha,total,2020,ativos,50020
+Norte,Casa Verde/Cachoeirinha,total,2021,aberturas,9476
+Norte,Casa Verde/Cachoeirinha,total,2021,ativos,50454
+Norte,Casa Verde/Cachoeirinha,total,2022,aberturas,8994
+Norte,Casa Verde/Cachoeirinha,total,2022,ativos,52704
+Norte,Casa Verde/Cachoeirinha,total,2023,aberturas,9232
+Norte,Casa Verde/Cachoeirinha,total,2023,ativos,54356
+Norte,Casa Verde/Cachoeirinha,total,2024,aberturas,10355
+Norte,Casa Verde/Cachoeirinha,total,2024,ativos,56147
+Norte,Casa Verde/Cachoeirinha,total,2025,aberturas,11725
+Norte,Casa Verde/Cachoeirinha,total,2025,ativos,61508
+Norte,Freguesia/Brasilândia,ampliada,2010,aberturas,88
+Norte,Freguesia/Brasilândia,ampliada,2010,ativos,752
+Norte,Freguesia/Brasilândia,ampliada,2011,aberturas,99
+Norte,Freguesia/Brasilândia,ampliada,2011,ativos,830
+Norte,Freguesia/Brasilândia,ampliada,2012,aberturas,97
+Norte,Freguesia/Brasilândia,ampliada,2012,ativos,912
+Norte,Freguesia/Brasilândia,ampliada,2013,aberturas,91
+Norte,Freguesia/Brasilândia,ampliada,2013,ativos,974
+Norte,Freguesia/Brasilândia,ampliada,2014,aberturas,76
+Norte,Freguesia/Brasilândia,ampliada,2014,ativos,1027
+Norte,Freguesia/Brasilândia,ampliada,2015,aberturas,86
+Norte,Freguesia/Brasilândia,ampliada,2015,ativos,998
+Norte,Freguesia/Brasilândia,ampliada,2016,aberturas,70
+Norte,Freguesia/Brasilândia,ampliada,2016,ativos,1021
+Norte,Freguesia/Brasilândia,ampliada,2017,aberturas,100
+Norte,Freguesia/Brasilândia,ampliada,2017,ativos,1070
+Norte,Freguesia/Brasilândia,ampliada,2018,aberturas,122
+Norte,Freguesia/Brasilândia,ampliada,2018,ativos,854
+Norte,Freguesia/Brasilândia,ampliada,2019,aberturas,165
+Norte,Freguesia/Brasilândia,ampliada,2019,ativos,929
+Norte,Freguesia/Brasilândia,ampliada,2020,aberturas,141
+Norte,Freguesia/Brasilândia,ampliada,2020,ativos,979
+Norte,Freguesia/Brasilândia,ampliada,2021,aberturas,177
+Norte,Freguesia/Brasilândia,ampliada,2021,ativos,947
+Norte,Freguesia/Brasilândia,ampliada,2022,aberturas,161
+Norte,Freguesia/Brasilândia,ampliada,2022,ativos,962
+Norte,Freguesia/Brasilândia,ampliada,2023,aberturas,165
+Norte,Freguesia/Brasilândia,ampliada,2023,ativos,990
+Norte,Freguesia/Brasilândia,ampliada,2024,aberturas,157
+Norte,Freguesia/Brasilândia,ampliada,2024,ativos,979
+Norte,Freguesia/Brasilândia,ampliada,2025,aberturas,150
+Norte,Freguesia/Brasilândia,ampliada,2025,ativos,1020
+Norte,Freguesia/Brasilândia,criativa,2010,aberturas,89
+Norte,Freguesia/Brasilândia,criativa,2010,ativos,914
+Norte,Freguesia/Brasilândia,criativa,2011,aberturas,104
+Norte,Freguesia/Brasilândia,criativa,2011,ativos,992
+Norte,Freguesia/Brasilândia,criativa,2012,aberturas,92
+Norte,Freguesia/Brasilândia,criativa,2012,ativos,1063
+Norte,Freguesia/Brasilândia,criativa,2013,aberturas,93
+Norte,Freguesia/Brasilândia,criativa,2013,ativos,1115
+Norte,Freguesia/Brasilândia,criativa,2014,aberturas,93
+Norte,Freguesia/Brasilândia,criativa,2014,ativos,1166
+Norte,Freguesia/Brasilândia,criativa,2015,aberturas,98
+Norte,Freguesia/Brasilândia,criativa,2015,ativos,1126
+Norte,Freguesia/Brasilândia,criativa,2016,aberturas,98
+Norte,Freguesia/Brasilândia,criativa,2016,ativos,1155
+Norte,Freguesia/Brasilândia,criativa,2017,aberturas,104
+Norte,Freguesia/Brasilândia,criativa,2017,ativos,1191
+Norte,Freguesia/Brasilândia,criativa,2018,aberturas,112
+Norte,Freguesia/Brasilândia,criativa,2018,ativos,1004
+Norte,Freguesia/Brasilândia,criativa,2019,aberturas,130
+Norte,Freguesia/Brasilândia,criativa,2019,ativos,1043
+Norte,Freguesia/Brasilândia,criativa,2020,aberturas,132
+Norte,Freguesia/Brasilândia,criativa,2020,ativos,1106
+Norte,Freguesia/Brasilândia,criativa,2021,aberturas,137
+Norte,Freguesia/Brasilândia,criativa,2021,ativos,1013
+Norte,Freguesia/Brasilândia,criativa,2022,aberturas,153
+Norte,Freguesia/Brasilândia,criativa,2022,ativos,1044
+Norte,Freguesia/Brasilândia,criativa,2023,aberturas,127
+Norte,Freguesia/Brasilândia,criativa,2023,ativos,1062
+Norte,Freguesia/Brasilândia,criativa,2024,aberturas,156
+Norte,Freguesia/Brasilândia,criativa,2024,ativos,1066
+Norte,Freguesia/Brasilândia,criativa,2025,aberturas,173
+Norte,Freguesia/Brasilândia,criativa,2025,ativos,1114
+Norte,Freguesia/Brasilândia,nucleo,2010,aberturas,58
+Norte,Freguesia/Brasilândia,nucleo,2010,ativos,386
+Norte,Freguesia/Brasilândia,nucleo,2011,aberturas,113
+Norte,Freguesia/Brasilândia,nucleo,2011,ativos,487
+Norte,Freguesia/Brasilândia,nucleo,2012,aberturas,143
+Norte,Freguesia/Brasilândia,nucleo,2012,ativos,621
+Norte,Freguesia/Brasilândia,nucleo,2013,aberturas,136
+Norte,Freguesia/Brasilândia,nucleo,2013,ativos,736
+Norte,Freguesia/Brasilândia,nucleo,2014,aberturas,141
+Norte,Freguesia/Brasilândia,nucleo,2014,ativos,850
+Norte,Freguesia/Brasilândia,nucleo,2015,aberturas,149
+Norte,Freguesia/Brasilândia,nucleo,2015,ativos,937
+Norte,Freguesia/Brasilândia,nucleo,2016,aberturas,168
+Norte,Freguesia/Brasilândia,nucleo,2016,ativos,1056
+Norte,Freguesia/Brasilândia,nucleo,2017,aberturas,202
+Norte,Freguesia/Brasilândia,nucleo,2017,ativos,1186
+Norte,Freguesia/Brasilândia,nucleo,2018,aberturas,222
+Norte,Freguesia/Brasilândia,nucleo,2018,ativos,1156
+Norte,Freguesia/Brasilândia,nucleo,2019,aberturas,253
+Norte,Freguesia/Brasilândia,nucleo,2019,ativos,1302
+Norte,Freguesia/Brasilândia,nucleo,2020,aberturas,226
+Norte,Freguesia/Brasilândia,nucleo,2020,ativos,1450
+Norte,Freguesia/Brasilândia,nucleo,2021,aberturas,375
+Norte,Freguesia/Brasilândia,nucleo,2021,ativos,1619
+Norte,Freguesia/Brasilândia,nucleo,2022,aberturas,329
+Norte,Freguesia/Brasilândia,nucleo,2022,ativos,1764
+Norte,Freguesia/Brasilândia,nucleo,2023,aberturas,320
+Norte,Freguesia/Brasilândia,nucleo,2023,ativos,1869
+Norte,Freguesia/Brasilândia,nucleo,2024,aberturas,366
+Norte,Freguesia/Brasilândia,nucleo,2024,ativos,1978
+Norte,Freguesia/Brasilândia,nucleo,2025,aberturas,390
+Norte,Freguesia/Brasilândia,nucleo,2025,ativos,2155
+Norte,Freguesia/Brasilândia,total,2010,aberturas,3028
+Norte,Freguesia/Brasilândia,total,2010,ativos,22418
+Norte,Freguesia/Brasilândia,total,2011,aberturas,5023
+Norte,Freguesia/Brasilândia,total,2011,ativos,26975
+Norte,Freguesia/Brasilândia,total,2012,aberturas,4494
+Norte,Freguesia/Brasilândia,total,2012,ativos,30978
+Norte,Freguesia/Brasilândia,total,2013,aberturas,4336
+Norte,Freguesia/Brasilândia,total,2013,ativos,34462
+Norte,Freguesia/Brasilândia,total,2014,aberturas,4559
+Norte,Freguesia/Brasilândia,total,2014,ativos,37933
+Norte,Freguesia/Brasilândia,total,2015,aberturas,4941
+Norte,Freguesia/Brasilândia,total,2015,ativos,38941
+Norte,Freguesia/Brasilândia,total,2016,aberturas,4810
+Norte,Freguesia/Brasilândia,total,2016,ativos,41727
+Norte,Freguesia/Brasilândia,total,2017,aberturas,5120
+Norte,Freguesia/Brasilândia,total,2017,ativos,44643
+Norte,Freguesia/Brasilândia,total,2018,aberturas,6434
+Norte,Freguesia/Brasilândia,total,2018,ativos,38434
+Norte,Freguesia/Brasilândia,total,2019,aberturas,8434
+Norte,Freguesia/Brasilândia,total,2019,ativos,43562
+Norte,Freguesia/Brasilândia,total,2020,aberturas,8590
+Norte,Freguesia/Brasilândia,total,2020,ativos,49317
+Norte,Freguesia/Brasilândia,total,2021,aberturas,10064
+Norte,Freguesia/Brasilândia,total,2021,ativos,49824
+Norte,Freguesia/Brasilândia,total,2022,aberturas,9620
+Norte,Freguesia/Brasilândia,total,2022,ativos,52005
+Norte,Freguesia/Brasilândia,total,2023,aberturas,9287
+Norte,Freguesia/Brasilândia,total,2023,ativos,53192
+Norte,Freguesia/Brasilândia,total,2024,aberturas,11099
+Norte,Freguesia/Brasilândia,total,2024,ativos,54878
+Norte,Freguesia/Brasilândia,total,2025,aberturas,12969
+Norte,Freguesia/Brasilândia,total,2025,ativos,61011
+Norte,Jaçanã/Tremembé,ampliada,2010,aberturas,48
+Norte,Jaçanã/Tremembé,ampliada,2010,ativos,420
+Norte,Jaçanã/Tremembé,ampliada,2011,aberturas,72
+Norte,Jaçanã/Tremembé,ampliada,2011,ativos,483
+Norte,Jaçanã/Tremembé,ampliada,2012,aberturas,52
+Norte,Jaçanã/Tremembé,ampliada,2012,ativos,520
+Norte,Jaçanã/Tremembé,ampliada,2013,aberturas,60
+Norte,Jaçanã/Tremembé,ampliada,2013,ativos,566
+Norte,Jaçanã/Tremembé,ampliada,2014,aberturas,52
+Norte,Jaçanã/Tremembé,ampliada,2014,ativos,596
+Norte,Jaçanã/Tremembé,ampliada,2015,aberturas,50
+Norte,Jaçanã/Tremembé,ampliada,2015,ativos,578
+Norte,Jaçanã/Tremembé,ampliada,2016,aberturas,61
+Norte,Jaçanã/Tremembé,ampliada,2016,ativos,612
+Norte,Jaçanã/Tremembé,ampliada,2017,aberturas,73
+Norte,Jaçanã/Tremembé,ampliada,2017,ativos,646
+Norte,Jaçanã/Tremembé,ampliada,2018,aberturas,88
+Norte,Jaçanã/Tremembé,ampliada,2018,ativos,546
+Norte,Jaçanã/Tremembé,ampliada,2019,aberturas,82
+Norte,Jaçanã/Tremembé,ampliada,2019,ativos,572
+Norte,Jaçanã/Tremembé,ampliada,2020,aberturas,96
+Norte,Jaçanã/Tremembé,ampliada,2020,ativos,636
+Norte,Jaçanã/Tremembé,ampliada,2021,aberturas,124
+Norte,Jaçanã/Tremembé,ampliada,2021,ativos,637
+Norte,Jaçanã/Tremembé,ampliada,2022,aberturas,109
+Norte,Jaçanã/Tremembé,ampliada,2022,ativos,650
+Norte,Jaçanã/Tremembé,ampliada,2023,aberturas,110
+Norte,Jaçanã/Tremembé,ampliada,2023,ativos,671
+Norte,Jaçanã/Tremembé,ampliada,2024,aberturas,117
+Norte,Jaçanã/Tremembé,ampliada,2024,ativos,674
+Norte,Jaçanã/Tremembé,ampliada,2025,aberturas,117
+Norte,Jaçanã/Tremembé,ampliada,2025,ativos,709
+Norte,Jaçanã/Tremembé,criativa,2010,aberturas,68
+Norte,Jaçanã/Tremembé,criativa,2010,ativos,608
+Norte,Jaçanã/Tremembé,criativa,2011,aberturas,71
+Norte,Jaçanã/Tremembé,criativa,2011,ativos,668
+Norte,Jaçanã/Tremembé,criativa,2012,aberturas,78
+Norte,Jaçanã/Tremembé,criativa,2012,ativos,723
+Norte,Jaçanã/Tremembé,criativa,2013,aberturas,63
+Norte,Jaçanã/Tremembé,criativa,2013,ativos,764
+Norte,Jaçanã/Tremembé,criativa,2014,aberturas,79
+Norte,Jaçanã/Tremembé,criativa,2014,ativos,813
+Norte,Jaçanã/Tremembé,criativa,2015,aberturas,77
+Norte,Jaçanã/Tremembé,criativa,2015,ativos,768
+Norte,Jaçanã/Tremembé,criativa,2016,aberturas,57
+Norte,Jaçanã/Tremembé,criativa,2016,ativos,765
+Norte,Jaçanã/Tremembé,criativa,2017,aberturas,99
+Norte,Jaçanã/Tremembé,criativa,2017,ativos,806
+Norte,Jaçanã/Tremembé,criativa,2018,aberturas,75
+Norte,Jaçanã/Tremembé,criativa,2018,ativos,657
+Norte,Jaçanã/Tremembé,criativa,2019,aberturas,84
+Norte,Jaçanã/Tremembé,criativa,2019,ativos,682
+Norte,Jaçanã/Tremembé,criativa,2020,aberturas,95
+Norte,Jaçanã/Tremembé,criativa,2020,ativos,712
+Norte,Jaçanã/Tremembé,criativa,2021,aberturas,142
+Norte,Jaçanã/Tremembé,criativa,2021,ativos,713
+Norte,Jaçanã/Tremembé,criativa,2022,aberturas,121
+Norte,Jaçanã/Tremembé,criativa,2022,ativos,745
+Norte,Jaçanã/Tremembé,criativa,2023,aberturas,101
+Norte,Jaçanã/Tremembé,criativa,2023,ativos,764
+Norte,Jaçanã/Tremembé,criativa,2024,aberturas,112
+Norte,Jaçanã/Tremembé,criativa,2024,ativos,779
+Norte,Jaçanã/Tremembé,criativa,2025,aberturas,99
+Norte,Jaçanã/Tremembé,criativa,2025,ativos,805
+Norte,Jaçanã/Tremembé,nucleo,2010,aberturas,43
+Norte,Jaçanã/Tremembé,nucleo,2010,ativos,246
+Norte,Jaçanã/Tremembé,nucleo,2011,aberturas,60
+Norte,Jaçanã/Tremembé,nucleo,2011,ativos,302
+Norte,Jaçanã/Tremembé,nucleo,2012,aberturas,82
+Norte,Jaçanã/Tremembé,nucleo,2012,ativos,378
+Norte,Jaçanã/Tremembé,nucleo,2013,aberturas,101
+Norte,Jaçanã/Tremembé,nucleo,2013,ativos,460
+Norte,Jaçanã/Tremembé,nucleo,2014,aberturas,105
+Norte,Jaçanã/Tremembé,nucleo,2014,ativos,547
+Norte,Jaçanã/Tremembé,nucleo,2015,aberturas,99
+Norte,Jaçanã/Tremembé,nucleo,2015,ativos,601
+Norte,Jaçanã/Tremembé,nucleo,2016,aberturas,111
+Norte,Jaçanã/Tremembé,nucleo,2016,ativos,671
+Norte,Jaçanã/Tremembé,nucleo,2017,aberturas,97
+Norte,Jaçanã/Tremembé,nucleo,2017,ativos,719
+Norte,Jaçanã/Tremembé,nucleo,2018,aberturas,155
+Norte,Jaçanã/Tremembé,nucleo,2018,ativos,723
+Norte,Jaçanã/Tremembé,nucleo,2019,aberturas,158
+Norte,Jaçanã/Tremembé,nucleo,2019,ativos,823
+Norte,Jaçanã/Tremembé,nucleo,2020,aberturas,153
+Norte,Jaçanã/Tremembé,nucleo,2020,ativos,920
+Norte,Jaçanã/Tremembé,nucleo,2021,aberturas,239
+Norte,Jaçanã/Tremembé,nucleo,2021,ativos,1024
+Norte,Jaçanã/Tremembé,nucleo,2022,aberturas,237
+Norte,Jaçanã/Tremembé,nucleo,2022,ativos,1148
+Norte,Jaçanã/Tremembé,nucleo,2023,aberturas,233
+Norte,Jaçanã/Tremembé,nucleo,2023,ativos,1236
+Norte,Jaçanã/Tremembé,nucleo,2024,aberturas,240
+Norte,Jaçanã/Tremembé,nucleo,2024,ativos,1309
+Norte,Jaçanã/Tremembé,nucleo,2025,aberturas,230
+Norte,Jaçanã/Tremembé,nucleo,2025,ativos,1411
+Norte,Jaçanã/Tremembé,total,2010,aberturas,2008
+Norte,Jaçanã/Tremembé,total,2010,ativos,14457
+Norte,Jaçanã/Tremembé,total,2011,aberturas,3375
+Norte,Jaçanã/Tremembé,total,2011,ativos,17518
+Norte,Jaçanã/Tremembé,total,2012,aberturas,3109
+Norte,Jaçanã/Tremembé,total,2012,ativos,20240
+Norte,Jaçanã/Tremembé,total,2013,aberturas,3097
+Norte,Jaçanã/Tremembé,total,2013,ativos,22724
+Norte,Jaçanã/Tremembé,total,2014,aberturas,3289
+Norte,Jaçanã/Tremembé,total,2014,ativos,25206
+Norte,Jaçanã/Tremembé,total,2015,aberturas,3491
+Norte,Jaçanã/Tremembé,total,2015,ativos,26029
+Norte,Jaçanã/Tremembé,total,2016,aberturas,3553
+Norte,Jaçanã/Tremembé,total,2016,ativos,28112
+Norte,Jaçanã/Tremembé,total,2017,aberturas,3710
+Norte,Jaçanã/Tremembé,total,2017,ativos,30336
+Norte,Jaçanã/Tremembé,total,2018,aberturas,4628
+Norte,Jaçanã/Tremembé,total,2018,ativos,26368
+Norte,Jaçanã/Tremembé,total,2019,aberturas,6142
+Norte,Jaçanã/Tremembé,total,2019,ativos,30205
+Norte,Jaçanã/Tremembé,total,2020,aberturas,6260
+Norte,Jaçanã/Tremembé,total,2020,ativos,34432
+Norte,Jaçanã/Tremembé,total,2021,aberturas,7368
+Norte,Jaçanã/Tremembé,total,2021,ativos,35263
+Norte,Jaçanã/Tremembé,total,2022,aberturas,6996
+Norte,Jaçanã/Tremembé,total,2022,ativos,37250
+Norte,Jaçanã/Tremembé,total,2023,aberturas,6658
+Norte,Jaçanã/Tremembé,total,2023,ativos,38056
+Norte,Jaçanã/Tremembé,total,2024,aberturas,8055
+Norte,Jaçanã/Tremembé,total,2024,ativos,39590
+Norte,Jaçanã/Tremembé,total,2025,aberturas,9252
+Norte,Jaçanã/Tremembé,total,2025,ativos,44015
+Norte,Perus,ampliada,2010,aberturas,20
+Norte,Perus,ampliada,2010,ativos,114
+Norte,Perus,ampliada,2011,aberturas,30
+Norte,Perus,ampliada,2011,ativos,140
+Norte,Perus,ampliada,2012,aberturas,19
+Norte,Perus,ampliada,2012,ativos,158
+Norte,Perus,ampliada,2013,aberturas,24
+Norte,Perus,ampliada,2013,ativos,177
+Norte,Perus,ampliada,2014,aberturas,34
+Norte,Perus,ampliada,2014,ativos,201
+Norte,Perus,ampliada,2015,aberturas,16
+Norte,Perus,ampliada,2015,ativos,203
+Norte,Perus,ampliada,2016,aberturas,19
+Norte,Perus,ampliada,2016,ativos,210
+Norte,Perus,ampliada,2017,aberturas,29
+Norte,Perus,ampliada,2017,ativos,233
+Norte,Perus,ampliada,2018,aberturas,57
+Norte,Perus,ampliada,2018,ativos,211
+Norte,Perus,ampliada,2019,aberturas,49
+Norte,Perus,ampliada,2019,ativos,227
+Norte,Perus,ampliada,2020,aberturas,34
+Norte,Perus,ampliada,2020,ativos,248
+Norte,Perus,ampliada,2021,aberturas,46
+Norte,Perus,ampliada,2021,ativos,239
+Norte,Perus,ampliada,2022,aberturas,108
+Norte,Perus,ampliada,2022,ativos,313
+Norte,Perus,ampliada,2023,aberturas,111
+Norte,Perus,ampliada,2023,ativos,388
+Norte,Perus,ampliada,2024,aberturas,87
+Norte,Perus,ampliada,2024,ativos,413
+Norte,Perus,ampliada,2025,aberturas,84
+Norte,Perus,ampliada,2025,ativos,460
+Norte,Perus,criativa,2010,aberturas,23
+Norte,Perus,criativa,2010,ativos,152
+Norte,Perus,criativa,2011,aberturas,25
+Norte,Perus,criativa,2011,ativos,171
+Norte,Perus,criativa,2012,aberturas,21
+Norte,Perus,criativa,2012,ativos,189
+Norte,Perus,criativa,2013,aberturas,24
+Norte,Perus,criativa,2013,ativos,207
+Norte,Perus,criativa,2014,aberturas,55
+Norte,Perus,criativa,2014,ativos,245
+Norte,Perus,criativa,2015,aberturas,28
+Norte,Perus,criativa,2015,ativos,245
+Norte,Perus,criativa,2016,aberturas,23
+Norte,Perus,criativa,2016,ativos,263
+Norte,Perus,criativa,2017,aberturas,23
+Norte,Perus,criativa,2017,ativos,263
+Norte,Perus,criativa,2018,aberturas,31
+Norte,Perus,criativa,2018,ativos,229
+Norte,Perus,criativa,2019,aberturas,33
+Norte,Perus,criativa,2019,ativos,242
+Norte,Perus,criativa,2020,aberturas,33
+Norte,Perus,criativa,2020,ativos,250
+Norte,Perus,criativa,2021,aberturas,50
+Norte,Perus,criativa,2021,ativos,247
+Norte,Perus,criativa,2022,aberturas,75
+Norte,Perus,criativa,2022,ativos,283
+Norte,Perus,criativa,2023,aberturas,59
+Norte,Perus,criativa,2023,ativos,309
+Norte,Perus,criativa,2024,aberturas,50
+Norte,Perus,criativa,2024,ativos,312
+Norte,Perus,criativa,2025,aberturas,64
+Norte,Perus,criativa,2025,ativos,345
+Norte,Perus,nucleo,2010,aberturas,14
+Norte,Perus,nucleo,2010,ativos,57
+Norte,Perus,nucleo,2011,aberturas,16
+Norte,Perus,nucleo,2011,ativos,73
+Norte,Perus,nucleo,2012,aberturas,25
+Norte,Perus,nucleo,2012,ativos,98
+Norte,Perus,nucleo,2013,aberturas,28
+Norte,Perus,nucleo,2013,ativos,124
+Norte,Perus,nucleo,2014,aberturas,25
+Norte,Perus,nucleo,2014,ativos,144
+Norte,Perus,nucleo,2015,aberturas,38
+Norte,Perus,nucleo,2015,ativos,165
+Norte,Perus,nucleo,2016,aberturas,45
+Norte,Perus,nucleo,2016,ativos,203
+Norte,Perus,nucleo,2017,aberturas,38
+Norte,Perus,nucleo,2017,ativos,227
+Norte,Perus,nucleo,2018,aberturas,48
+Norte,Perus,nucleo,2018,ativos,222
+Norte,Perus,nucleo,2019,aberturas,42
+Norte,Perus,nucleo,2019,ativos,244
+Norte,Perus,nucleo,2020,aberturas,55
+Norte,Perus,nucleo,2020,ativos,287
+Norte,Perus,nucleo,2021,aberturas,92
+Norte,Perus,nucleo,2021,ativos,336
+Norte,Perus,nucleo,2022,aberturas,78
+Norte,Perus,nucleo,2022,ativos,363
+Norte,Perus,nucleo,2023,aberturas,75
+Norte,Perus,nucleo,2023,ativos,381
+Norte,Perus,nucleo,2024,aberturas,113
+Norte,Perus,nucleo,2024,ativos,447
+Norte,Perus,nucleo,2025,aberturas,111
+Norte,Perus,nucleo,2025,ativos,497
+Norte,Perus,total,2010,aberturas,1002
+Norte,Perus,total,2010,ativos,5042
+Norte,Perus,total,2011,aberturas,1542
+Norte,Perus,total,2011,ativos,6489
+Norte,Perus,total,2012,aberturas,1449
+Norte,Perus,total,2012,ativos,7826
+Norte,Perus,total,2013,aberturas,1512
+Norte,Perus,total,2013,ativos,9075
+Norte,Perus,total,2014,aberturas,1613
+Norte,Perus,total,2014,ativos,10342
+Norte,Perus,total,2015,aberturas,1674
+Norte,Perus,total,2015,ativos,11164
+Norte,Perus,total,2016,aberturas,1732
+Norte,Perus,total,2016,ativos,12262
+Norte,Perus,total,2017,aberturas,1720
+Norte,Perus,total,2017,ativos,13260
+Norte,Perus,total,2018,aberturas,2205
+Norte,Perus,total,2018,ativos,11992
+Norte,Perus,total,2019,aberturas,2831
+Norte,Perus,total,2019,ativos,13807
+Norte,Perus,total,2020,aberturas,2903
+Norte,Perus,total,2020,ativos,15824
+Norte,Perus,total,2021,aberturas,3468
+Norte,Perus,total,2021,ativos,16109
+Norte,Perus,total,2022,aberturas,4106
+Norte,Perus,total,2022,ativos,17816
+Norte,Perus,total,2023,aberturas,3946
+Norte,Perus,total,2023,ativos,18921
+Norte,Perus,total,2024,aberturas,4406
+Norte,Perus,total,2024,ativos,20158
+Norte,Perus,total,2025,aberturas,5041
+Norte,Perus,total,2025,ativos,22566
+Norte,Pirituba,ampliada,2010,aberturas,112
+Norte,Pirituba,ampliada,2010,ativos,887
+Norte,Pirituba,ampliada,2011,aberturas,123
+Norte,Pirituba,ampliada,2011,ativos,973
+Norte,Pirituba,ampliada,2012,aberturas,103
+Norte,Pirituba,ampliada,2012,ativos,1056
+Norte,Pirituba,ampliada,2013,aberturas,119
+Norte,Pirituba,ampliada,2013,ativos,1144
+Norte,Pirituba,ampliada,2014,aberturas,136
+Norte,Pirituba,ampliada,2014,ativos,1234
+Norte,Pirituba,ampliada,2015,aberturas,106
+Norte,Pirituba,ampliada,2015,ativos,1194
+Norte,Pirituba,ampliada,2016,aberturas,89
+Norte,Pirituba,ampliada,2016,ativos,1223
+Norte,Pirituba,ampliada,2017,aberturas,133
+Norte,Pirituba,ampliada,2017,ativos,1290
+Norte,Pirituba,ampliada,2018,aberturas,136
+Norte,Pirituba,ampliada,2018,ativos,1081
+Norte,Pirituba,ampliada,2019,aberturas,183
+Norte,Pirituba,ampliada,2019,ativos,1141
+Norte,Pirituba,ampliada,2020,aberturas,177
+Norte,Pirituba,ampliada,2020,ativos,1225
+Norte,Pirituba,ampliada,2021,aberturas,218
+Norte,Pirituba,ampliada,2021,ativos,1193
+Norte,Pirituba,ampliada,2022,aberturas,203
+Norte,Pirituba,ampliada,2022,ativos,1246
+Norte,Pirituba,ampliada,2023,aberturas,211
+Norte,Pirituba,ampliada,2023,ativos,1282
+Norte,Pirituba,ampliada,2024,aberturas,195
+Norte,Pirituba,ampliada,2024,ativos,1278
+Norte,Pirituba,ampliada,2025,aberturas,225
+Norte,Pirituba,ampliada,2025,ativos,1335
+Norte,Pirituba,criativa,2010,aberturas,116
+Norte,Pirituba,criativa,2010,ativos,1141
+Norte,Pirituba,criativa,2011,aberturas,144
+Norte,Pirituba,criativa,2011,ativos,1242
+Norte,Pirituba,criativa,2012,aberturas,132
+Norte,Pirituba,criativa,2012,ativos,1339
+Norte,Pirituba,criativa,2013,aberturas,140
+Norte,Pirituba,criativa,2013,ativos,1415
+Norte,Pirituba,criativa,2014,aberturas,134
+Norte,Pirituba,criativa,2014,ativos,1494
+Norte,Pirituba,criativa,2015,aberturas,138
+Norte,Pirituba,criativa,2015,ativos,1450
+Norte,Pirituba,criativa,2016,aberturas,126
+Norte,Pirituba,criativa,2016,ativos,1480
+Norte,Pirituba,criativa,2017,aberturas,154
+Norte,Pirituba,criativa,2017,ativos,1511
+Norte,Pirituba,criativa,2018,aberturas,153
+Norte,Pirituba,criativa,2018,ativos,1294
+Norte,Pirituba,criativa,2019,aberturas,174
+Norte,Pirituba,criativa,2019,ativos,1342
+Norte,Pirituba,criativa,2020,aberturas,152
+Norte,Pirituba,criativa,2020,ativos,1375
+Norte,Pirituba,criativa,2021,aberturas,244
+Norte,Pirituba,criativa,2021,ativos,1364
+Norte,Pirituba,criativa,2022,aberturas,202
+Norte,Pirituba,criativa,2022,ativos,1418
+Norte,Pirituba,criativa,2023,aberturas,209
+Norte,Pirituba,criativa,2023,ativos,1459
+Norte,Pirituba,criativa,2024,aberturas,230
+Norte,Pirituba,criativa,2024,ativos,1485
+Norte,Pirituba,criativa,2025,aberturas,234
+Norte,Pirituba,criativa,2025,ativos,1582
+Norte,Pirituba,nucleo,2010,aberturas,73
+Norte,Pirituba,nucleo,2010,ativos,424
+Norte,Pirituba,nucleo,2011,aberturas,113
+Norte,Pirituba,nucleo,2011,ativos,530
+Norte,Pirituba,nucleo,2012,aberturas,129
+Norte,Pirituba,nucleo,2012,ativos,648
+Norte,Pirituba,nucleo,2013,aberturas,150
+Norte,Pirituba,nucleo,2013,ativos,784
+Norte,Pirituba,nucleo,2014,aberturas,164
+Norte,Pirituba,nucleo,2014,ativos,917
+Norte,Pirituba,nucleo,2015,aberturas,201
+Norte,Pirituba,nucleo,2015,ativos,1049
+Norte,Pirituba,nucleo,2016,aberturas,208
+Norte,Pirituba,nucleo,2016,ativos,1197
+Norte,Pirituba,nucleo,2017,aberturas,241
+Norte,Pirituba,nucleo,2017,ativos,1366
+Norte,Pirituba,nucleo,2018,aberturas,259
+Norte,Pirituba,nucleo,2018,ativos,1346
+Norte,Pirituba,nucleo,2019,aberturas,353
+Norte,Pirituba,nucleo,2019,ativos,1568
+Norte,Pirituba,nucleo,2020,aberturas,292
+Norte,Pirituba,nucleo,2020,ativos,1767
+Norte,Pirituba,nucleo,2021,aberturas,438
+Norte,Pirituba,nucleo,2021,ativos,1952
+Norte,Pirituba,nucleo,2022,aberturas,447
+Norte,Pirituba,nucleo,2022,ativos,2186
+Norte,Pirituba,nucleo,2023,aberturas,429
+Norte,Pirituba,nucleo,2023,ativos,2366
+Norte,Pirituba,nucleo,2024,aberturas,475
+Norte,Pirituba,nucleo,2024,ativos,2522
+Norte,Pirituba,nucleo,2025,aberturas,550
+Norte,Pirituba,nucleo,2025,ativos,2764
+Norte,Pirituba,total,2010,aberturas,3722
+Norte,Pirituba,total,2010,ativos,26673
+Norte,Pirituba,total,2011,aberturas,5673
+Norte,Pirituba,total,2011,ativos,31789
+Norte,Pirituba,total,2012,aberturas,5151
+Norte,Pirituba,total,2012,ativos,36340
+Norte,Pirituba,total,2013,aberturas,5262
+Norte,Pirituba,total,2013,ativos,40544
+Norte,Pirituba,total,2014,aberturas,5540
+Norte,Pirituba,total,2014,ativos,44767
+Norte,Pirituba,total,2015,aberturas,6107
+Norte,Pirituba,total,2015,ativos,46439
+Norte,Pirituba,total,2016,aberturas,6271
+Norte,Pirituba,total,2016,ativos,50290
+Norte,Pirituba,total,2017,aberturas,6519
+Norte,Pirituba,total,2017,ativos,53976
+Norte,Pirituba,total,2018,aberturas,8163
+Norte,Pirituba,total,2018,ativos,48130
+Norte,Pirituba,total,2019,aberturas,10458
+Norte,Pirituba,total,2019,ativos,54301
+Norte,Pirituba,total,2020,aberturas,10656
+Norte,Pirituba,total,2020,ativos,61244
+Norte,Pirituba,total,2021,aberturas,12579
+Norte,Pirituba,total,2021,ativos,62803
+Norte,Pirituba,total,2022,aberturas,12120
+Norte,Pirituba,total,2022,ativos,66051
+Norte,Pirituba,total,2023,aberturas,12338
+Norte,Pirituba,total,2023,ativos,68299
+Norte,Pirituba,total,2024,aberturas,14492
+Norte,Pirituba,total,2024,ativos,71232
+Norte,Pirituba,total,2025,aberturas,16657
+Norte,Pirituba,total,2025,ativos,78989
+Norte,Santana/Tucuruvi,ampliada,2010,aberturas,134
+Norte,Santana/Tucuruvi,ampliada,2010,ativos,1472
+Norte,Santana/Tucuruvi,ampliada,2011,aberturas,145
+Norte,Santana/Tucuruvi,ampliada,2011,ativos,1583
+Norte,Santana/Tucuruvi,ampliada,2012,aberturas,125
+Norte,Santana/Tucuruvi,ampliada,2012,ativos,1670
+Norte,Santana/Tucuruvi,ampliada,2013,aberturas,140
+Norte,Santana/Tucuruvi,ampliada,2013,ativos,1764
+Norte,Santana/Tucuruvi,ampliada,2014,aberturas,114
+Norte,Santana/Tucuruvi,ampliada,2014,ativos,1825
+Norte,Santana/Tucuruvi,ampliada,2015,aberturas,143
+Norte,Santana/Tucuruvi,ampliada,2015,ativos,1765
+Norte,Santana/Tucuruvi,ampliada,2016,aberturas,132
+Norte,Santana/Tucuruvi,ampliada,2016,ativos,1806
+Norte,Santana/Tucuruvi,ampliada,2017,aberturas,133
+Norte,Santana/Tucuruvi,ampliada,2017,ativos,1847
+Norte,Santana/Tucuruvi,ampliada,2018,aberturas,181
+Norte,Santana/Tucuruvi,ampliada,2018,ativos,1544
+Norte,Santana/Tucuruvi,ampliada,2019,aberturas,209
+Norte,Santana/Tucuruvi,ampliada,2019,ativos,1604
+Norte,Santana/Tucuruvi,ampliada,2020,aberturas,216
+Norte,Santana/Tucuruvi,ampliada,2020,ativos,1699
+Norte,Santana/Tucuruvi,ampliada,2021,aberturas,270
+Norte,Santana/Tucuruvi,ampliada,2021,ativos,1622
+Norte,Santana/Tucuruvi,ampliada,2022,aberturas,238
+Norte,Santana/Tucuruvi,ampliada,2022,ativos,1668
+Norte,Santana/Tucuruvi,ampliada,2023,aberturas,223
+Norte,Santana/Tucuruvi,ampliada,2023,ativos,1693
+Norte,Santana/Tucuruvi,ampliada,2024,aberturas,243
+Norte,Santana/Tucuruvi,ampliada,2024,ativos,1665
+Norte,Santana/Tucuruvi,ampliada,2025,aberturas,233
+Norte,Santana/Tucuruvi,ampliada,2025,ativos,1715
+Norte,Santana/Tucuruvi,criativa,2010,aberturas,200
+Norte,Santana/Tucuruvi,criativa,2010,ativos,2219
+Norte,Santana/Tucuruvi,criativa,2011,aberturas,222
+Norte,Santana/Tucuruvi,criativa,2011,ativos,2356
+Norte,Santana/Tucuruvi,criativa,2012,aberturas,200
+Norte,Santana/Tucuruvi,criativa,2012,ativos,2484
+Norte,Santana/Tucuruvi,criativa,2013,aberturas,210
+Norte,Santana/Tucuruvi,criativa,2013,ativos,2614
+Norte,Santana/Tucuruvi,criativa,2014,aberturas,214
+Norte,Santana/Tucuruvi,criativa,2014,ativos,2730
+Norte,Santana/Tucuruvi,criativa,2015,aberturas,201
+Norte,Santana/Tucuruvi,criativa,2015,ativos,2639
+Norte,Santana/Tucuruvi,criativa,2016,aberturas,198
+Norte,Santana/Tucuruvi,criativa,2016,ativos,2688
+Norte,Santana/Tucuruvi,criativa,2017,aberturas,187
+Norte,Santana/Tucuruvi,criativa,2017,ativos,2721
+Norte,Santana/Tucuruvi,criativa,2018,aberturas,233
+Norte,Santana/Tucuruvi,criativa,2018,ativos,2327
+Norte,Santana/Tucuruvi,criativa,2019,aberturas,310
+Norte,Santana/Tucuruvi,criativa,2019,ativos,2410
+Norte,Santana/Tucuruvi,criativa,2020,aberturas,285
+Norte,Santana/Tucuruvi,criativa,2020,ativos,2518
+Norte,Santana/Tucuruvi,criativa,2021,aberturas,336
+Norte,Santana/Tucuruvi,criativa,2021,ativos,2440
+Norte,Santana/Tucuruvi,criativa,2022,aberturas,303
+Norte,Santana/Tucuruvi,criativa,2022,ativos,2502
+Norte,Santana/Tucuruvi,criativa,2023,aberturas,295
+Norte,Santana/Tucuruvi,criativa,2023,ativos,2535
+Norte,Santana/Tucuruvi,criativa,2024,aberturas,296
+Norte,Santana/Tucuruvi,criativa,2024,ativos,2520
+Norte,Santana/Tucuruvi,criativa,2025,aberturas,288
+Norte,Santana/Tucuruvi,criativa,2025,ativos,2602
+Norte,Santana/Tucuruvi,nucleo,2010,aberturas,153
+Norte,Santana/Tucuruvi,nucleo,2010,ativos,1042
+Norte,Santana/Tucuruvi,nucleo,2011,aberturas,192
+Norte,Santana/Tucuruvi,nucleo,2011,ativos,1212
+Norte,Santana/Tucuruvi,nucleo,2012,aberturas,312
+Norte,Santana/Tucuruvi,nucleo,2012,ativos,1502
+Norte,Santana/Tucuruvi,nucleo,2013,aberturas,278
+Norte,Santana/Tucuruvi,nucleo,2013,ativos,1736
+Norte,Santana/Tucuruvi,nucleo,2014,aberturas,283
+Norte,Santana/Tucuruvi,nucleo,2014,ativos,1951
+Norte,Santana/Tucuruvi,nucleo,2015,aberturas,316
+Norte,Santana/Tucuruvi,nucleo,2015,ativos,2126
+Norte,Santana/Tucuruvi,nucleo,2016,aberturas,308
+Norte,Santana/Tucuruvi,nucleo,2016,ativos,2333
+Norte,Santana/Tucuruvi,nucleo,2017,aberturas,337
+Norte,Santana/Tucuruvi,nucleo,2017,ativos,2545
+Norte,Santana/Tucuruvi,nucleo,2018,aberturas,439
+Norte,Santana/Tucuruvi,nucleo,2018,ativos,2504
+Norte,Santana/Tucuruvi,nucleo,2019,aberturas,584
+Norte,Santana/Tucuruvi,nucleo,2019,ativos,2888
+Norte,Santana/Tucuruvi,nucleo,2020,aberturas,454
+Norte,Santana/Tucuruvi,nucleo,2020,ativos,3159
+Norte,Santana/Tucuruvi,nucleo,2021,aberturas,613
+Norte,Santana/Tucuruvi,nucleo,2021,ativos,3411
+Norte,Santana/Tucuruvi,nucleo,2022,aberturas,622
+Norte,Santana/Tucuruvi,nucleo,2022,ativos,3719
+Norte,Santana/Tucuruvi,nucleo,2023,aberturas,636
+Norte,Santana/Tucuruvi,nucleo,2023,ativos,4002
+Norte,Santana/Tucuruvi,nucleo,2024,aberturas,658
+Norte,Santana/Tucuruvi,nucleo,2024,ativos,4229
+Norte,Santana/Tucuruvi,nucleo,2025,aberturas,706
+Norte,Santana/Tucuruvi,nucleo,2025,ativos,4504
+Norte,Santana/Tucuruvi,total,2010,aberturas,4164
+Norte,Santana/Tucuruvi,total,2010,ativos,40526
+Norte,Santana/Tucuruvi,total,2011,aberturas,5094
+Norte,Santana/Tucuruvi,total,2011,ativos,44672
+Norte,Santana/Tucuruvi,total,2012,aberturas,5010
+Norte,Santana/Tucuruvi,total,2012,ativos,48709
+Norte,Santana/Tucuruvi,total,2013,aberturas,5263
+Norte,Santana/Tucuruvi,total,2013,ativos,52700
+Norte,Santana/Tucuruvi,total,2014,aberturas,5639
+Norte,Santana/Tucuruvi,total,2014,ativos,56564
+Norte,Santana/Tucuruvi,total,2015,aberturas,6132
+Norte,Santana/Tucuruvi,total,2015,ativos,56663
+Norte,Santana/Tucuruvi,total,2016,aberturas,6267
+Norte,Santana/Tucuruvi,total,2016,ativos,60179
+Norte,Santana/Tucuruvi,total,2017,aberturas,6610
+Norte,Santana/Tucuruvi,total,2017,ativos,63785
+Norte,Santana/Tucuruvi,total,2018,aberturas,8036
+Norte,Santana/Tucuruvi,total,2018,ativos,57533
+Norte,Santana/Tucuruvi,total,2019,aberturas,9782
+Norte,Santana/Tucuruvi,total,2019,ativos,62523
+Norte,Santana/Tucuruvi,total,2020,aberturas,9832
+Norte,Santana/Tucuruvi,total,2020,ativos,68198
+Norte,Santana/Tucuruvi,total,2021,aberturas,11628
+Norte,Santana/Tucuruvi,total,2021,ativos,69445
+Norte,Santana/Tucuruvi,total,2022,aberturas,11790
+Norte,Santana/Tucuruvi,total,2022,ativos,73471
+Norte,Santana/Tucuruvi,total,2023,aberturas,11081
+Norte,Santana/Tucuruvi,total,2023,ativos,76068
+Norte,Santana/Tucuruvi,total,2024,aberturas,15047
+Norte,Santana/Tucuruvi,total,2024,ativos,80572
+Norte,Santana/Tucuruvi,total,2025,aberturas,13501
+Norte,Santana/Tucuruvi,total,2025,ativos,83511
+Norte,Vila Maria/Vila Guilherme,ampliada,2010,aberturas,73
+Norte,Vila Maria/Vila Guilherme,ampliada,2010,ativos,898
+Norte,Vila Maria/Vila Guilherme,ampliada,2011,aberturas,94
+Norte,Vila Maria/Vila Guilherme,ampliada,2011,ativos,967
+Norte,Vila Maria/Vila Guilherme,ampliada,2012,aberturas,81
+Norte,Vila Maria/Vila Guilherme,ampliada,2012,ativos,1024
+Norte,Vila Maria/Vila Guilherme,ampliada,2013,aberturas,89
+Norte,Vila Maria/Vila Guilherme,ampliada,2013,ativos,1082
+Norte,Vila Maria/Vila Guilherme,ampliada,2014,aberturas,70
+Norte,Vila Maria/Vila Guilherme,ampliada,2014,ativos,1121
+Norte,Vila Maria/Vila Guilherme,ampliada,2015,aberturas,89
+Norte,Vila Maria/Vila Guilherme,ampliada,2015,ativos,1083
+Norte,Vila Maria/Vila Guilherme,ampliada,2016,aberturas,108
+Norte,Vila Maria/Vila Guilherme,ampliada,2016,ativos,1135
+Norte,Vila Maria/Vila Guilherme,ampliada,2017,aberturas,95
+Norte,Vila Maria/Vila Guilherme,ampliada,2017,ativos,1164
+Norte,Vila Maria/Vila Guilherme,ampliada,2018,aberturas,88
+Norte,Vila Maria/Vila Guilherme,ampliada,2018,ativos,901
+Norte,Vila Maria/Vila Guilherme,ampliada,2019,aberturas,139
+Norte,Vila Maria/Vila Guilherme,ampliada,2019,ativos,948
+Norte,Vila Maria/Vila Guilherme,ampliada,2020,aberturas,121
+Norte,Vila Maria/Vila Guilherme,ampliada,2020,ativos,997
+Norte,Vila Maria/Vila Guilherme,ampliada,2021,aberturas,179
+Norte,Vila Maria/Vila Guilherme,ampliada,2021,ativos,969
+Norte,Vila Maria/Vila Guilherme,ampliada,2022,aberturas,176
+Norte,Vila Maria/Vila Guilherme,ampliada,2022,ativos,999
+Norte,Vila Maria/Vila Guilherme,ampliada,2023,aberturas,155
+Norte,Vila Maria/Vila Guilherme,ampliada,2023,ativos,1020
+Norte,Vila Maria/Vila Guilherme,ampliada,2024,aberturas,149
+Norte,Vila Maria/Vila Guilherme,ampliada,2024,ativos,1023
+Norte,Vila Maria/Vila Guilherme,ampliada,2025,aberturas,194
+Norte,Vila Maria/Vila Guilherme,ampliada,2025,ativos,1112
+Norte,Vila Maria/Vila Guilherme,criativa,2010,aberturas,101
+Norte,Vila Maria/Vila Guilherme,criativa,2010,ativos,1244
+Norte,Vila Maria/Vila Guilherme,criativa,2011,aberturas,129
+Norte,Vila Maria/Vila Guilherme,criativa,2011,ativos,1332
+Norte,Vila Maria/Vila Guilherme,criativa,2012,aberturas,102
+Norte,Vila Maria/Vila Guilherme,criativa,2012,ativos,1399
+Norte,Vila Maria/Vila Guilherme,criativa,2013,aberturas,123
+Norte,Vila Maria/Vila Guilherme,criativa,2013,ativos,1482
+Norte,Vila Maria/Vila Guilherme,criativa,2014,aberturas,95
+Norte,Vila Maria/Vila Guilherme,criativa,2014,ativos,1511
+Norte,Vila Maria/Vila Guilherme,criativa,2015,aberturas,116
+Norte,Vila Maria/Vila Guilherme,criativa,2015,ativos,1441
+Norte,Vila Maria/Vila Guilherme,criativa,2016,aberturas,96
+Norte,Vila Maria/Vila Guilherme,criativa,2016,ativos,1451
+Norte,Vila Maria/Vila Guilherme,criativa,2017,aberturas,95
+Norte,Vila Maria/Vila Guilherme,criativa,2017,ativos,1476
+Norte,Vila Maria/Vila Guilherme,criativa,2018,aberturas,138
+Norte,Vila Maria/Vila Guilherme,criativa,2018,ativos,1217
+Norte,Vila Maria/Vila Guilherme,criativa,2019,aberturas,128
+Norte,Vila Maria/Vila Guilherme,criativa,2019,ativos,1202
+Norte,Vila Maria/Vila Guilherme,criativa,2020,aberturas,122
+Norte,Vila Maria/Vila Guilherme,criativa,2020,ativos,1242
+Norte,Vila Maria/Vila Guilherme,criativa,2021,aberturas,161
+Norte,Vila Maria/Vila Guilherme,criativa,2021,ativos,1172
+Norte,Vila Maria/Vila Guilherme,criativa,2022,aberturas,157
+Norte,Vila Maria/Vila Guilherme,criativa,2022,ativos,1195
+Norte,Vila Maria/Vila Guilherme,criativa,2023,aberturas,152
+Norte,Vila Maria/Vila Guilherme,criativa,2023,ativos,1221
+Norte,Vila Maria/Vila Guilherme,criativa,2024,aberturas,156
+Norte,Vila Maria/Vila Guilherme,criativa,2024,ativos,1248
+Norte,Vila Maria/Vila Guilherme,criativa,2025,aberturas,159
+Norte,Vila Maria/Vila Guilherme,criativa,2025,ativos,1299
+Norte,Vila Maria/Vila Guilherme,nucleo,2010,aberturas,66
+Norte,Vila Maria/Vila Guilherme,nucleo,2010,ativos,371
+Norte,Vila Maria/Vila Guilherme,nucleo,2011,aberturas,88
+Norte,Vila Maria/Vila Guilherme,nucleo,2011,ativos,450
+Norte,Vila Maria/Vila Guilherme,nucleo,2012,aberturas,105
+Norte,Vila Maria/Vila Guilherme,nucleo,2012,ativos,538
+Norte,Vila Maria/Vila Guilherme,nucleo,2013,aberturas,108
+Norte,Vila Maria/Vila Guilherme,nucleo,2013,ativos,629
+Norte,Vila Maria/Vila Guilherme,nucleo,2014,aberturas,128
+Norte,Vila Maria/Vila Guilherme,nucleo,2014,ativos,722
+Norte,Vila Maria/Vila Guilherme,nucleo,2015,aberturas,136
+Norte,Vila Maria/Vila Guilherme,nucleo,2015,ativos,801
+Norte,Vila Maria/Vila Guilherme,nucleo,2016,aberturas,151
+Norte,Vila Maria/Vila Guilherme,nucleo,2016,ativos,903
+Norte,Vila Maria/Vila Guilherme,nucleo,2017,aberturas,157
+Norte,Vila Maria/Vila Guilherme,nucleo,2017,ativos,1007
+Norte,Vila Maria/Vila Guilherme,nucleo,2018,aberturas,177
+Norte,Vila Maria/Vila Guilherme,nucleo,2018,ativos,967
+Norte,Vila Maria/Vila Guilherme,nucleo,2019,aberturas,203
+Norte,Vila Maria/Vila Guilherme,nucleo,2019,ativos,1093
+Norte,Vila Maria/Vila Guilherme,nucleo,2020,aberturas,194
+Norte,Vila Maria/Vila Guilherme,nucleo,2020,ativos,1217
+Norte,Vila Maria/Vila Guilherme,nucleo,2021,aberturas,303
+Norte,Vila Maria/Vila Guilherme,nucleo,2021,ativos,1351
+Norte,Vila Maria/Vila Guilherme,nucleo,2022,aberturas,302
+Norte,Vila Maria/Vila Guilherme,nucleo,2022,ativos,1513
+Norte,Vila Maria/Vila Guilherme,nucleo,2023,aberturas,279
+Norte,Vila Maria/Vila Guilherme,nucleo,2023,ativos,1633
+Norte,Vila Maria/Vila Guilherme,nucleo,2024,aberturas,327
+Norte,Vila Maria/Vila Guilherme,nucleo,2024,ativos,1735
+Norte,Vila Maria/Vila Guilherme,nucleo,2025,aberturas,365
+Norte,Vila Maria/Vila Guilherme,nucleo,2025,ativos,1928
+Norte,Vila Maria/Vila Guilherme,total,2010,aberturas,3405
+Norte,Vila Maria/Vila Guilherme,total,2010,ativos,33742
+Norte,Vila Maria/Vila Guilherme,total,2011,aberturas,5116
+Norte,Vila Maria/Vila Guilherme,total,2011,ativos,38178
+Norte,Vila Maria/Vila Guilherme,total,2012,aberturas,4250
+Norte,Vila Maria/Vila Guilherme,total,2012,ativos,41618
+Norte,Vila Maria/Vila Guilherme,total,2013,aberturas,4860
+Norte,Vila Maria/Vila Guilherme,total,2013,ativos,45427
+Norte,Vila Maria/Vila Guilherme,total,2014,aberturas,4707
+Norte,Vila Maria/Vila Guilherme,total,2014,ativos,48808
+Norte,Vila Maria/Vila Guilherme,total,2015,aberturas,5059
+Norte,Vila Maria/Vila Guilherme,total,2015,ativos,48388
+Norte,Vila Maria/Vila Guilherme,total,2016,aberturas,5017
+Norte,Vila Maria/Vila Guilherme,total,2016,ativos,51144
+Norte,Vila Maria/Vila Guilherme,total,2017,aberturas,5234
+Norte,Vila Maria/Vila Guilherme,total,2017,ativos,53953
+Norte,Vila Maria/Vila Guilherme,total,2018,aberturas,6301
+Norte,Vila Maria/Vila Guilherme,total,2018,ativos,45177
+Norte,Vila Maria/Vila Guilherme,total,2019,aberturas,8028
+Norte,Vila Maria/Vila Guilherme,total,2019,ativos,49227
+Norte,Vila Maria/Vila Guilherme,total,2020,aberturas,7980
+Norte,Vila Maria/Vila Guilherme,total,2020,ativos,53900
+Norte,Vila Maria/Vila Guilherme,total,2021,aberturas,9450
+Norte,Vila Maria/Vila Guilherme,total,2021,ativos,53719
+Norte,Vila Maria/Vila Guilherme,total,2022,aberturas,9057
+Norte,Vila Maria/Vila Guilherme,total,2022,ativos,55938
+Norte,Vila Maria/Vila Guilherme,total,2023,aberturas,8971
+Norte,Vila Maria/Vila Guilherme,total,2023,ativos,57531
+Norte,Vila Maria/Vila Guilherme,total,2024,aberturas,10483
+Norte,Vila Maria/Vila Guilherme,total,2024,ativos,59785
+Norte,Vila Maria/Vila Guilherme,total,2025,aberturas,12709
+Norte,Vila Maria/Vila Guilherme,total,2025,ativos,66354
+Oeste,Butantã,ampliada,2010,aberturas,91
+Oeste,Butantã,ampliada,2010,ativos,1205
+Oeste,Butantã,ampliada,2011,aberturas,130
+Oeste,Butantã,ampliada,2011,ativos,1307
+Oeste,Butantã,ampliada,2012,aberturas,125
+Oeste,Butantã,ampliada,2012,ativos,1390
+Oeste,Butantã,ampliada,2013,aberturas,116
+Oeste,Butantã,ampliada,2013,ativos,1453
+Oeste,Butantã,ampliada,2014,aberturas,98
+Oeste,Butantã,ampliada,2014,ativos,1499
+Oeste,Butantã,ampliada,2015,aberturas,128
+Oeste,Butantã,ampliada,2015,ativos,1439
+Oeste,Butantã,ampliada,2016,aberturas,145
+Oeste,Butantã,ampliada,2016,ativos,1513
+Oeste,Butantã,ampliada,2017,aberturas,134
+Oeste,Butantã,ampliada,2017,ativos,1562
+Oeste,Butantã,ampliada,2018,aberturas,161
+Oeste,Butantã,ampliada,2018,ativos,1305
+Oeste,Butantã,ampliada,2019,aberturas,216
+Oeste,Butantã,ampliada,2019,ativos,1388
+Oeste,Butantã,ampliada,2020,aberturas,186
+Oeste,Butantã,ampliada,2020,ativos,1457
+Oeste,Butantã,ampliada,2021,aberturas,247
+Oeste,Butantã,ampliada,2021,ativos,1424
+Oeste,Butantã,ampliada,2022,aberturas,261
+Oeste,Butantã,ampliada,2022,ativos,1486
+Oeste,Butantã,ampliada,2023,aberturas,241
+Oeste,Butantã,ampliada,2023,ativos,1531
+Oeste,Butantã,ampliada,2024,aberturas,287
+Oeste,Butantã,ampliada,2024,ativos,1562
+Oeste,Butantã,ampliada,2025,aberturas,206
+Oeste,Butantã,ampliada,2025,ativos,1579
+Oeste,Butantã,criativa,2010,aberturas,219
+Oeste,Butantã,criativa,2010,ativos,2523
+Oeste,Butantã,criativa,2011,aberturas,221
+Oeste,Butantã,criativa,2011,ativos,2655
+Oeste,Butantã,criativa,2012,aberturas,249
+Oeste,Butantã,criativa,2012,ativos,2792
+Oeste,Butantã,criativa,2013,aberturas,243
+Oeste,Butantã,criativa,2013,ativos,2928
+Oeste,Butantã,criativa,2014,aberturas,249
+Oeste,Butantã,criativa,2014,ativos,3052
+Oeste,Butantã,criativa,2015,aberturas,222
+Oeste,Butantã,criativa,2015,ativos,2997
+Oeste,Butantã,criativa,2016,aberturas,211
+Oeste,Butantã,criativa,2016,ativos,3026
+Oeste,Butantã,criativa,2017,aberturas,221
+Oeste,Butantã,criativa,2017,ativos,3072
+Oeste,Butantã,criativa,2018,aberturas,249
+Oeste,Butantã,criativa,2018,ativos,2650
+Oeste,Butantã,criativa,2019,aberturas,334
+Oeste,Butantã,criativa,2019,ativos,2718
+Oeste,Butantã,criativa,2020,aberturas,253
+Oeste,Butantã,criativa,2020,ativos,2754
+Oeste,Butantã,criativa,2021,aberturas,369
+Oeste,Butantã,criativa,2021,ativos,2697
+Oeste,Butantã,criativa,2022,aberturas,367
+Oeste,Butantã,criativa,2022,ativos,2774
+Oeste,Butantã,criativa,2023,aberturas,355
+Oeste,Butantã,criativa,2023,ativos,2833
+Oeste,Butantã,criativa,2024,aberturas,359
+Oeste,Butantã,criativa,2024,ativos,2858
+Oeste,Butantã,criativa,2025,aberturas,399
+Oeste,Butantã,criativa,2025,ativos,2987
+Oeste,Butantã,nucleo,2010,aberturas,222
+Oeste,Butantã,nucleo,2010,ativos,1718
+Oeste,Butantã,nucleo,2011,aberturas,308
+Oeste,Butantã,nucleo,2011,ativos,1985
+Oeste,Butantã,nucleo,2012,aberturas,385
+Oeste,Butantã,nucleo,2012,ativos,2323
+Oeste,Butantã,nucleo,2013,aberturas,405
+Oeste,Butantã,nucleo,2013,ativos,2653
+Oeste,Butantã,nucleo,2014,aberturas,426
+Oeste,Butantã,nucleo,2014,ativos,2981
+Oeste,Butantã,nucleo,2015,aberturas,467
+Oeste,Butantã,nucleo,2015,ativos,3240
+Oeste,Butantã,nucleo,2016,aberturas,482
+Oeste,Butantã,nucleo,2016,ativos,3538
+Oeste,Butantã,nucleo,2017,aberturas,478
+Oeste,Butantã,nucleo,2017,ativos,3817
+Oeste,Butantã,nucleo,2018,aberturas,605
+Oeste,Butantã,nucleo,2018,ativos,3858
+Oeste,Butantã,nucleo,2019,aberturas,671
+Oeste,Butantã,nucleo,2019,ativos,4219
+Oeste,Butantã,nucleo,2020,aberturas,597
+Oeste,Butantã,nucleo,2020,ativos,4553
+Oeste,Butantã,nucleo,2021,aberturas,847
+Oeste,Butantã,nucleo,2021,ativos,4908
+Oeste,Butantã,nucleo,2022,aberturas,844
+Oeste,Butantã,nucleo,2022,ativos,5284
+Oeste,Butantã,nucleo,2023,aberturas,749
+Oeste,Butantã,nucleo,2023,ativos,5532
+Oeste,Butantã,nucleo,2024,aberturas,833
+Oeste,Butantã,nucleo,2024,ativos,5782
+Oeste,Butantã,nucleo,2025,aberturas,859
+Oeste,Butantã,nucleo,2025,ativos,6114
+Oeste,Butantã,total,2010,aberturas,4256
+Oeste,Butantã,total,2010,ativos,41306
+Oeste,Butantã,total,2011,aberturas,5633
+Oeste,Butantã,total,2011,ativos,45986
+Oeste,Butantã,total,2012,aberturas,5808
+Oeste,Butantã,total,2012,ativos,50710
+Oeste,Butantã,total,2013,aberturas,6104
+Oeste,Butantã,total,2013,ativos,55292
+Oeste,Butantã,total,2014,aberturas,6429
+Oeste,Butantã,total,2014,ativos,59949
+Oeste,Butantã,total,2015,aberturas,7182
+Oeste,Butantã,total,2015,ativos,61347
+Oeste,Butantã,total,2016,aberturas,7326
+Oeste,Butantã,total,2016,ativos,65621
+Oeste,Butantã,total,2017,aberturas,7916
+Oeste,Butantã,total,2017,ativos,70005
+Oeste,Butantã,total,2018,aberturas,9925
+Oeste,Butantã,total,2018,ativos,64792
+Oeste,Butantã,total,2019,aberturas,12362
+Oeste,Butantã,total,2019,ativos,71220
+Oeste,Butantã,total,2020,aberturas,11841
+Oeste,Butantã,total,2020,ativos,78079
+Oeste,Butantã,total,2021,aberturas,14153
+Oeste,Butantã,total,2021,ativos,80140
+Oeste,Butantã,total,2022,aberturas,13710
+Oeste,Butantã,total,2022,ativos,84011
+Oeste,Butantã,total,2023,aberturas,13766
+Oeste,Butantã,total,2023,ativos,87145
+Oeste,Butantã,total,2024,aberturas,15382
+Oeste,Butantã,total,2024,ativos,90354
+Oeste,Butantã,total,2025,aberturas,16697
+Oeste,Butantã,total,2025,ativos,97493
+Oeste,Lapa,ampliada,2010,aberturas,117
+Oeste,Lapa,ampliada,2010,ativos,2048
+Oeste,Lapa,ampliada,2011,aberturas,152
+Oeste,Lapa,ampliada,2011,ativos,2123
+Oeste,Lapa,ampliada,2012,aberturas,170
+Oeste,Lapa,ampliada,2012,ativos,2238
+Oeste,Lapa,ampliada,2013,aberturas,130
+Oeste,Lapa,ampliada,2013,ativos,2290
+Oeste,Lapa,ampliada,2014,aberturas,135
+Oeste,Lapa,ampliada,2014,ativos,2360
+Oeste,Lapa,ampliada,2015,aberturas,116
+Oeste,Lapa,ampliada,2015,ativos,2094
+Oeste,Lapa,ampliada,2016,aberturas,156
+Oeste,Lapa,ampliada,2016,ativos,2147
+Oeste,Lapa,ampliada,2017,aberturas,158
+Oeste,Lapa,ampliada,2017,ativos,2193
+Oeste,Lapa,ampliada,2018,aberturas,173
+Oeste,Lapa,ampliada,2018,ativos,1833
+Oeste,Lapa,ampliada,2019,aberturas,221
+Oeste,Lapa,ampliada,2019,ativos,1892
+Oeste,Lapa,ampliada,2020,aberturas,180
+Oeste,Lapa,ampliada,2020,ativos,1934
+Oeste,Lapa,ampliada,2021,aberturas,232
+Oeste,Lapa,ampliada,2021,ativos,1867
+Oeste,Lapa,ampliada,2022,aberturas,216
+Oeste,Lapa,ampliada,2022,ativos,1864
+Oeste,Lapa,ampliada,2023,aberturas,222
+Oeste,Lapa,ampliada,2023,ativos,1880
+Oeste,Lapa,ampliada,2024,aberturas,231
+Oeste,Lapa,ampliada,2024,ativos,1865
+Oeste,Lapa,ampliada,2025,aberturas,239
+Oeste,Lapa,ampliada,2025,ativos,1927
+Oeste,Lapa,criativa,2010,aberturas,294
+Oeste,Lapa,criativa,2010,ativos,3391
+Oeste,Lapa,criativa,2011,aberturas,355
+Oeste,Lapa,criativa,2011,ativos,3637
+Oeste,Lapa,criativa,2012,aberturas,347
+Oeste,Lapa,criativa,2012,ativos,3881
+Oeste,Lapa,criativa,2013,aberturas,360
+Oeste,Lapa,criativa,2013,ativos,4084
+Oeste,Lapa,criativa,2014,aberturas,348
+Oeste,Lapa,criativa,2014,ativos,4266
+Oeste,Lapa,criativa,2015,aberturas,339
+Oeste,Lapa,criativa,2015,ativos,4214
+Oeste,Lapa,criativa,2016,aberturas,382
+Oeste,Lapa,criativa,2016,ativos,4321
+Oeste,Lapa,criativa,2017,aberturas,362
+Oeste,Lapa,criativa,2017,ativos,4409
+Oeste,Lapa,criativa,2018,aberturas,455
+Oeste,Lapa,criativa,2018,ativos,4050
+Oeste,Lapa,criativa,2019,aberturas,491
+Oeste,Lapa,criativa,2019,ativos,4151
+Oeste,Lapa,criativa,2020,aberturas,425
+Oeste,Lapa,criativa,2020,ativos,4285
+Oeste,Lapa,criativa,2021,aberturas,535
+Oeste,Lapa,criativa,2021,ativos,4246
+Oeste,Lapa,criativa,2022,aberturas,513
+Oeste,Lapa,criativa,2022,ativos,4313
+Oeste,Lapa,criativa,2023,aberturas,435
+Oeste,Lapa,criativa,2023,ativos,4347
+Oeste,Lapa,criativa,2024,aberturas,515
+Oeste,Lapa,criativa,2024,ativos,4394
+Oeste,Lapa,criativa,2025,aberturas,521
+Oeste,Lapa,criativa,2025,ativos,4496
+Oeste,Lapa,nucleo,2010,aberturas,451
+Oeste,Lapa,nucleo,2010,ativos,3365
+Oeste,Lapa,nucleo,2011,aberturas,523
+Oeste,Lapa,nucleo,2011,ativos,3833
+Oeste,Lapa,nucleo,2012,aberturas,667
+Oeste,Lapa,nucleo,2012,ativos,4429
+Oeste,Lapa,nucleo,2013,aberturas,751
+Oeste,Lapa,nucleo,2013,ativos,5070
+Oeste,Lapa,nucleo,2014,aberturas,754
+Oeste,Lapa,nucleo,2014,ativos,5654
+Oeste,Lapa,nucleo,2015,aberturas,756
+Oeste,Lapa,nucleo,2015,ativos,6092
+Oeste,Lapa,nucleo,2016,aberturas,788
+Oeste,Lapa,nucleo,2016,ativos,6572
+Oeste,Lapa,nucleo,2017,aberturas,766
+Oeste,Lapa,nucleo,2017,ativos,7032
+Oeste,Lapa,nucleo,2018,aberturas,907
+Oeste,Lapa,nucleo,2018,ativos,7014
+Oeste,Lapa,nucleo,2019,aberturas,1041
+Oeste,Lapa,nucleo,2019,ativos,7584
+Oeste,Lapa,nucleo,2020,aberturas,877
+Oeste,Lapa,nucleo,2020,ativos,8075
+Oeste,Lapa,nucleo,2021,aberturas,1150
+Oeste,Lapa,nucleo,2021,ativos,8452
+Oeste,Lapa,nucleo,2022,aberturas,1086
+Oeste,Lapa,nucleo,2022,ativos,8954
+Oeste,Lapa,nucleo,2023,aberturas,1010
+Oeste,Lapa,nucleo,2023,ativos,9289
+Oeste,Lapa,nucleo,2024,aberturas,1121
+Oeste,Lapa,nucleo,2024,ativos,9627
+Oeste,Lapa,nucleo,2025,aberturas,1161
+Oeste,Lapa,nucleo,2025,ativos,10177
+Oeste,Lapa,total,2010,aberturas,5084
+Oeste,Lapa,total,2010,ativos,57975
+Oeste,Lapa,total,2011,aberturas,6162
+Oeste,Lapa,total,2011,ativos,62684
+Oeste,Lapa,total,2012,aberturas,6265
+Oeste,Lapa,total,2012,ativos,67488
+Oeste,Lapa,total,2013,aberturas,6512
+Oeste,Lapa,total,2013,ativos,72160
+Oeste,Lapa,total,2014,aberturas,6768
+Oeste,Lapa,total,2014,ativos,76724
+Oeste,Lapa,total,2015,aberturas,7674
+Oeste,Lapa,total,2015,ativos,76923
+Oeste,Lapa,total,2016,aberturas,8259
+Oeste,Lapa,total,2016,ativos,81478
+Oeste,Lapa,total,2017,aberturas,8440
+Oeste,Lapa,total,2017,ativos,85896
+Oeste,Lapa,total,2018,aberturas,10087
+Oeste,Lapa,total,2018,ativos,79522
+Oeste,Lapa,total,2019,aberturas,11787
+Oeste,Lapa,total,2019,ativos,85281
+Oeste,Lapa,total,2020,aberturas,10954
+Oeste,Lapa,total,2020,ativos,90884
+Oeste,Lapa,total,2021,aberturas,13263
+Oeste,Lapa,total,2021,ativos,92767
+Oeste,Lapa,total,2022,aberturas,12738
+Oeste,Lapa,total,2022,ativos,96487
+Oeste,Lapa,total,2023,aberturas,13023
+Oeste,Lapa,total,2023,ativos,100048
+Oeste,Lapa,total,2024,aberturas,15157
+Oeste,Lapa,total,2024,ativos,104303
+Oeste,Lapa,total,2025,aberturas,15406
+Oeste,Lapa,total,2025,ativos,110976
+Oeste,Pinheiros,ampliada,2010,aberturas,177
+Oeste,Pinheiros,ampliada,2010,ativos,2713
+Oeste,Pinheiros,ampliada,2011,aberturas,168
+Oeste,Pinheiros,ampliada,2011,ativos,2796
+Oeste,Pinheiros,ampliada,2012,aberturas,197
+Oeste,Pinheiros,ampliada,2012,ativos,2907
+Oeste,Pinheiros,ampliada,2013,aberturas,183
+Oeste,Pinheiros,ampliada,2013,ativos,2998
+Oeste,Pinheiros,ampliada,2014,aberturas,158
+Oeste,Pinheiros,ampliada,2014,ativos,3049
+Oeste,Pinheiros,ampliada,2015,aberturas,163
+Oeste,Pinheiros,ampliada,2015,ativos,2777
+Oeste,Pinheiros,ampliada,2016,aberturas,172
+Oeste,Pinheiros,ampliada,2016,ativos,2800
+Oeste,Pinheiros,ampliada,2017,aberturas,200
+Oeste,Pinheiros,ampliada,2017,ativos,2868
+Oeste,Pinheiros,ampliada,2018,aberturas,263
+Oeste,Pinheiros,ampliada,2018,ativos,2421
+Oeste,Pinheiros,ampliada,2019,aberturas,237
+Oeste,Pinheiros,ampliada,2019,ativos,2419
+Oeste,Pinheiros,ampliada,2020,aberturas,241
+Oeste,Pinheiros,ampliada,2020,ativos,2460
+Oeste,Pinheiros,ampliada,2021,aberturas,267
+Oeste,Pinheiros,ampliada,2021,ativos,2317
+Oeste,Pinheiros,ampliada,2022,aberturas,250
+Oeste,Pinheiros,ampliada,2022,ativos,2317
+Oeste,Pinheiros,ampliada,2023,aberturas,278
+Oeste,Pinheiros,ampliada,2023,ativos,2338
+Oeste,Pinheiros,ampliada,2024,aberturas,264
+Oeste,Pinheiros,ampliada,2024,ativos,2316
+Oeste,Pinheiros,ampliada,2025,aberturas,312
+Oeste,Pinheiros,ampliada,2025,ativos,2419
+Oeste,Pinheiros,criativa,2010,aberturas,518
+Oeste,Pinheiros,criativa,2010,ativos,5500
+Oeste,Pinheiros,criativa,2011,aberturas,587
+Oeste,Pinheiros,criativa,2011,ativos,5885
+Oeste,Pinheiros,criativa,2012,aberturas,627
+Oeste,Pinheiros,criativa,2012,ativos,6307
+Oeste,Pinheiros,criativa,2013,aberturas,618
+Oeste,Pinheiros,criativa,2013,ativos,6716
+Oeste,Pinheiros,criativa,2014,aberturas,625
+Oeste,Pinheiros,criativa,2014,ativos,7022
+Oeste,Pinheiros,criativa,2015,aberturas,581
+Oeste,Pinheiros,criativa,2015,ativos,6962
+Oeste,Pinheiros,criativa,2016,aberturas,664
+Oeste,Pinheiros,criativa,2016,ativos,7189
+Oeste,Pinheiros,criativa,2017,aberturas,650
+Oeste,Pinheiros,criativa,2017,ativos,7394
+Oeste,Pinheiros,criativa,2018,aberturas,827
+Oeste,Pinheiros,criativa,2018,ativos,6939
+Oeste,Pinheiros,criativa,2019,aberturas,877
+Oeste,Pinheiros,criativa,2019,ativos,7161
+Oeste,Pinheiros,criativa,2020,aberturas,666
+Oeste,Pinheiros,criativa,2020,ativos,7268
+Oeste,Pinheiros,criativa,2021,aberturas,847
+Oeste,Pinheiros,criativa,2021,ativos,7218
+Oeste,Pinheiros,criativa,2022,aberturas,982
+Oeste,Pinheiros,criativa,2022,ativos,7494
+Oeste,Pinheiros,criativa,2023,aberturas,828
+Oeste,Pinheiros,criativa,2023,ativos,7667
+Oeste,Pinheiros,criativa,2024,aberturas,925
+Oeste,Pinheiros,criativa,2024,ativos,7791
+Oeste,Pinheiros,criativa,2025,aberturas,3534
+Oeste,Pinheiros,criativa,2025,ativos,10689
+Oeste,Pinheiros,nucleo,2010,aberturas,676
+Oeste,Pinheiros,nucleo,2010,ativos,6253
+Oeste,Pinheiros,nucleo,2011,aberturas,762
+Oeste,Pinheiros,nucleo,2011,ativos,6886
+Oeste,Pinheiros,nucleo,2012,aberturas,843
+Oeste,Pinheiros,nucleo,2012,ativos,7591
+Oeste,Pinheiros,nucleo,2013,aberturas,913
+Oeste,Pinheiros,nucleo,2013,ativos,8280
+Oeste,Pinheiros,nucleo,2014,aberturas,881
+Oeste,Pinheiros,nucleo,2014,ativos,8897
+Oeste,Pinheiros,nucleo,2015,aberturas,895
+Oeste,Pinheiros,nucleo,2015,ativos,9133
+Oeste,Pinheiros,nucleo,2016,aberturas,936
+Oeste,Pinheiros,nucleo,2016,ativos,9640
+Oeste,Pinheiros,nucleo,2017,aberturas,910
+Oeste,Pinheiros,nucleo,2017,ativos,10115
+Oeste,Pinheiros,nucleo,2018,aberturas,1081
+Oeste,Pinheiros,nucleo,2018,ativos,9874
+Oeste,Pinheiros,nucleo,2019,aberturas,1179
+Oeste,Pinheiros,nucleo,2019,ativos,10372
+Oeste,Pinheiros,nucleo,2020,aberturas,940
+Oeste,Pinheiros,nucleo,2020,ativos,10731
+Oeste,Pinheiros,nucleo,2021,aberturas,1212
+Oeste,Pinheiros,nucleo,2021,ativos,10951
+Oeste,Pinheiros,nucleo,2022,aberturas,1155
+Oeste,Pinheiros,nucleo,2022,ativos,11281
+Oeste,Pinheiros,nucleo,2023,aberturas,1110
+Oeste,Pinheiros,nucleo,2023,ativos,11611
+Oeste,Pinheiros,nucleo,2024,aberturas,1158
+Oeste,Pinheiros,nucleo,2024,ativos,11884
+Oeste,Pinheiros,nucleo,2025,aberturas,1622
+Oeste,Pinheiros,nucleo,2025,ativos,12757
+Oeste,Pinheiros,total,2010,aberturas,9693
+Oeste,Pinheiros,total,2010,ativos,105744
+Oeste,Pinheiros,total,2011,aberturas,10429
+Oeste,Pinheiros,total,2011,ativos,112993
+Oeste,Pinheiros,total,2012,aberturas,10691
+Oeste,Pinheiros,total,2012,ativos,120220
+Oeste,Pinheiros,total,2013,aberturas,11247
+Oeste,Pinheiros,total,2013,ativos,127554
+Oeste,Pinheiros,total,2014,aberturas,10879
+Oeste,Pinheiros,total,2014,ativos,133899
+Oeste,Pinheiros,total,2015,aberturas,11394
+Oeste,Pinheiros,total,2015,ativos,132945
+Oeste,Pinheiros,total,2016,aberturas,12489
+Oeste,Pinheiros,total,2016,ativos,138884
+Oeste,Pinheiros,total,2017,aberturas,13468
+Oeste,Pinheiros,total,2017,ativos,145750
+Oeste,Pinheiros,total,2018,aberturas,18777
+Oeste,Pinheiros,total,2018,ativos,140126
+Oeste,Pinheiros,total,2019,aberturas,18722
+Oeste,Pinheiros,total,2019,ativos,147092
+Oeste,Pinheiros,total,2020,aberturas,16377
+Oeste,Pinheiros,total,2020,ativos,154538
+Oeste,Pinheiros,total,2021,aberturas,21098
+Oeste,Pinheiros,total,2021,ativos,159683
+Oeste,Pinheiros,total,2022,aberturas,20272
+Oeste,Pinheiros,total,2022,ativos,166489
+Oeste,Pinheiros,total,2023,aberturas,20634
+Oeste,Pinheiros,total,2023,ativos,173294
+Oeste,Pinheiros,total,2024,aberturas,22451
+Oeste,Pinheiros,total,2024,ativos,179662
+Oeste,Pinheiros,total,2025,aberturas,34764
+Oeste,Pinheiros,total,2025,ativos,200524
+Sul,Campo Limpo,ampliada,2010,aberturas,109
+Sul,Campo Limpo,ampliada,2010,ativos,829
+Sul,Campo Limpo,ampliada,2011,aberturas,141
+Sul,Campo Limpo,ampliada,2011,ativos,951
+Sul,Campo Limpo,ampliada,2012,aberturas,141
+Sul,Campo Limpo,ampliada,2012,ativos,1075
+Sul,Campo Limpo,ampliada,2013,aberturas,146
+Sul,Campo Limpo,ampliada,2013,ativos,1186
+Sul,Campo Limpo,ampliada,2014,aberturas,120
+Sul,Campo Limpo,ampliada,2014,ativos,1267
+Sul,Campo Limpo,ampliada,2015,aberturas,108
+Sul,Campo Limpo,ampliada,2015,ativos,1235
+Sul,Campo Limpo,ampliada,2016,aberturas,138
+Sul,Campo Limpo,ampliada,2016,ativos,1310
+Sul,Campo Limpo,ampliada,2017,aberturas,156
+Sul,Campo Limpo,ampliada,2017,ativos,1401
+Sul,Campo Limpo,ampliada,2018,aberturas,194
+Sul,Campo Limpo,ampliada,2018,ativos,1197
+Sul,Campo Limpo,ampliada,2019,aberturas,228
+Sul,Campo Limpo,ampliada,2019,ativos,1295
+Sul,Campo Limpo,ampliada,2020,aberturas,235
+Sul,Campo Limpo,ampliada,2020,ativos,1423
+Sul,Campo Limpo,ampliada,2021,aberturas,284
+Sul,Campo Limpo,ampliada,2021,ativos,1405
+Sul,Campo Limpo,ampliada,2022,aberturas,279
+Sul,Campo Limpo,ampliada,2022,ativos,1464
+Sul,Campo Limpo,ampliada,2023,aberturas,232
+Sul,Campo Limpo,ampliada,2023,ativos,1473
+Sul,Campo Limpo,ampliada,2024,aberturas,288
+Sul,Campo Limpo,ampliada,2024,ativos,1512
+Sul,Campo Limpo,ampliada,2025,aberturas,318
+Sul,Campo Limpo,ampliada,2025,ativos,1629
+Sul,Campo Limpo,criativa,2010,aberturas,154
+Sul,Campo Limpo,criativa,2010,ativos,1401
+Sul,Campo Limpo,criativa,2011,aberturas,182
+Sul,Campo Limpo,criativa,2011,ativos,1538
+Sul,Campo Limpo,criativa,2012,aberturas,194
+Sul,Campo Limpo,criativa,2012,ativos,1681
+Sul,Campo Limpo,criativa,2013,aberturas,164
+Sul,Campo Limpo,criativa,2013,ativos,1782
+Sul,Campo Limpo,criativa,2014,aberturas,163
+Sul,Campo Limpo,criativa,2014,ativos,1859
+Sul,Campo Limpo,criativa,2015,aberturas,197
+Sul,Campo Limpo,criativa,2015,ativos,1879
+Sul,Campo Limpo,criativa,2016,aberturas,192
+Sul,Campo Limpo,criativa,2016,ativos,1958
+Sul,Campo Limpo,criativa,2017,aberturas,167
+Sul,Campo Limpo,criativa,2017,ativos,2007
+Sul,Campo Limpo,criativa,2018,aberturas,207
+Sul,Campo Limpo,criativa,2018,ativos,1783
+Sul,Campo Limpo,criativa,2019,aberturas,274
+Sul,Campo Limpo,criativa,2019,ativos,1893
+Sul,Campo Limpo,criativa,2020,aberturas,242
+Sul,Campo Limpo,criativa,2020,ativos,1975
+Sul,Campo Limpo,criativa,2021,aberturas,353
+Sul,Campo Limpo,criativa,2021,ativos,2001
+Sul,Campo Limpo,criativa,2022,aberturas,333
+Sul,Campo Limpo,criativa,2022,ativos,2096
+Sul,Campo Limpo,criativa,2023,aberturas,299
+Sul,Campo Limpo,criativa,2023,ativos,2170
+Sul,Campo Limpo,criativa,2024,aberturas,399
+Sul,Campo Limpo,criativa,2024,ativos,2154
+Sul,Campo Limpo,criativa,2025,aberturas,332
+Sul,Campo Limpo,criativa,2025,ativos,2256
+Sul,Campo Limpo,nucleo,2010,aberturas,110
+Sul,Campo Limpo,nucleo,2010,ativos,714
+Sul,Campo Limpo,nucleo,2011,aberturas,172
+Sul,Campo Limpo,nucleo,2011,ativos,872
+Sul,Campo Limpo,nucleo,2012,aberturas,212
+Sul,Campo Limpo,nucleo,2012,ativos,1071
+Sul,Campo Limpo,nucleo,2013,aberturas,256
+Sul,Campo Limpo,nucleo,2013,ativos,1289
+Sul,Campo Limpo,nucleo,2014,aberturas,257
+Sul,Campo Limpo,nucleo,2014,ativos,1489
+Sul,Campo Limpo,nucleo,2015,aberturas,279
+Sul,Campo Limpo,nucleo,2015,ativos,1672
+Sul,Campo Limpo,nucleo,2016,aberturas,248
+Sul,Campo Limpo,nucleo,2016,ativos,1829
+Sul,Campo Limpo,nucleo,2017,aberturas,289
+Sul,Campo Limpo,nucleo,2017,ativos,2003
+Sul,Campo Limpo,nucleo,2018,aberturas,358
+Sul,Campo Limpo,nucleo,2018,ativos,1978
+Sul,Campo Limpo,nucleo,2019,aberturas,462
+Sul,Campo Limpo,nucleo,2019,ativos,2285
+Sul,Campo Limpo,nucleo,2020,aberturas,398
+Sul,Campo Limpo,nucleo,2020,ativos,2545
+Sul,Campo Limpo,nucleo,2021,aberturas,567
+Sul,Campo Limpo,nucleo,2021,ativos,2782
+Sul,Campo Limpo,nucleo,2022,aberturas,587
+Sul,Campo Limpo,nucleo,2022,ativos,3085
+Sul,Campo Limpo,nucleo,2023,aberturas,605
+Sul,Campo Limpo,nucleo,2023,ativos,3323
+Sul,Campo Limpo,nucleo,2024,aberturas,657
+Sul,Campo Limpo,nucleo,2024,ativos,3566
+Sul,Campo Limpo,nucleo,2025,aberturas,791
+Sul,Campo Limpo,nucleo,2025,ativos,3937
+Sul,Campo Limpo,total,2010,aberturas,4141
+Sul,Campo Limpo,total,2010,ativos,29037
+Sul,Campo Limpo,total,2011,aberturas,6956
+Sul,Campo Limpo,total,2011,ativos,35323
+Sul,Campo Limpo,total,2012,aberturas,6433
+Sul,Campo Limpo,total,2012,ativos,41029
+Sul,Campo Limpo,total,2013,aberturas,7183
+Sul,Campo Limpo,total,2013,ativos,46861
+Sul,Campo Limpo,total,2014,aberturas,7586
+Sul,Campo Limpo,total,2014,ativos,52837
+Sul,Campo Limpo,total,2015,aberturas,8433
+Sul,Campo Limpo,total,2015,ativos,56433
+Sul,Campo Limpo,total,2016,aberturas,8537
+Sul,Campo Limpo,total,2016,ativos,61759
+Sul,Campo Limpo,total,2017,aberturas,9126
+Sul,Campo Limpo,total,2017,ativos,67249
+Sul,Campo Limpo,total,2018,aberturas,12640
+Sul,Campo Limpo,total,2018,ativos,63078
+Sul,Campo Limpo,total,2019,aberturas,15466
+Sul,Campo Limpo,total,2019,ativos,72499
+Sul,Campo Limpo,total,2020,aberturas,15417
+Sul,Campo Limpo,total,2020,ativos,82699
+Sul,Campo Limpo,total,2021,aberturas,17764
+Sul,Campo Limpo,total,2021,ativos,85260
+Sul,Campo Limpo,total,2022,aberturas,17007
+Sul,Campo Limpo,total,2022,ativos,89571
+Sul,Campo Limpo,total,2023,aberturas,17254
+Sul,Campo Limpo,total,2023,ativos,92643
+Sul,Campo Limpo,total,2024,aberturas,19045
+Sul,Campo Limpo,total,2024,ativos,95745
+Sul,Campo Limpo,total,2025,aberturas,21821
+Sul,Campo Limpo,total,2025,ativos,105539
+Sul,Capela do Socorro,ampliada,2010,aberturas,111
+Sul,Capela do Socorro,ampliada,2010,ativos,891
+Sul,Capela do Socorro,ampliada,2011,aberturas,165
+Sul,Capela do Socorro,ampliada,2011,ativos,1038
+Sul,Capela do Socorro,ampliada,2012,aberturas,189
+Sul,Capela do Socorro,ampliada,2012,ativos,1201
+Sul,Capela do Socorro,ampliada,2013,aberturas,132
+Sul,Capela do Socorro,ampliada,2013,ativos,1292
+Sul,Capela do Socorro,ampliada,2014,aberturas,119
+Sul,Capela do Socorro,ampliada,2014,ativos,1369
+Sul,Capela do Socorro,ampliada,2015,aberturas,133
+Sul,Capela do Socorro,ampliada,2015,ativos,1371
+Sul,Capela do Socorro,ampliada,2016,aberturas,125
+Sul,Capela do Socorro,ampliada,2016,ativos,1420
+Sul,Capela do Socorro,ampliada,2017,aberturas,113
+Sul,Capela do Socorro,ampliada,2017,ativos,1455
+Sul,Capela do Socorro,ampliada,2018,aberturas,188
+Sul,Capela do Socorro,ampliada,2018,ativos,1156
+Sul,Capela do Socorro,ampliada,2019,aberturas,209
+Sul,Capela do Socorro,ampliada,2019,ativos,1233
+Sul,Capela do Socorro,ampliada,2020,aberturas,179
+Sul,Capela do Socorro,ampliada,2020,ativos,1329
+Sul,Capela do Socorro,ampliada,2021,aberturas,232
+Sul,Capela do Socorro,ampliada,2021,ativos,1269
+Sul,Capela do Socorro,ampliada,2022,aberturas,224
+Sul,Capela do Socorro,ampliada,2022,ativos,1311
+Sul,Capela do Socorro,ampliada,2023,aberturas,228
+Sul,Capela do Socorro,ampliada,2023,ativos,1334
+Sul,Capela do Socorro,ampliada,2024,aberturas,215
+Sul,Capela do Socorro,ampliada,2024,ativos,1320
+Sul,Capela do Socorro,ampliada,2025,aberturas,296
+Sul,Capela do Socorro,ampliada,2025,ativos,1467
+Sul,Capela do Socorro,criativa,2010,aberturas,100
+Sul,Capela do Socorro,criativa,2010,ativos,1025
+Sul,Capela do Socorro,criativa,2011,aberturas,127
+Sul,Capela do Socorro,criativa,2011,ativos,1125
+Sul,Capela do Socorro,criativa,2012,aberturas,120
+Sul,Capela do Socorro,criativa,2012,ativos,1213
+Sul,Capela do Socorro,criativa,2013,aberturas,125
+Sul,Capela do Socorro,criativa,2013,ativos,1294
+Sul,Capela do Socorro,criativa,2014,aberturas,110
+Sul,Capela do Socorro,criativa,2014,ativos,1351
+Sul,Capela do Socorro,criativa,2015,aberturas,103
+Sul,Capela do Socorro,criativa,2015,ativos,1296
+Sul,Capela do Socorro,criativa,2016,aberturas,116
+Sul,Capela do Socorro,criativa,2016,ativos,1321
+Sul,Capela do Socorro,criativa,2017,aberturas,117
+Sul,Capela do Socorro,criativa,2017,ativos,1368
+Sul,Capela do Socorro,criativa,2018,aberturas,114
+Sul,Capela do Socorro,criativa,2018,ativos,1126
+Sul,Capela do Socorro,criativa,2019,aberturas,151
+Sul,Capela do Socorro,criativa,2019,ativos,1160
+Sul,Capela do Socorro,criativa,2020,aberturas,154
+Sul,Capela do Socorro,criativa,2020,ativos,1224
+Sul,Capela do Socorro,criativa,2021,aberturas,229
+Sul,Capela do Socorro,criativa,2021,ativos,1223
+Sul,Capela do Socorro,criativa,2022,aberturas,211
+Sul,Capela do Socorro,criativa,2022,ativos,1275
+Sul,Capela do Socorro,criativa,2023,aberturas,157
+Sul,Capela do Socorro,criativa,2023,ativos,1259
+Sul,Capela do Socorro,criativa,2024,aberturas,231
+Sul,Capela do Socorro,criativa,2024,ativos,1309
+Sul,Capela do Socorro,criativa,2025,aberturas,238
+Sul,Capela do Socorro,criativa,2025,ativos,1397
+Sul,Capela do Socorro,nucleo,2010,aberturas,59
+Sul,Capela do Socorro,nucleo,2010,ativos,283
+Sul,Capela do Socorro,nucleo,2011,aberturas,90
+Sul,Capela do Socorro,nucleo,2011,ativos,367
+Sul,Capela do Socorro,nucleo,2012,aberturas,134
+Sul,Capela do Socorro,nucleo,2012,ativos,492
+Sul,Capela do Socorro,nucleo,2013,aberturas,126
+Sul,Capela do Socorro,nucleo,2013,ativos,601
+Sul,Capela do Socorro,nucleo,2014,aberturas,141
+Sul,Capela do Socorro,nucleo,2014,ativos,712
+Sul,Capela do Socorro,nucleo,2015,aberturas,154
+Sul,Capela do Socorro,nucleo,2015,ativos,792
+Sul,Capela do Socorro,nucleo,2016,aberturas,206
+Sul,Capela do Socorro,nucleo,2016,ativos,948
+Sul,Capela do Socorro,nucleo,2017,aberturas,189
+Sul,Capela do Socorro,nucleo,2017,ativos,1053
+Sul,Capela do Socorro,nucleo,2018,aberturas,275
+Sul,Capela do Socorro,nucleo,2018,ativos,1089
+Sul,Capela do Socorro,nucleo,2019,aberturas,316
+Sul,Capela do Socorro,nucleo,2019,ativos,1305
+Sul,Capela do Socorro,nucleo,2020,aberturas,265
+Sul,Capela do Socorro,nucleo,2020,ativos,1482
+Sul,Capela do Socorro,nucleo,2021,aberturas,400
+Sul,Capela do Socorro,nucleo,2021,ativos,1655
+Sul,Capela do Socorro,nucleo,2022,aberturas,414
+Sul,Capela do Socorro,nucleo,2022,ativos,1871
+Sul,Capela do Socorro,nucleo,2023,aberturas,432
+Sul,Capela do Socorro,nucleo,2023,ativos,2030
+Sul,Capela do Socorro,nucleo,2024,aberturas,471
+Sul,Capela do Socorro,nucleo,2024,ativos,2199
+Sul,Capela do Socorro,nucleo,2025,aberturas,550
+Sul,Capela do Socorro,nucleo,2025,ativos,2435
+Sul,Capela do Socorro,total,2010,aberturas,3869
+Sul,Capela do Socorro,total,2010,ativos,26830
+Sul,Capela do Socorro,total,2011,aberturas,6394
+Sul,Capela do Socorro,total,2011,ativos,32688
+Sul,Capela do Socorro,total,2012,aberturas,5709
+Sul,Capela do Socorro,total,2012,ativos,37772
+Sul,Capela do Socorro,total,2013,aberturas,6248
+Sul,Capela do Socorro,total,2013,ativos,42824
+Sul,Capela do Socorro,total,2014,aberturas,6525
+Sul,Capela do Socorro,total,2014,ativos,47862
+Sul,Capela do Socorro,total,2015,aberturas,6723
+Sul,Capela do Socorro,total,2015,ativos,49961
+Sul,Capela do Socorro,total,2016,aberturas,6897
+Sul,Capela do Socorro,total,2016,ativos,54133
+Sul,Capela do Socorro,total,2017,aberturas,7345
+Sul,Capela do Socorro,total,2017,ativos,58425
+Sul,Capela do Socorro,total,2018,aberturas,9816
+Sul,Capela do Socorro,total,2018,ativos,52206
+Sul,Capela do Socorro,total,2019,aberturas,12417
+Sul,Capela do Socorro,total,2019,ativos,59847
+Sul,Capela do Socorro,total,2020,aberturas,12416
+Sul,Capela do Socorro,total,2020,ativos,68163
+Sul,Capela do Socorro,total,2021,aberturas,14916
+Sul,Capela do Socorro,total,2021,ativos,69624
+Sul,Capela do Socorro,total,2022,aberturas,14280
+Sul,Capela do Socorro,total,2022,ativos,73062
+Sul,Capela do Socorro,total,2023,aberturas,13909
+Sul,Capela do Socorro,total,2023,ativos,74790
+Sul,Capela do Socorro,total,2024,aberturas,16145
+Sul,Capela do Socorro,total,2024,ativos,76918
+Sul,Capela do Socorro,total,2025,aberturas,19313
+Sul,Capela do Socorro,total,2025,ativos,85917
+Sul,Cidade Ademar,ampliada,2010,aberturas,58
+Sul,Cidade Ademar,ampliada,2010,ativos,519
+Sul,Cidade Ademar,ampliada,2011,aberturas,94
+Sul,Cidade Ademar,ampliada,2011,ativos,597
+Sul,Cidade Ademar,ampliada,2012,aberturas,81
+Sul,Cidade Ademar,ampliada,2012,ativos,660
+Sul,Cidade Ademar,ampliada,2013,aberturas,61
+Sul,Cidade Ademar,ampliada,2013,ativos,694
+Sul,Cidade Ademar,ampliada,2014,aberturas,73
+Sul,Cidade Ademar,ampliada,2014,ativos,747
+Sul,Cidade Ademar,ampliada,2015,aberturas,94
+Sul,Cidade Ademar,ampliada,2015,ativos,756
+Sul,Cidade Ademar,ampliada,2016,aberturas,86
+Sul,Cidade Ademar,ampliada,2016,ativos,799
+Sul,Cidade Ademar,ampliada,2017,aberturas,102
+Sul,Cidade Ademar,ampliada,2017,ativos,843
+Sul,Cidade Ademar,ampliada,2018,aberturas,102
+Sul,Cidade Ademar,ampliada,2018,ativos,694
+Sul,Cidade Ademar,ampliada,2019,aberturas,114
+Sul,Cidade Ademar,ampliada,2019,ativos,746
+Sul,Cidade Ademar,ampliada,2020,aberturas,127
+Sul,Cidade Ademar,ampliada,2020,ativos,816
+Sul,Cidade Ademar,ampliada,2021,aberturas,162
+Sul,Cidade Ademar,ampliada,2021,ativos,788
+Sul,Cidade Ademar,ampliada,2022,aberturas,150
+Sul,Cidade Ademar,ampliada,2022,ativos,827
+Sul,Cidade Ademar,ampliada,2023,aberturas,121
+Sul,Cidade Ademar,ampliada,2023,ativos,823
+Sul,Cidade Ademar,ampliada,2024,aberturas,144
+Sul,Cidade Ademar,ampliada,2024,ativos,819
+Sul,Cidade Ademar,ampliada,2025,aberturas,140
+Sul,Cidade Ademar,ampliada,2025,ativos,865
+Sul,Cidade Ademar,criativa,2010,aberturas,76
+Sul,Cidade Ademar,criativa,2010,ativos,699
+Sul,Cidade Ademar,criativa,2011,aberturas,94
+Sul,Cidade Ademar,criativa,2011,ativos,765
+Sul,Cidade Ademar,criativa,2012,aberturas,79
+Sul,Cidade Ademar,criativa,2012,ativos,830
+Sul,Cidade Ademar,criativa,2013,aberturas,63
+Sul,Cidade Ademar,criativa,2013,ativos,855
+Sul,Cidade Ademar,criativa,2014,aberturas,88
+Sul,Cidade Ademar,criativa,2014,ativos,910
+Sul,Cidade Ademar,criativa,2015,aberturas,72
+Sul,Cidade Ademar,criativa,2015,ativos,867
+Sul,Cidade Ademar,criativa,2016,aberturas,68
+Sul,Cidade Ademar,criativa,2016,ativos,888
+Sul,Cidade Ademar,criativa,2017,aberturas,87
+Sul,Cidade Ademar,criativa,2017,ativos,928
+Sul,Cidade Ademar,criativa,2018,aberturas,78
+Sul,Cidade Ademar,criativa,2018,ativos,786
+Sul,Cidade Ademar,criativa,2019,aberturas,99
+Sul,Cidade Ademar,criativa,2019,ativos,815
+Sul,Cidade Ademar,criativa,2020,aberturas,95
+Sul,Cidade Ademar,criativa,2020,ativos,844
+Sul,Cidade Ademar,criativa,2021,aberturas,137
+Sul,Cidade Ademar,criativa,2021,ativos,824
+Sul,Cidade Ademar,criativa,2022,aberturas,138
+Sul,Cidade Ademar,criativa,2022,ativos,857
+Sul,Cidade Ademar,criativa,2023,aberturas,125
+Sul,Cidade Ademar,criativa,2023,ativos,865
+Sul,Cidade Ademar,criativa,2024,aberturas,128
+Sul,Cidade Ademar,criativa,2024,ativos,855
+Sul,Cidade Ademar,criativa,2025,aberturas,174
+Sul,Cidade Ademar,criativa,2025,ativos,922
+Sul,Cidade Ademar,nucleo,2010,aberturas,37
+Sul,Cidade Ademar,nucleo,2010,ativos,236
+Sul,Cidade Ademar,nucleo,2011,aberturas,71
+Sul,Cidade Ademar,nucleo,2011,ativos,304
+Sul,Cidade Ademar,nucleo,2012,aberturas,87
+Sul,Cidade Ademar,nucleo,2012,ativos,383
+Sul,Cidade Ademar,nucleo,2013,aberturas,111
+Sul,Cidade Ademar,nucleo,2013,ativos,477
+Sul,Cidade Ademar,nucleo,2014,aberturas,118
+Sul,Cidade Ademar,nucleo,2014,ativos,576
+Sul,Cidade Ademar,nucleo,2015,aberturas,113
+Sul,Cidade Ademar,nucleo,2015,ativos,642
+Sul,Cidade Ademar,nucleo,2016,aberturas,156
+Sul,Cidade Ademar,nucleo,2016,ativos,760
+Sul,Cidade Ademar,nucleo,2017,aberturas,138
+Sul,Cidade Ademar,nucleo,2017,ativos,850
+Sul,Cidade Ademar,nucleo,2018,aberturas,190
+Sul,Cidade Ademar,nucleo,2018,ativos,846
+Sul,Cidade Ademar,nucleo,2019,aberturas,211
+Sul,Cidade Ademar,nucleo,2019,ativos,991
+Sul,Cidade Ademar,nucleo,2020,aberturas,188
+Sul,Cidade Ademar,nucleo,2020,ativos,1127
+Sul,Cidade Ademar,nucleo,2021,aberturas,274
+Sul,Cidade Ademar,nucleo,2021,ativos,1226
+Sul,Cidade Ademar,nucleo,2022,aberturas,269
+Sul,Cidade Ademar,nucleo,2022,ativos,1349
+Sul,Cidade Ademar,nucleo,2023,aberturas,262
+Sul,Cidade Ademar,nucleo,2023,ativos,1457
+Sul,Cidade Ademar,nucleo,2024,aberturas,336
+Sul,Cidade Ademar,nucleo,2024,ativos,1573
+Sul,Cidade Ademar,nucleo,2025,aberturas,361
+Sul,Cidade Ademar,nucleo,2025,ativos,1740
+Sul,Cidade Ademar,total,2010,aberturas,2481
+Sul,Cidade Ademar,total,2010,ativos,17182
+Sul,Cidade Ademar,total,2011,aberturas,4099
+Sul,Cidade Ademar,total,2011,ativos,20908
+Sul,Cidade Ademar,total,2012,aberturas,4033
+Sul,Cidade Ademar,total,2012,ativos,24474
+Sul,Cidade Ademar,total,2013,aberturas,3755
+Sul,Cidade Ademar,total,2013,ativos,27386
+Sul,Cidade Ademar,total,2014,aberturas,4405
+Sul,Cidade Ademar,total,2014,ativos,30870
+Sul,Cidade Ademar,total,2015,aberturas,4636
+Sul,Cidade Ademar,total,2015,ativos,32308
+Sul,Cidade Ademar,total,2016,aberturas,4674
+Sul,Cidade Ademar,total,2016,ativos,35249
+Sul,Cidade Ademar,total,2017,aberturas,5040
+Sul,Cidade Ademar,total,2017,ativos,38277
+Sul,Cidade Ademar,total,2018,aberturas,6788
+Sul,Cidade Ademar,total,2018,ativos,34392
+Sul,Cidade Ademar,total,2019,aberturas,8563
+Sul,Cidade Ademar,total,2019,ativos,39753
+Sul,Cidade Ademar,total,2020,aberturas,8649
+Sul,Cidade Ademar,total,2020,ativos,45611
+Sul,Cidade Ademar,total,2021,aberturas,10346
+Sul,Cidade Ademar,total,2021,ativos,47125
+Sul,Cidade Ademar,total,2022,aberturas,9679
+Sul,Cidade Ademar,total,2022,ativos,49743
+Sul,Cidade Ademar,total,2023,aberturas,9428
+Sul,Cidade Ademar,total,2023,ativos,50889
+Sul,Cidade Ademar,total,2024,aberturas,10693
+Sul,Cidade Ademar,total,2024,ativos,52132
+Sul,Cidade Ademar,total,2025,aberturas,12792
+Sul,Cidade Ademar,total,2025,ativos,58158
+Sul,Ipiranga,ampliada,2010,aberturas,122
+Sul,Ipiranga,ampliada,2010,ativos,1474
+Sul,Ipiranga,ampliada,2011,aberturas,169
+Sul,Ipiranga,ampliada,2011,ativos,1607
+Sul,Ipiranga,ampliada,2012,aberturas,135
+Sul,Ipiranga,ampliada,2012,ativos,1709
+Sul,Ipiranga,ampliada,2013,aberturas,138
+Sul,Ipiranga,ampliada,2013,ativos,1788
+Sul,Ipiranga,ampliada,2014,aberturas,136
+Sul,Ipiranga,ampliada,2014,ativos,1859
+Sul,Ipiranga,ampliada,2015,aberturas,160
+Sul,Ipiranga,ampliada,2015,ativos,1809
+Sul,Ipiranga,ampliada,2016,aberturas,141
+Sul,Ipiranga,ampliada,2016,ativos,1857
+Sul,Ipiranga,ampliada,2017,aberturas,158
+Sul,Ipiranga,ampliada,2017,ativos,1904
+Sul,Ipiranga,ampliada,2018,aberturas,208
+Sul,Ipiranga,ampliada,2018,ativos,1604
+Sul,Ipiranga,ampliada,2019,aberturas,221
+Sul,Ipiranga,ampliada,2019,ativos,1666
+Sul,Ipiranga,ampliada,2020,aberturas,218
+Sul,Ipiranga,ampliada,2020,ativos,1762
+Sul,Ipiranga,ampliada,2021,aberturas,258
+Sul,Ipiranga,ampliada,2021,ativos,1718
+Sul,Ipiranga,ampliada,2022,aberturas,235
+Sul,Ipiranga,ampliada,2022,ativos,1723
+Sul,Ipiranga,ampliada,2023,aberturas,350
+Sul,Ipiranga,ampliada,2023,ativos,1796
+Sul,Ipiranga,ampliada,2024,aberturas,283
+Sul,Ipiranga,ampliada,2024,ativos,1824
+Sul,Ipiranga,ampliada,2025,aberturas,265
+Sul,Ipiranga,ampliada,2025,ativos,1879
+Sul,Ipiranga,criativa,2010,aberturas,202
+Sul,Ipiranga,criativa,2010,ativos,2198
+Sul,Ipiranga,criativa,2011,aberturas,209
+Sul,Ipiranga,criativa,2011,ativos,2317
+Sul,Ipiranga,criativa,2012,aberturas,196
+Sul,Ipiranga,criativa,2012,ativos,2444
+Sul,Ipiranga,criativa,2013,aberturas,218
+Sul,Ipiranga,criativa,2013,ativos,2570
+Sul,Ipiranga,criativa,2014,aberturas,243
+Sul,Ipiranga,criativa,2014,ativos,2697
+Sul,Ipiranga,criativa,2015,aberturas,205
+Sul,Ipiranga,criativa,2015,ativos,2610
+Sul,Ipiranga,criativa,2016,aberturas,226
+Sul,Ipiranga,criativa,2016,ativos,2670
+Sul,Ipiranga,criativa,2017,aberturas,209
+Sul,Ipiranga,criativa,2017,ativos,2704
+Sul,Ipiranga,criativa,2018,aberturas,266
+Sul,Ipiranga,criativa,2018,ativos,2378
+Sul,Ipiranga,criativa,2019,aberturas,309
+Sul,Ipiranga,criativa,2019,ativos,2464
+Sul,Ipiranga,criativa,2020,aberturas,278
+Sul,Ipiranga,criativa,2020,ativos,2547
+Sul,Ipiranga,criativa,2021,aberturas,360
+Sul,Ipiranga,criativa,2021,ativos,2508
+Sul,Ipiranga,criativa,2022,aberturas,374
+Sul,Ipiranga,criativa,2022,ativos,2571
+Sul,Ipiranga,criativa,2023,aberturas,379
+Sul,Ipiranga,criativa,2023,ativos,2655
+Sul,Ipiranga,criativa,2024,aberturas,568
+Sul,Ipiranga,criativa,2024,ativos,2901
+Sul,Ipiranga,criativa,2025,aberturas,478
+Sul,Ipiranga,criativa,2025,ativos,3093
+Sul,Ipiranga,nucleo,2010,aberturas,148
+Sul,Ipiranga,nucleo,2010,ativos,946
+Sul,Ipiranga,nucleo,2011,aberturas,208
+Sul,Ipiranga,nucleo,2011,ativos,1142
+Sul,Ipiranga,nucleo,2012,aberturas,269
+Sul,Ipiranga,nucleo,2012,ativos,1379
+Sul,Ipiranga,nucleo,2013,aberturas,283
+Sul,Ipiranga,nucleo,2013,ativos,1613
+Sul,Ipiranga,nucleo,2014,aberturas,302
+Sul,Ipiranga,nucleo,2014,ativos,1831
+Sul,Ipiranga,nucleo,2015,aberturas,349
+Sul,Ipiranga,nucleo,2015,ativos,2034
+Sul,Ipiranga,nucleo,2016,aberturas,374
+Sul,Ipiranga,nucleo,2016,ativos,2293
+Sul,Ipiranga,nucleo,2017,aberturas,369
+Sul,Ipiranga,nucleo,2017,ativos,2516
+Sul,Ipiranga,nucleo,2018,aberturas,481
+Sul,Ipiranga,nucleo,2018,ativos,2567
+Sul,Ipiranga,nucleo,2019,aberturas,535
+Sul,Ipiranga,nucleo,2019,ativos,2916
+Sul,Ipiranga,nucleo,2020,aberturas,456
+Sul,Ipiranga,nucleo,2020,ativos,3193
+Sul,Ipiranga,nucleo,2021,aberturas,633
+Sul,Ipiranga,nucleo,2021,ativos,3469
+Sul,Ipiranga,nucleo,2022,aberturas,620
+Sul,Ipiranga,nucleo,2022,ativos,3768
+Sul,Ipiranga,nucleo,2023,aberturas,648
+Sul,Ipiranga,nucleo,2023,ativos,4061
+Sul,Ipiranga,nucleo,2024,aberturas,741
+Sul,Ipiranga,nucleo,2024,ativos,4335
+Sul,Ipiranga,nucleo,2025,aberturas,756
+Sul,Ipiranga,nucleo,2025,ativos,4684
+Sul,Ipiranga,total,2010,aberturas,4576
+Sul,Ipiranga,total,2010,ativos,42995
+Sul,Ipiranga,total,2011,aberturas,6254
+Sul,Ipiranga,total,2011,ativos,48185
+Sul,Ipiranga,total,2012,aberturas,5631
+Sul,Ipiranga,total,2012,ativos,52711
+Sul,Ipiranga,total,2013,aberturas,6243
+Sul,Ipiranga,total,2013,ativos,57409
+Sul,Ipiranga,total,2014,aberturas,6681
+Sul,Ipiranga,total,2014,ativos,62116
+Sul,Ipiranga,total,2015,aberturas,7334
+Sul,Ipiranga,total,2015,ativos,62837
+Sul,Ipiranga,total,2016,aberturas,7550
+Sul,Ipiranga,total,2016,ativos,67153
+Sul,Ipiranga,total,2017,aberturas,8241
+Sul,Ipiranga,total,2017,ativos,71813
+Sul,Ipiranga,total,2018,aberturas,10156
+Sul,Ipiranga,total,2018,ativos,64912
+Sul,Ipiranga,total,2019,aberturas,12142
+Sul,Ipiranga,total,2019,ativos,71452
+Sul,Ipiranga,total,2020,aberturas,12170
+Sul,Ipiranga,total,2020,ativos,78784
+Sul,Ipiranga,total,2021,aberturas,14503
+Sul,Ipiranga,total,2021,ativos,80630
+Sul,Ipiranga,total,2022,aberturas,14524
+Sul,Ipiranga,total,2022,ativos,85023
+Sul,Ipiranga,total,2023,aberturas,14615
+Sul,Ipiranga,total,2023,ativos,88265
+Sul,Ipiranga,total,2024,aberturas,16276
+Sul,Ipiranga,total,2024,ativos,91959
+Sul,Ipiranga,total,2025,aberturas,18839
+Sul,Ipiranga,total,2025,ativos,99902
+Sul,Jabaquara,ampliada,2010,aberturas,48
+Sul,Jabaquara,ampliada,2010,ativos,663
+Sul,Jabaquara,ampliada,2011,aberturas,70
+Sul,Jabaquara,ampliada,2011,ativos,721
+Sul,Jabaquara,ampliada,2012,aberturas,54
+Sul,Jabaquara,ampliada,2012,ativos,760
+Sul,Jabaquara,ampliada,2013,aberturas,64
+Sul,Jabaquara,ampliada,2013,ativos,798
+Sul,Jabaquara,ampliada,2014,aberturas,83
+Sul,Jabaquara,ampliada,2014,ativos,859
+Sul,Jabaquara,ampliada,2015,aberturas,60
+Sul,Jabaquara,ampliada,2015,ativos,818
+Sul,Jabaquara,ampliada,2016,aberturas,64
+Sul,Jabaquara,ampliada,2016,ativos,839
+Sul,Jabaquara,ampliada,2017,aberturas,64
+Sul,Jabaquara,ampliada,2017,ativos,854
+Sul,Jabaquara,ampliada,2018,aberturas,84
+Sul,Jabaquara,ampliada,2018,ativos,687
+Sul,Jabaquara,ampliada,2019,aberturas,100
+Sul,Jabaquara,ampliada,2019,ativos,724
+Sul,Jabaquara,ampliada,2020,aberturas,120
+Sul,Jabaquara,ampliada,2020,ativos,791
+Sul,Jabaquara,ampliada,2021,aberturas,122
+Sul,Jabaquara,ampliada,2021,ativos,781
+Sul,Jabaquara,ampliada,2022,aberturas,126
+Sul,Jabaquara,ampliada,2022,ativos,809
+Sul,Jabaquara,ampliada,2023,aberturas,113
+Sul,Jabaquara,ampliada,2023,ativos,784
+Sul,Jabaquara,ampliada,2024,aberturas,106
+Sul,Jabaquara,ampliada,2024,ativos,781
+Sul,Jabaquara,ampliada,2025,aberturas,102
+Sul,Jabaquara,ampliada,2025,ativos,792
+Sul,Jabaquara,criativa,2010,aberturas,107
+Sul,Jabaquara,criativa,2010,ativos,1132
+Sul,Jabaquara,criativa,2011,aberturas,132
+Sul,Jabaquara,criativa,2011,ativos,1214
+Sul,Jabaquara,criativa,2012,aberturas,116
+Sul,Jabaquara,criativa,2012,ativos,1275
+Sul,Jabaquara,criativa,2013,aberturas,105
+Sul,Jabaquara,criativa,2013,ativos,1315
+Sul,Jabaquara,criativa,2014,aberturas,115
+Sul,Jabaquara,criativa,2014,ativos,1355
+Sul,Jabaquara,criativa,2015,aberturas,107
+Sul,Jabaquara,criativa,2015,ativos,1312
+Sul,Jabaquara,criativa,2016,aberturas,116
+Sul,Jabaquara,criativa,2016,ativos,1356
+Sul,Jabaquara,criativa,2017,aberturas,118
+Sul,Jabaquara,criativa,2017,ativos,1377
+Sul,Jabaquara,criativa,2018,aberturas,114
+Sul,Jabaquara,criativa,2018,ativos,1198
+Sul,Jabaquara,criativa,2019,aberturas,174
+Sul,Jabaquara,criativa,2019,ativos,1236
+Sul,Jabaquara,criativa,2020,aberturas,121
+Sul,Jabaquara,criativa,2020,ativos,1268
+Sul,Jabaquara,criativa,2021,aberturas,149
+Sul,Jabaquara,criativa,2021,ativos,1221
+Sul,Jabaquara,criativa,2022,aberturas,169
+Sul,Jabaquara,criativa,2022,ativos,1248
+Sul,Jabaquara,criativa,2023,aberturas,140
+Sul,Jabaquara,criativa,2023,ativos,1265
+Sul,Jabaquara,criativa,2024,aberturas,146
+Sul,Jabaquara,criativa,2024,ativos,1261
+Sul,Jabaquara,criativa,2025,aberturas,139
+Sul,Jabaquara,criativa,2025,ativos,1286
+Sul,Jabaquara,nucleo,2010,aberturas,60
+Sul,Jabaquara,nucleo,2010,ativos,406
+Sul,Jabaquara,nucleo,2011,aberturas,106
+Sul,Jabaquara,nucleo,2011,ativos,502
+Sul,Jabaquara,nucleo,2012,aberturas,98
+Sul,Jabaquara,nucleo,2012,ativos,596
+Sul,Jabaquara,nucleo,2013,aberturas,146
+Sul,Jabaquara,nucleo,2013,ativos,718
+Sul,Jabaquara,nucleo,2014,aberturas,139
+Sul,Jabaquara,nucleo,2014,ativos,838
+Sul,Jabaquara,nucleo,2015,aberturas,170
+Sul,Jabaquara,nucleo,2015,ativos,948
+Sul,Jabaquara,nucleo,2016,aberturas,153
+Sul,Jabaquara,nucleo,2016,ativos,1043
+Sul,Jabaquara,nucleo,2017,aberturas,153
+Sul,Jabaquara,nucleo,2017,ativos,1140
+Sul,Jabaquara,nucleo,2018,aberturas,231
+Sul,Jabaquara,nucleo,2018,ativos,1146
+Sul,Jabaquara,nucleo,2019,aberturas,258
+Sul,Jabaquara,nucleo,2019,ativos,1312
+Sul,Jabaquara,nucleo,2020,aberturas,205
+Sul,Jabaquara,nucleo,2020,ativos,1441
+Sul,Jabaquara,nucleo,2021,aberturas,316
+Sul,Jabaquara,nucleo,2021,ativos,1579
+Sul,Jabaquara,nucleo,2022,aberturas,277
+Sul,Jabaquara,nucleo,2022,ativos,1696
+Sul,Jabaquara,nucleo,2023,aberturas,290
+Sul,Jabaquara,nucleo,2023,ativos,1808
+Sul,Jabaquara,nucleo,2024,aberturas,331
+Sul,Jabaquara,nucleo,2024,ativos,1950
+Sul,Jabaquara,nucleo,2025,aberturas,372
+Sul,Jabaquara,nucleo,2025,ativos,2074
+Sul,Jabaquara,total,2010,aberturas,2114
+Sul,Jabaquara,total,2010,ativos,18097
+Sul,Jabaquara,total,2011,aberturas,2810
+Sul,Jabaquara,total,2011,ativos,20489
+Sul,Jabaquara,total,2012,aberturas,2644
+Sul,Jabaquara,total,2012,ativos,22660
+Sul,Jabaquara,total,2013,aberturas,2876
+Sul,Jabaquara,total,2013,ativos,24853
+Sul,Jabaquara,total,2014,aberturas,3079
+Sul,Jabaquara,total,2014,ativos,27080
+Sul,Jabaquara,total,2015,aberturas,3414
+Sul,Jabaquara,total,2015,ativos,27754
+Sul,Jabaquara,total,2016,aberturas,3501
+Sul,Jabaquara,total,2016,ativos,29776
+Sul,Jabaquara,total,2017,aberturas,3762
+Sul,Jabaquara,total,2017,ativos,31775
+Sul,Jabaquara,total,2018,aberturas,4928
+Sul,Jabaquara,total,2018,ativos,29044
+Sul,Jabaquara,total,2019,aberturas,6017
+Sul,Jabaquara,total,2019,ativos,32456
+Sul,Jabaquara,total,2020,aberturas,5721
+Sul,Jabaquara,total,2020,ativos,35939
+Sul,Jabaquara,total,2021,aberturas,6704
+Sul,Jabaquara,total,2021,ativos,36654
+Sul,Jabaquara,total,2022,aberturas,6391
+Sul,Jabaquara,total,2022,ativos,38102
+Sul,Jabaquara,total,2023,aberturas,6231
+Sul,Jabaquara,total,2023,ativos,39025
+Sul,Jabaquara,total,2024,aberturas,7083
+Sul,Jabaquara,total,2024,ativos,40202
+Sul,Jabaquara,total,2025,aberturas,7852
+Sul,Jabaquara,total,2025,ativos,43570
+Sul,M'Boi Mirim,ampliada,2010,aberturas,81
+Sul,M'Boi Mirim,ampliada,2010,ativos,525
+Sul,M'Boi Mirim,ampliada,2011,aberturas,121
+Sul,M'Boi Mirim,ampliada,2011,ativos,631
+Sul,M'Boi Mirim,ampliada,2012,aberturas,103
+Sul,M'Boi Mirim,ampliada,2012,ativos,720
+Sul,M'Boi Mirim,ampliada,2013,aberturas,93
+Sul,M'Boi Mirim,ampliada,2013,ativos,787
+Sul,M'Boi Mirim,ampliada,2014,aberturas,92
+Sul,M'Boi Mirim,ampliada,2014,ativos,851
+Sul,M'Boi Mirim,ampliada,2015,aberturas,88
+Sul,M'Boi Mirim,ampliada,2015,ativos,835
+Sul,M'Boi Mirim,ampliada,2016,aberturas,103
+Sul,M'Boi Mirim,ampliada,2016,ativos,890
+Sul,M'Boi Mirim,ampliada,2017,aberturas,104
+Sul,M'Boi Mirim,ampliada,2017,ativos,932
+Sul,M'Boi Mirim,ampliada,2018,aberturas,117
+Sul,M'Boi Mirim,ampliada,2018,ativos,750
+Sul,M'Boi Mirim,ampliada,2019,aberturas,151
+Sul,M'Boi Mirim,ampliada,2019,ativos,829
+Sul,M'Boi Mirim,ampliada,2020,aberturas,160
+Sul,M'Boi Mirim,ampliada,2020,ativos,928
+Sul,M'Boi Mirim,ampliada,2021,aberturas,194
+Sul,M'Boi Mirim,ampliada,2021,ativos,914
+Sul,M'Boi Mirim,ampliada,2022,aberturas,192
+Sul,M'Boi Mirim,ampliada,2022,ativos,962
+Sul,M'Boi Mirim,ampliada,2023,aberturas,179
+Sul,M'Boi Mirim,ampliada,2023,ativos,975
+Sul,M'Boi Mirim,ampliada,2024,aberturas,186
+Sul,M'Boi Mirim,ampliada,2024,ativos,979
+Sul,M'Boi Mirim,ampliada,2025,aberturas,201
+Sul,M'Boi Mirim,ampliada,2025,ativos,1037
+Sul,M'Boi Mirim,criativa,2010,aberturas,73
+Sul,M'Boi Mirim,criativa,2010,ativos,654
+Sul,M'Boi Mirim,criativa,2011,aberturas,92
+Sul,M'Boi Mirim,criativa,2011,ativos,728
+Sul,M'Boi Mirim,criativa,2012,aberturas,90
+Sul,M'Boi Mirim,criativa,2012,ativos,794
+Sul,M'Boi Mirim,criativa,2013,aberturas,81
+Sul,M'Boi Mirim,criativa,2013,ativos,841
+Sul,M'Boi Mirim,criativa,2014,aberturas,76
+Sul,M'Boi Mirim,criativa,2014,ativos,887
+Sul,M'Boi Mirim,criativa,2015,aberturas,77
+Sul,M'Boi Mirim,criativa,2015,ativos,848
+Sul,M'Boi Mirim,criativa,2016,aberturas,72
+Sul,M'Boi Mirim,criativa,2016,ativos,852
+Sul,M'Boi Mirim,criativa,2017,aberturas,87
+Sul,M'Boi Mirim,criativa,2017,ativos,864
+Sul,M'Boi Mirim,criativa,2018,aberturas,79
+Sul,M'Boi Mirim,criativa,2018,ativos,710
+Sul,M'Boi Mirim,criativa,2019,aberturas,123
+Sul,M'Boi Mirim,criativa,2019,ativos,741
+Sul,M'Boi Mirim,criativa,2020,aberturas,94
+Sul,M'Boi Mirim,criativa,2020,ativos,772
+Sul,M'Boi Mirim,criativa,2021,aberturas,173
+Sul,M'Boi Mirim,criativa,2021,ativos,765
+Sul,M'Boi Mirim,criativa,2022,aberturas,166
+Sul,M'Boi Mirim,criativa,2022,ativos,825
+Sul,M'Boi Mirim,criativa,2023,aberturas,151
+Sul,M'Boi Mirim,criativa,2023,ativos,863
+Sul,M'Boi Mirim,criativa,2024,aberturas,131
+Sul,M'Boi Mirim,criativa,2024,ativos,859
+Sul,M'Boi Mirim,criativa,2025,aberturas,184
+Sul,M'Boi Mirim,criativa,2025,ativos,933
+Sul,M'Boi Mirim,nucleo,2010,aberturas,48
+Sul,M'Boi Mirim,nucleo,2010,ativos,210
+Sul,M'Boi Mirim,nucleo,2011,aberturas,82
+Sul,M'Boi Mirim,nucleo,2011,ativos,288
+Sul,M'Boi Mirim,nucleo,2012,aberturas,94
+Sul,M'Boi Mirim,nucleo,2012,ativos,373
+Sul,M'Boi Mirim,nucleo,2013,aberturas,110
+Sul,M'Boi Mirim,nucleo,2013,ativos,461
+Sul,M'Boi Mirim,nucleo,2014,aberturas,121
+Sul,M'Boi Mirim,nucleo,2014,ativos,564
+Sul,M'Boi Mirim,nucleo,2015,aberturas,149
+Sul,M'Boi Mirim,nucleo,2015,ativos,675
+Sul,M'Boi Mirim,nucleo,2016,aberturas,154
+Sul,M'Boi Mirim,nucleo,2016,ativos,787
+Sul,M'Boi Mirim,nucleo,2017,aberturas,163
+Sul,M'Boi Mirim,nucleo,2017,ativos,903
+Sul,M'Boi Mirim,nucleo,2018,aberturas,186
+Sul,M'Boi Mirim,nucleo,2018,ativos,872
+Sul,M'Boi Mirim,nucleo,2019,aberturas,241
+Sul,M'Boi Mirim,nucleo,2019,ativos,1044
+Sul,M'Boi Mirim,nucleo,2020,aberturas,189
+Sul,M'Boi Mirim,nucleo,2020,ativos,1156
+Sul,M'Boi Mirim,nucleo,2021,aberturas,308
+Sul,M'Boi Mirim,nucleo,2021,ativos,1294
+Sul,M'Boi Mirim,nucleo,2022,aberturas,325
+Sul,M'Boi Mirim,nucleo,2022,ativos,1442
+Sul,M'Boi Mirim,nucleo,2023,aberturas,284
+Sul,M'Boi Mirim,nucleo,2023,ativos,1535
+Sul,M'Boi Mirim,nucleo,2024,aberturas,345
+Sul,M'Boi Mirim,nucleo,2024,ativos,1638
+Sul,M'Boi Mirim,nucleo,2025,aberturas,400
+Sul,M'Boi Mirim,nucleo,2025,ativos,1814
+Sul,M'Boi Mirim,total,2010,aberturas,3001
+Sul,M'Boi Mirim,total,2010,ativos,19699
+Sul,M'Boi Mirim,total,2011,aberturas,5489
+Sul,M'Boi Mirim,total,2011,ativos,24771
+Sul,M'Boi Mirim,total,2012,aberturas,4961
+Sul,M'Boi Mirim,total,2012,ativos,29247
+Sul,M'Boi Mirim,total,2013,aberturas,5357
+Sul,M'Boi Mirim,total,2013,ativos,33633
+Sul,M'Boi Mirim,total,2014,aberturas,5512
+Sul,M'Boi Mirim,total,2014,ativos,38019
+Sul,M'Boi Mirim,total,2015,aberturas,6176
+Sul,M'Boi Mirim,total,2015,ativos,40458
+Sul,M'Boi Mirim,total,2016,aberturas,6097
+Sul,M'Boi Mirim,total,2016,ativos,44272
+Sul,M'Boi Mirim,total,2017,aberturas,6776
+Sul,M'Boi Mirim,total,2017,ativos,48412
+Sul,M'Boi Mirim,total,2018,aberturas,9653
+Sul,M'Boi Mirim,total,2018,ativos,44149
+Sul,M'Boi Mirim,total,2019,aberturas,11370
+Sul,M'Boi Mirim,total,2019,ativos,51286
+Sul,M'Boi Mirim,total,2020,aberturas,11702
+Sul,M'Boi Mirim,total,2020,ativos,59318
+Sul,M'Boi Mirim,total,2021,aberturas,13795
+Sul,M'Boi Mirim,total,2021,ativos,61038
+Sul,M'Boi Mirim,total,2022,aberturas,12909
+Sul,M'Boi Mirim,total,2022,ativos,63934
+Sul,M'Boi Mirim,total,2023,aberturas,12579
+Sul,M'Boi Mirim,total,2023,ativos,65184
+Sul,M'Boi Mirim,total,2024,aberturas,14411
+Sul,M'Boi Mirim,total,2024,ativos,66834
+Sul,M'Boi Mirim,total,2025,aberturas,17637
+Sul,M'Boi Mirim,total,2025,ativos,75074
+Sul,Parelheiros,ampliada,2010,aberturas,15
+Sul,Parelheiros,ampliada,2010,ativos,63
+Sul,Parelheiros,ampliada,2011,aberturas,19
+Sul,Parelheiros,ampliada,2011,ativos,80
+Sul,Parelheiros,ampliada,2012,aberturas,19
+Sul,Parelheiros,ampliada,2012,ativos,99
+Sul,Parelheiros,ampliada,2013,aberturas,15
+Sul,Parelheiros,ampliada,2013,ativos,111
+Sul,Parelheiros,ampliada,2014,aberturas,10
+Sul,Parelheiros,ampliada,2014,ativos,118
+Sul,Parelheiros,ampliada,2015,aberturas,18
+Sul,Parelheiros,ampliada,2015,ativos,129
+Sul,Parelheiros,ampliada,2016,aberturas,23
+Sul,Parelheiros,ampliada,2016,ativos,146
+Sul,Parelheiros,ampliada,2017,aberturas,12
+Sul,Parelheiros,ampliada,2017,ativos,148
+Sul,Parelheiros,ampliada,2018,aberturas,29
+Sul,Parelheiros,ampliada,2018,ativos,137
+Sul,Parelheiros,ampliada,2019,aberturas,38
+Sul,Parelheiros,ampliada,2019,ativos,161
+Sul,Parelheiros,ampliada,2020,aberturas,38
+Sul,Parelheiros,ampliada,2020,ativos,185
+Sul,Parelheiros,ampliada,2021,aberturas,37
+Sul,Parelheiros,ampliada,2021,ativos,179
+Sul,Parelheiros,ampliada,2022,aberturas,39
+Sul,Parelheiros,ampliada,2022,ativos,185
+Sul,Parelheiros,ampliada,2023,aberturas,33
+Sul,Parelheiros,ampliada,2023,ativos,186
+Sul,Parelheiros,ampliada,2024,aberturas,38
+Sul,Parelheiros,ampliada,2024,ativos,197
+Sul,Parelheiros,ampliada,2025,aberturas,50
+Sul,Parelheiros,ampliada,2025,ativos,215
+Sul,Parelheiros,criativa,2010,aberturas,11
+Sul,Parelheiros,criativa,2010,ativos,64
+Sul,Parelheiros,criativa,2011,aberturas,15
+Sul,Parelheiros,criativa,2011,ativos,76
+Sul,Parelheiros,criativa,2012,aberturas,15
+Sul,Parelheiros,criativa,2012,ativos,90
+Sul,Parelheiros,criativa,2013,aberturas,12
+Sul,Parelheiros,criativa,2013,ativos,99
+Sul,Parelheiros,criativa,2014,aberturas,16
+Sul,Parelheiros,criativa,2014,ativos,108
+Sul,Parelheiros,criativa,2015,aberturas,12
+Sul,Parelheiros,criativa,2015,ativos,105
+Sul,Parelheiros,criativa,2016,aberturas,9
+Sul,Parelheiros,criativa,2016,ativos,109
+Sul,Parelheiros,criativa,2017,aberturas,9
+Sul,Parelheiros,criativa,2017,ativos,111
+Sul,Parelheiros,criativa,2018,aberturas,8
+Sul,Parelheiros,criativa,2018,ativos,90
+Sul,Parelheiros,criativa,2019,aberturas,13
+Sul,Parelheiros,criativa,2019,ativos,92
+Sul,Parelheiros,criativa,2020,aberturas,13
+Sul,Parelheiros,criativa,2020,ativos,100
+Sul,Parelheiros,criativa,2021,aberturas,31
+Sul,Parelheiros,criativa,2021,ativos,103
+Sul,Parelheiros,criativa,2022,aberturas,40
+Sul,Parelheiros,criativa,2022,ativos,129
+Sul,Parelheiros,criativa,2023,aberturas,28
+Sul,Parelheiros,criativa,2023,ativos,141
+Sul,Parelheiros,criativa,2024,aberturas,42
+Sul,Parelheiros,criativa,2024,ativos,148
+Sul,Parelheiros,criativa,2025,aberturas,42
+Sul,Parelheiros,criativa,2025,ativos,158
+Sul,Parelheiros,nucleo,2010,aberturas,11
+Sul,Parelheiros,nucleo,2010,ativos,24
+Sul,Parelheiros,nucleo,2011,aberturas,7
+Sul,Parelheiros,nucleo,2011,ativos,31
+Sul,Parelheiros,nucleo,2012,aberturas,18
+Sul,Parelheiros,nucleo,2012,ativos,47
+Sul,Parelheiros,nucleo,2013,aberturas,18
+Sul,Parelheiros,nucleo,2013,ativos,64
+Sul,Parelheiros,nucleo,2014,aberturas,26
+Sul,Parelheiros,nucleo,2014,ativos,86
+Sul,Parelheiros,nucleo,2015,aberturas,25
+Sul,Parelheiros,nucleo,2015,ativos,107
+Sul,Parelheiros,nucleo,2016,aberturas,24
+Sul,Parelheiros,nucleo,2016,ativos,124
+Sul,Parelheiros,nucleo,2017,aberturas,16
+Sul,Parelheiros,nucleo,2017,ativos,129
+Sul,Parelheiros,nucleo,2018,aberturas,28
+Sul,Parelheiros,nucleo,2018,ativos,126
+Sul,Parelheiros,nucleo,2019,aberturas,35
+Sul,Parelheiros,nucleo,2019,ativos,149
+Sul,Parelheiros,nucleo,2020,aberturas,41
+Sul,Parelheiros,nucleo,2020,ativos,185
+Sul,Parelheiros,nucleo,2021,aberturas,52
+Sul,Parelheiros,nucleo,2021,ativos,206
+Sul,Parelheiros,nucleo,2022,aberturas,59
+Sul,Parelheiros,nucleo,2022,ativos,239
+Sul,Parelheiros,nucleo,2023,aberturas,65
+Sul,Parelheiros,nucleo,2023,ativos,267
+Sul,Parelheiros,nucleo,2024,aberturas,80
+Sul,Parelheiros,nucleo,2024,ativos,295
+Sul,Parelheiros,nucleo,2025,aberturas,98
+Sul,Parelheiros,nucleo,2025,ativos,347
+Sul,Parelheiros,total,2010,aberturas,649
+Sul,Parelheiros,total,2010,ativos,3109
+Sul,Parelheiros,total,2011,aberturas,1183
+Sul,Parelheiros,total,2011,ativos,4245
+Sul,Parelheiros,total,2012,aberturas,1103
+Sul,Parelheiros,total,2012,ativos,5279
+Sul,Parelheiros,total,2013,aberturas,1171
+Sul,Parelheiros,total,2013,ativos,6255
+Sul,Parelheiros,total,2014,aberturas,1173
+Sul,Parelheiros,total,2014,ativos,7210
+Sul,Parelheiros,total,2015,aberturas,1232
+Sul,Parelheiros,total,2015,ativos,7907
+Sul,Parelheiros,total,2016,aberturas,1254
+Sul,Parelheiros,total,2016,ativos,8726
+Sul,Parelheiros,total,2017,aberturas,1368
+Sul,Parelheiros,total,2017,ativos,9558
+Sul,Parelheiros,total,2018,aberturas,1889
+Sul,Parelheiros,total,2018,ativos,8996
+Sul,Parelheiros,total,2019,aberturas,2371
+Sul,Parelheiros,total,2019,ativos,10582
+Sul,Parelheiros,total,2020,aberturas,2473
+Sul,Parelheiros,total,2020,ativos,12381
+Sul,Parelheiros,total,2021,aberturas,2998
+Sul,Parelheiros,total,2021,ativos,12750
+Sul,Parelheiros,total,2022,aberturas,3042
+Sul,Parelheiros,total,2022,ativos,13658
+Sul,Parelheiros,total,2023,aberturas,3070
+Sul,Parelheiros,total,2023,ativos,14291
+Sul,Parelheiros,total,2024,aberturas,3573
+Sul,Parelheiros,total,2024,ativos,14934
+Sul,Parelheiros,total,2025,aberturas,4123
+Sul,Parelheiros,total,2025,ativos,16770
+Sul,Santo Amaro,ampliada,2010,aberturas,139
+Sul,Santo Amaro,ampliada,2010,ativos,1674
+Sul,Santo Amaro,ampliada,2011,aberturas,151
+Sul,Santo Amaro,ampliada,2011,ativos,1793
+Sul,Santo Amaro,ampliada,2012,aberturas,142
+Sul,Santo Amaro,ampliada,2012,ativos,1888
+Sul,Santo Amaro,ampliada,2013,aberturas,181
+Sul,Santo Amaro,ampliada,2013,ativos,2007
+Sul,Santo Amaro,ampliada,2014,aberturas,132
+Sul,Santo Amaro,ampliada,2014,ativos,2074
+Sul,Santo Amaro,ampliada,2015,aberturas,111
+Sul,Santo Amaro,ampliada,2015,ativos,1954
+Sul,Santo Amaro,ampliada,2016,aberturas,114
+Sul,Santo Amaro,ampliada,2016,ativos,1978
+Sul,Santo Amaro,ampliada,2017,aberturas,150
+Sul,Santo Amaro,ampliada,2017,ativos,2035
+Sul,Santo Amaro,ampliada,2018,aberturas,178
+Sul,Santo Amaro,ampliada,2018,ativos,1703
+Sul,Santo Amaro,ampliada,2019,aberturas,216
+Sul,Santo Amaro,ampliada,2019,ativos,1765
+Sul,Santo Amaro,ampliada,2020,aberturas,179
+Sul,Santo Amaro,ampliada,2020,ativos,1807
+Sul,Santo Amaro,ampliada,2021,aberturas,216
+Sul,Santo Amaro,ampliada,2021,ativos,1715
+Sul,Santo Amaro,ampliada,2022,aberturas,172
+Sul,Santo Amaro,ampliada,2022,ativos,1682
+Sul,Santo Amaro,ampliada,2023,aberturas,180
+Sul,Santo Amaro,ampliada,2023,ativos,1682
+Sul,Santo Amaro,ampliada,2024,aberturas,188
+Sul,Santo Amaro,ampliada,2024,ativos,1664
+Sul,Santo Amaro,ampliada,2025,aberturas,192
+Sul,Santo Amaro,ampliada,2025,ativos,1712
+Sul,Santo Amaro,criativa,2010,aberturas,236
+Sul,Santo Amaro,criativa,2010,ativos,2685
+Sul,Santo Amaro,criativa,2011,aberturas,244
+Sul,Santo Amaro,criativa,2011,ativos,2827
+Sul,Santo Amaro,criativa,2012,aberturas,202
+Sul,Santo Amaro,criativa,2012,ativos,2930
+Sul,Santo Amaro,criativa,2013,aberturas,219
+Sul,Santo Amaro,criativa,2013,ativos,3038
+Sul,Santo Amaro,criativa,2014,aberturas,252
+Sul,Santo Amaro,criativa,2014,ativos,3172
+Sul,Santo Amaro,criativa,2015,aberturas,241
+Sul,Santo Amaro,criativa,2015,ativos,3079
+Sul,Santo Amaro,criativa,2016,aberturas,227
+Sul,Santo Amaro,criativa,2016,ativos,3138
+Sul,Santo Amaro,criativa,2017,aberturas,259
+Sul,Santo Amaro,criativa,2017,ativos,3214
+Sul,Santo Amaro,criativa,2018,aberturas,284
+Sul,Santo Amaro,criativa,2018,ativos,2846
+Sul,Santo Amaro,criativa,2019,aberturas,319
+Sul,Santo Amaro,criativa,2019,ativos,2900
+Sul,Santo Amaro,criativa,2020,aberturas,278
+Sul,Santo Amaro,criativa,2020,ativos,2952
+Sul,Santo Amaro,criativa,2021,aberturas,398
+Sul,Santo Amaro,criativa,2021,ativos,2920
+Sul,Santo Amaro,criativa,2022,aberturas,313
+Sul,Santo Amaro,criativa,2022,ativos,2959
+Sul,Santo Amaro,criativa,2023,aberturas,290
+Sul,Santo Amaro,criativa,2023,ativos,2977
+Sul,Santo Amaro,criativa,2024,aberturas,340
+Sul,Santo Amaro,criativa,2024,ativos,2975
+Sul,Santo Amaro,criativa,2025,aberturas,302
+Sul,Santo Amaro,criativa,2025,ativos,3036
+Sul,Santo Amaro,nucleo,2010,aberturas,182
+Sul,Santo Amaro,nucleo,2010,ativos,1612
+Sul,Santo Amaro,nucleo,2011,aberturas,203
+Sul,Santo Amaro,nucleo,2011,ativos,1789
+Sul,Santo Amaro,nucleo,2012,aberturas,244
+Sul,Santo Amaro,nucleo,2012,ativos,1990
+Sul,Santo Amaro,nucleo,2013,aberturas,295
+Sul,Santo Amaro,nucleo,2013,ativos,2213
+Sul,Santo Amaro,nucleo,2014,aberturas,280
+Sul,Santo Amaro,nucleo,2014,ativos,2424
+Sul,Santo Amaro,nucleo,2015,aberturas,297
+Sul,Santo Amaro,nucleo,2015,ativos,2538
+Sul,Santo Amaro,nucleo,2016,aberturas,352
+Sul,Santo Amaro,nucleo,2016,ativos,2766
+Sul,Santo Amaro,nucleo,2017,aberturas,319
+Sul,Santo Amaro,nucleo,2017,ativos,2951
+Sul,Santo Amaro,nucleo,2018,aberturas,399
+Sul,Santo Amaro,nucleo,2018,ativos,2865
+Sul,Santo Amaro,nucleo,2019,aberturas,457
+Sul,Santo Amaro,nucleo,2019,ativos,3112
+Sul,Santo Amaro,nucleo,2020,aberturas,359
+Sul,Santo Amaro,nucleo,2020,ativos,3305
+Sul,Santo Amaro,nucleo,2021,aberturas,548
+Sul,Santo Amaro,nucleo,2021,ativos,3493
+Sul,Santo Amaro,nucleo,2022,aberturas,530
+Sul,Santo Amaro,nucleo,2022,ativos,3730
+Sul,Santo Amaro,nucleo,2023,aberturas,482
+Sul,Santo Amaro,nucleo,2023,ativos,3880
+Sul,Santo Amaro,nucleo,2024,aberturas,561
+Sul,Santo Amaro,nucleo,2024,ativos,4052
+Sul,Santo Amaro,nucleo,2025,aberturas,581
+Sul,Santo Amaro,nucleo,2025,ativos,4275
+Sul,Santo Amaro,total,2010,aberturas,4446
+Sul,Santo Amaro,total,2010,ativos,48467
+Sul,Santo Amaro,total,2011,aberturas,5089
+Sul,Santo Amaro,total,2011,ativos,52407
+Sul,Santo Amaro,total,2012,aberturas,4922
+Sul,Santo Amaro,total,2012,ativos,56018
+Sul,Santo Amaro,total,2013,aberturas,5414
+Sul,Santo Amaro,total,2013,ativos,59834
+Sul,Santo Amaro,total,2014,aberturas,5432
+Sul,Santo Amaro,total,2014,ativos,63414
+Sul,Santo Amaro,total,2015,aberturas,5902
+Sul,Santo Amaro,total,2015,ativos,62932
+Sul,Santo Amaro,total,2016,aberturas,6350
+Sul,Santo Amaro,total,2016,ativos,66227
+Sul,Santo Amaro,total,2017,aberturas,6785
+Sul,Santo Amaro,total,2017,ativos,69496
+Sul,Santo Amaro,total,2018,aberturas,8065
+Sul,Santo Amaro,total,2018,ativos,63149
+Sul,Santo Amaro,total,2019,aberturas,9477
+Sul,Santo Amaro,total,2019,ativos,67419
+Sul,Santo Amaro,total,2020,aberturas,8620
+Sul,Santo Amaro,total,2020,ativos,71512
+Sul,Santo Amaro,total,2021,aberturas,10765
+Sul,Santo Amaro,total,2021,ativos,72394
+Sul,Santo Amaro,total,2022,aberturas,10559
+Sul,Santo Amaro,total,2022,ativos,75250
+Sul,Santo Amaro,total,2023,aberturas,10416
+Sul,Santo Amaro,total,2023,ativos,77673
+Sul,Santo Amaro,total,2024,aberturas,11249
+Sul,Santo Amaro,total,2024,ativos,80041
+Sul,Santo Amaro,total,2025,aberturas,12489
+Sul,Santo Amaro,total,2025,ativos,85540
+Sul,Vila Mariana,ampliada,2010,aberturas,135
+Sul,Vila Mariana,ampliada,2010,ativos,2184
+Sul,Vila Mariana,ampliada,2011,aberturas,153
+Sul,Vila Mariana,ampliada,2011,ativos,2280
+Sul,Vila Mariana,ampliada,2012,aberturas,136
+Sul,Vila Mariana,ampliada,2012,ativos,2359
+Sul,Vila Mariana,ampliada,2013,aberturas,138
+Sul,Vila Mariana,ampliada,2013,ativos,2423
+Sul,Vila Mariana,ampliada,2014,aberturas,128
+Sul,Vila Mariana,ampliada,2014,ativos,2475
+Sul,Vila Mariana,ampliada,2015,aberturas,130
+Sul,Vila Mariana,ampliada,2015,ativos,2299
+Sul,Vila Mariana,ampliada,2016,aberturas,146
+Sul,Vila Mariana,ampliada,2016,ativos,2326
+Sul,Vila Mariana,ampliada,2017,aberturas,122
+Sul,Vila Mariana,ampliada,2017,ativos,2340
+Sul,Vila Mariana,ampliada,2018,aberturas,210
+Sul,Vila Mariana,ampliada,2018,ativos,1946
+Sul,Vila Mariana,ampliada,2019,aberturas,240
+Sul,Vila Mariana,ampliada,2019,ativos,1996
+Sul,Vila Mariana,ampliada,2020,aberturas,174
+Sul,Vila Mariana,ampliada,2020,ativos,2011
+Sul,Vila Mariana,ampliada,2021,aberturas,212
+Sul,Vila Mariana,ampliada,2021,ativos,1918
+Sul,Vila Mariana,ampliada,2022,aberturas,194
+Sul,Vila Mariana,ampliada,2022,ativos,1889
+Sul,Vila Mariana,ampliada,2023,aberturas,189
+Sul,Vila Mariana,ampliada,2023,ativos,1831
+Sul,Vila Mariana,ampliada,2024,aberturas,202
+Sul,Vila Mariana,ampliada,2024,ativos,1821
+Sul,Vila Mariana,ampliada,2025,aberturas,193
+Sul,Vila Mariana,ampliada,2025,ativos,1841
+Sul,Vila Mariana,criativa,2010,aberturas,402
+Sul,Vila Mariana,criativa,2010,ativos,4196
+Sul,Vila Mariana,criativa,2011,aberturas,401
+Sul,Vila Mariana,criativa,2011,ativos,4434
+Sul,Vila Mariana,criativa,2012,aberturas,402
+Sul,Vila Mariana,criativa,2012,ativos,4641
+Sul,Vila Mariana,criativa,2013,aberturas,403
+Sul,Vila Mariana,criativa,2013,ativos,4830
+Sul,Vila Mariana,criativa,2014,aberturas,387
+Sul,Vila Mariana,criativa,2014,ativos,4977
+Sul,Vila Mariana,criativa,2015,aberturas,369
+Sul,Vila Mariana,criativa,2015,ativos,4822
+Sul,Vila Mariana,criativa,2016,aberturas,403
+Sul,Vila Mariana,criativa,2016,ativos,4908
+Sul,Vila Mariana,criativa,2017,aberturas,401
+Sul,Vila Mariana,criativa,2017,ativos,4958
+Sul,Vila Mariana,criativa,2018,aberturas,461
+Sul,Vila Mariana,criativa,2018,ativos,4413
+Sul,Vila Mariana,criativa,2019,aberturas,485
+Sul,Vila Mariana,criativa,2019,ativos,4426
+Sul,Vila Mariana,criativa,2020,aberturas,439
+Sul,Vila Mariana,criativa,2020,ativos,4523
+Sul,Vila Mariana,criativa,2021,aberturas,459
+Sul,Vila Mariana,criativa,2021,ativos,4345
+Sul,Vila Mariana,criativa,2022,aberturas,452
+Sul,Vila Mariana,criativa,2022,ativos,4331
+Sul,Vila Mariana,criativa,2023,aberturas,368
+Sul,Vila Mariana,criativa,2023,ativos,4277
+Sul,Vila Mariana,criativa,2024,aberturas,441
+Sul,Vila Mariana,criativa,2024,ativos,4300
+Sul,Vila Mariana,criativa,2025,aberturas,425
+Sul,Vila Mariana,criativa,2025,ativos,4347
+Sul,Vila Mariana,nucleo,2010,aberturas,356
+Sul,Vila Mariana,nucleo,2010,ativos,3197
+Sul,Vila Mariana,nucleo,2011,aberturas,455
+Sul,Vila Mariana,nucleo,2011,ativos,3566
+Sul,Vila Mariana,nucleo,2012,aberturas,559
+Sul,Vila Mariana,nucleo,2012,ativos,4046
+Sul,Vila Mariana,nucleo,2013,aberturas,597
+Sul,Vila Mariana,nucleo,2013,ativos,4501
+Sul,Vila Mariana,nucleo,2014,aberturas,617
+Sul,Vila Mariana,nucleo,2014,ativos,4943
+Sul,Vila Mariana,nucleo,2015,aberturas,665
+Sul,Vila Mariana,nucleo,2015,ativos,5237
+Sul,Vila Mariana,nucleo,2016,aberturas,695
+Sul,Vila Mariana,nucleo,2016,ativos,5681
+Sul,Vila Mariana,nucleo,2017,aberturas,669
+Sul,Vila Mariana,nucleo,2017,ativos,6035
+Sul,Vila Mariana,nucleo,2018,aberturas,853
+Sul,Vila Mariana,nucleo,2018,ativos,5935
+Sul,Vila Mariana,nucleo,2019,aberturas,913
+Sul,Vila Mariana,nucleo,2019,ativos,6396
+Sul,Vila Mariana,nucleo,2020,aberturas,743
+Sul,Vila Mariana,nucleo,2020,ativos,6747
+Sul,Vila Mariana,nucleo,2021,aberturas,974
+Sul,Vila Mariana,nucleo,2021,ativos,7035
+Sul,Vila Mariana,nucleo,2022,aberturas,941
+Sul,Vila Mariana,nucleo,2022,ativos,7446
+Sul,Vila Mariana,nucleo,2023,aberturas,893
+Sul,Vila Mariana,nucleo,2023,ativos,7771
+Sul,Vila Mariana,nucleo,2024,aberturas,895
+Sul,Vila Mariana,nucleo,2024,ativos,7965
+Sul,Vila Mariana,nucleo,2025,aberturas,880
+Sul,Vila Mariana,nucleo,2025,ativos,8205
+Sul,Vila Mariana,total,2010,aberturas,5676
+Sul,Vila Mariana,total,2010,ativos,68125
+Sul,Vila Mariana,total,2011,aberturas,6407
+Sul,Vila Mariana,total,2011,ativos,72675
+Sul,Vila Mariana,total,2012,aberturas,6645
+Sul,Vila Mariana,total,2012,ativos,77321
+Sul,Vila Mariana,total,2013,aberturas,6796
+Sul,Vila Mariana,total,2013,ativos,81776
+Sul,Vila Mariana,total,2014,aberturas,7125
+Sul,Vila Mariana,total,2014,ativos,86163
+Sul,Vila Mariana,total,2015,aberturas,7809
+Sul,Vila Mariana,total,2015,ativos,85232
+Sul,Vila Mariana,total,2016,aberturas,8511
+Sul,Vila Mariana,total,2016,ativos,89752
+Sul,Vila Mariana,total,2017,aberturas,9067
+Sul,Vila Mariana,total,2017,ativos,94343
+Sul,Vila Mariana,total,2018,aberturas,10596
+Sul,Vila Mariana,total,2018,ativos,87031
+Sul,Vila Mariana,total,2019,aberturas,12017
+Sul,Vila Mariana,total,2019,ativos,91991
+Sul,Vila Mariana,total,2020,aberturas,10777
+Sul,Vila Mariana,total,2020,ativos,96775
+Sul,Vila Mariana,total,2021,aberturas,12781
+Sul,Vila Mariana,total,2021,ativos,97809
+Sul,Vila Mariana,total,2022,aberturas,12470
+Sul,Vila Mariana,total,2022,ativos,101350
+Sul,Vila Mariana,total,2023,aberturas,12505
+Sul,Vila Mariana,total,2023,ativos,104762
+Sul,Vila Mariana,total,2024,aberturas,13717
+Sul,Vila Mariana,total,2024,ativos,108016
+Sul,Vila Mariana,total,2025,aberturas,14437
+Sul,Vila Mariana,total,2025,ativos,114104

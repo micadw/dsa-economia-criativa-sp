@@ -1,0 +1,8 @@
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
+.kpi { border: 1px solid var(--bs-border-color, #dee2e6); border-radius: .5rem; padding: .9rem 1rem; }
+.kpi .v { font-size: 1.9rem; font-weight: 600; line-height: 1.1; }
+.kpi .r { font-size: .85rem; opacity: .8; margin-top: .3rem; }
+.kpi .f { font-size: .72rem; opacity: .6; margin-top: .4rem; }
+.nota { font-size: .8rem; opacity: .75; }
+.baixar { margin: .4rem 0 1rem; }
+.controles form { margin-bottom: .4rem; }
