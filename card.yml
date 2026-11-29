@@ -1,0 +1,9 @@
+titulo: Economia criativa na cidade de São Paulo
+codigo: a?-eixo   # definir: CNPq 6.03.06.00-4 (Economia Regional e Urbana) + eixo cultura
+codigos_sec: [6.03.00.00-0, 6.09.00.00-8]
+palavras_chave: [economia criativa, mercado de trabalho, informalidade, RAIS, PNAD Contínua, CNPJ, território, São Paulo]
+status: em-andamento   # rascunho | em-andamento | publicado
+visibilidade: publico
+figura: reports/figures/cnpj_nucleo_por_mil_hab_distrito.png
+publicado_em: [https://micadw.github.io/dsa-economia-criativa-sp/]
+aviso: Projeto pessoal com dados abertos; não representa posição oficial da PMSP.

@@ -1,0 +1,100 @@
+ano,dim,grupo,vinculos,massa_dez_mi
+2015,area,Consumo,26025,126.35
+2016,area,Consumo,24670,122.67
+2017,area,Consumo,24286,126.99
+2018,area,Consumo,24457,129.32
+2019,area,Consumo,25435,145.68
+2020,area,Consumo,22815,137.1
+2021,area,Consumo,25483,177.04
+2022,area,Consumo,28863,202.23
+2023,area,Consumo,28618,205.96
+2024,area,Consumo,28947,220.79
+2025,area,Consumo,30755,233.43
+2015,area,Cultura,11152,36.44
+2016,area,Cultura,10089,36.37
+2017,area,Cultura,9791,38.37
+2018,area,Cultura,11480,49.82
+2019,area,Cultura,9041,32.98
+2020,area,Cultura,8416,29.74
+2021,area,Cultura,8342,34.34
+2022,area,Cultura,10584,48.54
+2023,area,Cultura,10764,49.61
+2024,area,Cultura,11211,56.3
+2025,area,Cultura,11881,60.78
+2015,area,Mídias,58266,254.46
+2016,area,Mídias,55069,252.63
+2017,area,Mídias,53602,257.28
+2018,area,Mídias,48568,244.07
+2019,area,Mídias,50844,263.56
+2020,area,Mídias,47183,266.85
+2021,area,Mídias,46719,292.23
+2022,area,Mídias,47920,324.29
+2023,area,Mídias,46971,347.69
+2024,area,Mídias,47361,363.37
+2025,area,Mídias,47216,384.35
+2015,area,Tecnologia,70183,390.13
+2016,area,Tecnologia,65915,402.87
+2017,area,Tecnologia,66825,449.3
+2018,area,Tecnologia,75386,541.88
+2019,area,Tecnologia,86382,618.94
+2020,area,Tecnologia,88570,730.94
+2021,area,Tecnologia,109081,988.57
+2022,area,Tecnologia,121054,1222.28
+2023,area,Tecnologia,124527,1370.41
+2024,area,Tecnologia,128459,1549.25
+2025,area,Tecnologia,131127,1697.59
+2015,area,Sem área,4960505,16852.96
+2016,area,Sem área,4796608,17292.06
+2017,area,Sem área,4712802,17701.86
+2018,area,Sem área,4743558,18332.05
+2019,area,Sem área,4809855,18626.99
+2020,area,Sem área,4678431,18481.52
+2021,area,Sem área,4886945,22401.06
+2022,area,Sem área,5182025,24579.84
+2023,area,Sem área,5056263,24563.16
+2024,area,Sem área,5210303,25556.78
+2025,area,Sem área,5295479,26609.21
+2015,grau,Ampliada,102667,506.27
+2016,grau,Ampliada,102673,504.77
+2017,grau,Ampliada,93457,487.23
+2018,grau,Ampliada,83346,459.55
+2019,grau,Ampliada,87215,497.77
+2020,grau,Ampliada,82551,461.52
+2021,grau,Ampliada,82559,549.74
+2022,grau,Ampliada,91392,632.35
+2023,grau,Ampliada,89288,657.63
+2024,grau,Ampliada,88859,688.2
+2025,grau,Ampliada,87380,693.14
+2015,grau,Criativa,129639,622.34
+2016,grau,Criativa,122545,640.03
+2017,grau,Criativa,121771,692.62
+2018,grau,Criativa,124273,761.27
+2019,grau,Criativa,137681,877.18
+2020,grau,Criativa,135065,987.62
+2021,grau,Criativa,155527,1279.93
+2022,grau,Criativa,170408,1553.25
+2023,grau,Criativa,171952,1710.73
+2024,grau,Criativa,177340,1924.36
+2025,grau,Criativa,179728,2085.18
+2015,grau,Fora do recorte,4857838,16346.69
+2016,grau,Fora do recorte,4693935,16787.29
+2017,grau,Fora do recorte,4619345,17214.62
+2018,grau,Fora do recorte,4660212,17872.5
+2019,grau,Fora do recorte,4722640,18129.22
+2020,grau,Fora do recorte,4595880,18020.01
+2021,grau,Fora do recorte,4804386,21851.33
+2022,grau,Fora do recorte,5090633,23947.49
+2023,grau,Fora do recorte,4966975,23905.53
+2024,grau,Fora do recorte,5121444,24868.58
+2025,grau,Fora do recorte,5208099,25916.07
+2015,grau,Núcleo,35987,185.03
+2016,grau,Núcleo,33198,174.5
+2017,grau,Núcleo,32733,179.32
+2018,grau,Núcleo,35618,203.83
+2019,grau,Núcleo,34021,183.99
+2020,grau,Núcleo,31919,177.0
+2021,grau,Núcleo,34098,212.25
+2022,grau,Núcleo,38013,244.09
+2023,grau,Núcleo,38928,262.95
+2024,grau,Núcleo,38638,265.35
+2025,grau,Núcleo,41251,290.96

@@ -1,0 +1,15 @@
+_dados/
+data/raw/
+data/*.parquet
+*.zip
+.env
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+
+# painel (Quarto)
+painel/_site/
+painel/.quarto/
+/.quarto/
+paper/build/

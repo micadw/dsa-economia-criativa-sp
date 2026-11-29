@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - dados/*
+
+website:
+  title: "Economia criativa de São Paulo"
+  site-url: "https://micadw.github.io/dsa-economia-criativa-sp/"
+  repo-url: https://github.com/micadw/dsa-economia-criativa-sp
+  navbar:
+    left:
+      - href: index.qmd
+        text: Painel
+      - href: metodo.qmd
+        text: Método
+      - href: https://micadw.github.io/projetos.html
+        text: Outros projetos
+    right:
+      - icon: github
+        href: https://github.com/micadw/dsa-economia-criativa-sp
+  page-footer:
+    center: "Projeto pessoal com dados abertos; não representa posição oficial da PMSP · Código MIT · Dados e textos CC BY 4.0"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    lang: pt
+    page-layout: full
+    css: estilo.css

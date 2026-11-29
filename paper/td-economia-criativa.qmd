@@ -1,0 +1,131 @@
+---
+title: "Quanto pesa a economia criativa de São Paulo?"
+subtitle: "Trabalho formal, trabalho total e empresas na capital, com dados oficiais. Texto para discussão, versão 0.9 (preliminar)"
+author: "Amilcar Ferraz Farina (ORCID 0009-0000-5263-4919)"
+date: "2026-11-29"
+lang: pt-BR
+bibliography: refs.bib
+link-citations: true
+---
+
+> Este texto expressa opinião pessoal e usa apenas publicações e dados públicos. Não representa a Prefeitura de São Paulo nem qualquer de seus órgãos. Licença CC BY 4.0. Código e dados agregados: repositório `micadw/dsa-economia-criativa-sp`.
+
+## Resumo
+
+O peso da economia criativa costuma ser medido por um caminho só: o emprego formal, nos mapeamentos baseados na RAIS, ou a pesquisa domiciliar, nos estudos baseados na PNAD Contínua. Este texto mede o setor na cidade de São Paulo por quatro bases oficiais ao mesmo tempo (RAIS, PNAD Contínua, Censo Demográfico 2022 e cadastro de CNPJ), com um único recorte de atividades, e usa o Cadastro Central de Empresas (CEMPRE) para estimar a participação do setor no PIB municipal. O setor cultural e criativo amplo responde por cerca de 10% dos salários formais e, por estimativa, de 10% do PIB da capital em 2023 (R$ 106 bilhões); com a renda dos informais, por cerca de 12% (intervalo de 9% a 16%). Mais da metade desse valor vem de software e serviços de informação. O núcleo cultural responde por cerca de 1% do PIB e tem perfil oposto: 46% dos seus ocupados são informais, contra 30% na cidade, e para cada emprego com carteira há cerca de três CNPJs ativos, 41% deles de microempreendedores individuais. O resultado sugere que indicadores de emprego formal descrevem bem a ponta tecnológica do setor e mal o seu núcleo.
+
+**Palavras-chave:** economia criativa; economia da cultura; mercado de trabalho; informalidade; PIB municipal; São Paulo.
+
+## 1. Introdução
+
+Quanto pesa a cultura na economia de uma cidade? A pergunta aparece em planos de cultura, em justificativas de orçamento e em discursos de política de desenvolvimento. A resposta, porém, depende muito de como se mede. No plano internacional, as estimativas da participação da economia criativa no PIB variam de 0,5% a 7,3% entre países, segundo o levantamento da UNCTAD [@unctad_2024_outlook]. Parte dessa variação é real; parte vem das escolhas de recorte e de fonte.
+
+No Brasil, os mapeamentos mais conhecidos seguem dois caminhos. A Firjan mede a "indústria criativa formal" com a RAIS e estimou o setor em 3,59% do PIB nacional e 5,3% do PIB paulista em 2023 [@firjan_2025]. O Observatório Itaú Cultural e o IBGE usam a PNAD Contínua e o CEMPRE, o que permite captar a informalidade [@itau_painel; @itau_obs34_2023; @ibge_siic_2025]. O estudo recente da Prefeitura do Rio com a Firjan acrescentou a arrecadação municipal de ISS e estimou a indústria criativa carioca em 8% do PIB da cidade [@rio_firjan_2026].
+
+Falta, para São Paulo, uma medida que combine esses caminhos na escala municipal. É o que este texto tenta fazer, com três perguntas: (i) quanto do trabalho e da renda da capital está no setor cultural e criativo; (ii) quanto desse trabalho está fora do emprego formal; e (iii) quanto o setor pesa no PIB da cidade, desagregado por área.
+
+A contribuição é modesta e metodológica: aplicar um único recorte de atividades a quatro bases oficiais e usar as diferenças entre elas como informação, não como ruído. A literatura brasileira já mostrou que a RAIS sozinha não basta para o mercado de trabalho cultural [@ipea_td2715; @ribeiro_2022]; aqui o argumento é levado à escala do município e ao PIB.
+
+## 2. Definições e recorte
+
+O recorte de partida são as atividades culturais do Sistema de Informações e Indicadores Culturais (SIIC) do IBGE: 72 classes da CNAE 2.0, divididas em atividades centrais e periféricas [@ibge_siic_2023]. O SIIC segue a lógica de domínios do marco de estatísticas culturais da UNESCO [@unesco_2009], atualizado recentemente pela UNCTAD em uma lista revisada de atividades criativas [@unctad_2024_framework]. A lista do SIIC foi preferida à da Firjan por ser oficial e pública; a Firjan não divulga, no relatório, a lista de códigos que usa [@firjan_2022].
+
+Sobre essa lista, cada classe recebeu três atributos (tabela-mestra, versão 1):
+
+- **Grau:** núcleo cultural (criação e produção simbólica: artes cênicas, música, cinema, edição, museus, arquitetura, publicidade, design, fotografia), indústria criativa (demais serviços e produção criativa, inclusive software) e economia criativa ampliada (comércio de bens culturais, fabricação de equipamentos, telecomunicações, recreação).
+- **Área da Firjan:** Consumo, Mídias, Cultura e Tecnologia. A correspondência é uma proposta deste estudo, a validar.
+- **Correspondência** com a CNAE-Domiciliar da PNAD, usando o recorte publicado pelo próprio SIIC (21 atividades e 50 ocupações).
+
+Uma classe foi excluída na versão 1: 73.19-0, "atividades de publicidade não especificadas anteriormente". Ela reúne promoção de vendas e marketing direto, respondeu por quase todo o salto de 14 mil vínculos da área de Consumo na RAIS entre 2021 e 2022 e tem 101 mil CNPJs ativos na capital, metade deles MEI. O recorte final tem 71 classes. A decisão está registrada no repositório.
+
+## 3. Dados e métodos
+
+| Base | Órgão | O que mede | Período | Recorte territorial |
+| --- | --- | --- | --- | --- |
+| RAIS | MTE | vínculos formais e remuneração | 2015-2025 | município (estabelecimento) |
+| PNAD Contínua, 1ª visita | IBGE | ocupados, posição, informalidade, renda | 2016-2019, 2022-2025 | capital (residência) |
+| Censo 2022, amostra (Sidra 10262) | IBGE | ocupados por posição e seção de atividade | 2022 | município (residência) |
+| CNPJ (dados abertos) | Receita Federal | estabelecimentos e MEI ativos | maio de 2026 | município (estabelecimento) |
+| CEMPRE (Sidra 9528) | IBGE | pessoal ocupado e salários por classe | 2022-2024 | município (unidade local) |
+| PIB dos Municípios (Sidra 5938) | IBGE | PIB a preços correntes | 2015-2023 | município |
+
+**RAIS e CNPJ** foram consultados na Base dos Dados, no BigQuery, com agregação por classe CNAE dentro do município. **PNAD Contínua** foi lida dos microdados anuais da 1ª visita, com erros-padrão pelos 200 pesos replicados do IBGE. O teste de partida reproduz o número publicado pelo IBGE: 10,1% dos ocupados da capital no setor cultural em 2024 [@ibge_siic_2025]; a reprodução deu 10,06%. **Censo 2022:** os microdados públicos não trazem município nem ocupação e atividade detalhadas [@ibge_censo_2026], por isso foi usada a tabela municipal por seção de atividade. A seção "Artes, cultura, esporte e recreação" funciona como aproximação do núcleo.
+
+**Participação no PIB.** O PIB municipal não é aberto por atividade. A participação do setor foi estimada como a sua fatia na massa de salários (CEMPRE e RAIS) ou na renda do trabalho (PNAD), aplicada ao PIB do ano. A hipótese é que o setor converte salários em valor adicionado na mesma proporção que a média da cidade. Ela tende a superestimar setores de salário alto e capital intensivo e a subestimar setores com muito trabalho autônomo. Por isso o texto apresenta faixas e mais de uma fonte.
+
+## 4. Resultados
+
+### 4.1 Tamanho e estabilidade
+
+Pela PNAD, entre 9% e 12% dos ocupados da capital trabalharam no setor cultural entre 2016 e 2025, entre 530 mil e 740 mil pessoas. As variações anuais ficam dentro da margem de erro; não há tendência. Pela RAIS, o setor somava 308 mil vínculos formais em 2025, 5,6% do emprego com carteira, e 10,6% da massa salarial de dezembro. O salário médio do setor era 1,9 vez a média da cidade.
+
+### 4.2 Duas economias dentro do setor
+
+O emprego formal do setor cresceu 15% entre 2015 e 2025, contra 8% do total da cidade. A área de Tecnologia explica quase todo o crescimento: passou de 70 mil para 131 mil vínculos. O núcleo cultural ficou entre 32 mil e 41 mil vínculos, sempre perto de 0,7% do emprego formal. As mídias tradicionais encolheram de 58 mil para 47 mil.
+
+![Emprego formal por área, 2015-2025](../reports/figures/rais_vinculos_area_capital_v1.png)
+
+### 4.3 O núcleo fora da carteira
+
+A PNAD mostra que 41% dos ocupados do setor amplo trabalham por conta própria, contra 26% na cidade (média de 2022 a 2025). A informalidade do setor amplo, porém, é próxima da média: 34% contra 31%. O Censo 2022 explica a aparente contradição. Na seção "Artes, cultura, esporte e recreação", 46% dos ocupados eram informais, contra 30% na cidade e 17% na seção de informação e comunicação. O setor amplo mistura um núcleo muito informal com uma ponta tecnológica muito formal.
+
+![Informalidade e conta própria por seção, 2022](../reports/figures/censo_informalidade_secoes.png)
+
+O cadastro de CNPJ mostra a parte formalizada desse trabalho. Em maio de 2026, o núcleo cultural tinha 122 mil estabelecimentos ativos na capital, 41% deles MEI; na área "Cultura" da Firjan, 54%. No mesmo núcleo, a RAIS registrava cerca de 41 mil vínculos e o CEMPRE contava 97 mil pessoas ocupadas, das quais só 37 mil assalariadas.
+
+### 4.4 Triangulação
+
+| Medida (2022) | Setor amplo | Núcleo |
+| --- | --- | --- |
+| Vínculos formais (RAIS) | 300 mil | 38 mil |
+| Assalariados (CEMPRE) | 299 mil | 37 mil |
+| Pessoal ocupado, com sócios (CEMPRE) | 452 mil | 97 mil |
+| Ocupados, recorte SIIC por atividade ou ocupação (PNAD) | 735 mil (IC 619 a 852 mil) | n.d. |
+| Ocupados, seção R (Censo) | n.d. | 94 mil |
+| Estabelecimentos ativos (CNPJ, maio/2026) | 257 mil | 122 mil |
+
+RAIS e CEMPRE, fontes independentes, convergem no emprego assalariado. A PNAD, que conta também quem exerce ocupação cultural fora do setor e quem trabalha sem vínculo, dá um número cerca de duas vezes maior.
+
+### 4.5 Participação no PIB
+
+| Recorte (2023) | CEMPRE | RAIS | R$ bi (CEMPRE) |
+| --- | --- | --- | --- |
+| Setor amplo (71 classes) | 10,0% | 9,9% | 106 |
+| Núcleo + indústria criativa | 7,7% | 7,4% | 82 |
+| Área Tecnologia | 5,6% | — | 60 |
+| Área Mídias | 1,2% | — | 13 |
+| Núcleo cultural | 0,9% | 1,0% | 10 |
+| Área Consumo | 0,7% | — | 7 |
+| Área "Cultura" | 0,2% | — | 2 |
+| Amplo + informais (PNAD, renda do trabalho) | 12,4% (IC 9,2 a 15,7) | | 133 (98 a 167) |
+
+![Participação estimada no PIB, 2023](../reports/figures/pib_estimado_2023_v1.png)
+
+O PIB da capital foi de R$ 1,07 trilhão em 2023. O recorte "núcleo + indústria criativa", o mais próximo do usado no estudo do Rio, fica em 7,4% a 7,7% do PIB, perto dos 8% estimados para a capital fluminense [@rio_firjan_2026].
+
+## 5. Discussão
+
+Três resultados merecem atenção.
+
+**O número agregado depende do recorte.** Entre a área "Cultura" da Firjan (0,2% do PIB) e o setor amplo com informais (12%), a diferença é de 60 vezes. Nenhum desses números está errado; eles respondem a perguntas diferentes. Um painel municipal deveria publicar o recorte junto com o número, e de preferência mais de um.
+
+**A tecnologia domina o crescimento.** Mais da metade do valor estimado e quase todo o crescimento do emprego formal vêm de software e serviços de informação. Políticas desenhadas a partir do "crescimento da economia criativa" podem estar olhando, na prática, para o setor de TI.
+
+**O núcleo cultural é, sobretudo, trabalho por conta própria.** Informalidade de 46%, MEI em 41% dos CNPJs e três CNPJs para cada emprego formal descrevem um setor em que o vínculo típico não é o emprego. Indicadores baseados só na RAIS, como a meta de empregos formais do Plano Nacional de Cultura discutida por @ipea_td2715, tendem a subestimá-lo.
+
+**Limites.** (i) O método de participação no PIB é uma aproximação, não uma conta satélite. (ii) PNAD e Censo registram a residência; RAIS, CNPJ e CEMPRE registram o estabelecimento. (iii) A correspondência com as áreas da Firjan é uma proposta. (iv) CNPJ ativo não significa empresa em operação. (v) O recorte do SIIC inclui esporte e recreação em algumas medidas. (vi) O nível gratuito da Base dos Dados não mostrava retratos do CNPJ posteriores a maio de 2026.
+
+## 6. Próximos passos
+
+1. Validar a correspondência com as áreas e segmentos da Firjan.
+2. Pedir ao IBGE acesso controlado aos microdados do Censo 2022 para aplicar o recorte completo por área de ponderação.
+3. Juntar a PNAD trimestral para estreitar os intervalos.
+
+## Referências
+
+::: {#refs}
+:::
+
+## Apêndice: reprodução
+
+Código, tabela-mestra e agregados: `micadw/dsa-economia-criativa-sp` (`src/`, `ref/tabela_mestra_v1.csv`, `notebooks/001` a `003`). Relatórios de sprint em `reports/sprints/`. Decisões de recorte em `docs/decisoes.md`.

@@ -1,0 +1,53 @@
+---
+title: "Método"
+---
+
+::: {.callout-note appearance="minimal"}
+Projeto pessoal com dados abertos; não representa posição oficial da Prefeitura de São Paulo. Nenhuma informação obtida no exercício de cargo público foi usada.
+:::
+
+## O recorte
+
+O setor é definido por uma **tabela-mestra** de 71 classes de atividade (CNAE 2.0), baseada no Sistema de Informações e Indicadores Culturais (SIIC) do IBGE. Cada classe recebe um grau:
+
+- **Núcleo:** produção cultural em sentido estrito (artes, música, audiovisual, edição, patrimônio, arquitetura, publicidade).
+- **Criativa:** indústria criativa ligada ao núcleo (software, design, serviços de informação).
+- **Ampliada:** atividades de apoio e distribuição (comércio e fabricação de bens culturais).
+
+As áreas (Consumo, Cultura, Mídias, Tecnologia) seguem a proposta da Firjan. Na versão 1 da tabela, a classe 73.19-0 (promoção de vendas e marketing direto) saiu do recorte. A tabela está em `ref/tabela_mestra_v1.csv`.
+
+## As fontes
+
+| Fonte | O que mede | Período |
+|---|---|---|
+| PNAD Contínua (IBGE) | Todas as pessoas ocupadas, inclusive informais | 2016–2025 |
+| RAIS (MTE) | Vínculos formais e salários | 2015–2025 |
+| CEMPRE (IBGE) | Empresas, pessoal ocupado e salários | 2022–2024 |
+| Censo 2022 (IBGE) | Informalidade por atividade e população por distrito | 2022 |
+| CNPJ (Receita Federal) | Estabelecimentos, MEI, datas de abertura e baixa | retrato de maio/2026 |
+| PIB dos Municípios (IBGE) | PIB da cidade | 2015–2023 |
+
+Os microdados vêm dos portais oficiais e da [Base dos Dados](https://basedosdados.org).
+
+## Como os números foram feitos
+
+- **PNAD:** média anual dos trimestres da capital (`Capital = 35`), com os 200 pesos replicados do IBGE para o erro-padrão. Estimativas com coeficiente de variação acima de 15% são sinalizadas.
+- **PIB estimado:** participação do setor na massa salarial (RAIS, CEMPRE) ou na renda do trabalho (PNAD) multiplicada pelo PIB municipal. Supõe que o setor gera valor na mesma proporção em que paga salários.
+- **Território:** o CEP de cada estabelecimento vira um ponto (centroide do CEP). O ponto é localizado no setor censitário de 2022, que indica o distrito. A subprefeitura vem da tabela oficial da SMUL (Lei 11.220/1992).
+- **Série histórica:** aberturas pela data de início de atividade; ativos no fim de cada ano pela data de início e pela data de baixa.
+
+## Limites
+
+- O cadastro de CNPJ guarda só o endereço atual. Mudanças de endereço não aparecem na série.
+- Muitos MEI usam o endereço de casa. O mapa mostra também onde os empreendedores moram.
+- Baixas em lote da Receita podem concentrar num só ano fechamentos ocorridos antes.
+- Estabelecimento não é emprego nem renda: um CNPJ pode ter zero ou mil pessoas.
+- O PIB estimado é uma aproximação, não uma conta satélite oficial.
+
+## Privacidade
+
+Nenhum dado individual é publicado. MEI aparecem só em totais. Células com 1 a 4 estabelecimentos ficam em branco.
+
+## Reprodução
+
+O código está no [repositório do projeto](https://github.com/micadw/dsa-economia-criativa-sp). Os dados do painel são gerados por `python -m src.painel_dados` a partir da camada ouro.

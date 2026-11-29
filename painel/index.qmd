@@ -1,0 +1,386 @@
+---
+title: "Economia cultural e criativa da cidade de São Paulo"
+subtitle: "Painel de dados abertos: trabalho, emprego formal, empresas no território e peso no PIB"
+---
+
+::: {.callout-note appearance="minimal"}
+Projeto pessoal com dados abertos; não representa posição oficial da Prefeitura de São Paulo. Os números são estimativas, com os limites descritos em [Método](metodo.qmd).
+:::
+
+```{ojs}
+//| echo: false
+// ---------- utilitários ----------
+br = d3.formatLocale({decimal: ",", thousands: ".", grouping: [3], currency: ["R$ ", ""]})
+fmt = br.format(",.0f")
+fmt1 = br.format(",.1f")
+fmt2 = br.format(",.2f")
+
+function baixar(dados, nome, rotulo = "Baixar CSV") {
+  const b = html`<button class="btn btn-sm btn-outline-primary">⬇ ${rotulo}</button>`;
+  b.onclick = () => {
+    const blob = new Blob(["﻿" + d3.csvFormat(dados)], {type: "text/csv;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = nome; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  return html`<div class="baixar">${b}</div>`;
+}
+
+corGrupo = ({domain: ["Núcleo", "Criativa", "Ampliada"], range: ["#b35806", "#2166ac", "#7f7f7f"]})
+nomeGrupo = ({nucleo: "Núcleo", criativa: "Criativa", ampliada: "Ampliada", total: "Total"})
+```
+
+```{ojs}
+//| echo: false
+// ---------- dados ----------
+pnad = FileAttachment("dados/pnad_indicadores.csv").csv({typed: true})
+pnadVs = FileAttachment("dados/pnad_cultura_vs_total.csv").csv({typed: true})
+raisInd = FileAttachment("dados/rais_indicadores.csv").csv({typed: true})
+raisAgg = FileAttachment("dados/rais_agregado.csv").csv({typed: true})
+pib = FileAttachment("dados/pib_estimado.csv").csv({typed: true})
+mei = FileAttachment("dados/cnpj_mei_municipio.csv").csv({typed: true})
+cnpjDist = FileAttachment("dados/cnpj_distrito.csv").csv({typed: true})
+cnpjSub = FileAttachment("dados/cnpj_subprefeitura.csv").csv({typed: true})
+serDist = FileAttachment("dados/cnpj_serie_distrito.csv").csv({typed: true})
+serSub = FileAttachment("dados/cnpj_serie_subprefeitura.csv").csv({typed: true})
+serMun = FileAttachment("dados/cnpj_serie_municipio.csv").csv({typed: true})
+geoDist = FileAttachment("dados/distritos.geojson").json()
+geoSub = FileAttachment("dados/subprefeituras.geojson").json()
+```
+
+::: {.panel-tabset}
+
+## Visão geral
+
+```{ojs}
+//| echo: false
+kpi = {
+  const p = pnad.filter(d => d.territorio === "capital");
+  const ult = d3.max(p, d => d.ano);
+  const pct = p.find(d => d.ano === ult && d.indicador === "pct_cultura_no_total");
+  const ocu = p.find(d => d.ano === ult && d.indicador === "ocupados_cultura");
+  const r = raisInd.at(-1);
+  const nuc = mei.find(d => d.dim === "grau" && d.grupo === "Núcleo");
+  const pibA = pib.find(d => d.ano === 2023 && d.fonte === "RAIS" && d.recorte === "amplo");
+  const pibN = pib.find(d => d.ano === 2023 && d.fonte === "RAIS" && d.recorte === "núcleo cultural");
+  const card = (v, r, f) => html`<div class="kpi"><div class="v">${v}</div><div class="r">${r}</div><div class="f">${f}</div></div>`;
+  return html`<div class="kpis">
+    ${card(fmt1(pct.estimativa).replace(",0", "") + "%", `dos ocupados da capital trabalham no setor ou em ocupação cultural (${fmt(ocu.estimativa / 1000)} mil pessoas)`, `PNAD Contínua ${ult} · IC 95%: ${fmt1(pct.ic95_inf)}% a ${fmt1(pct.ic95_sup)}%`)}
+    ${card(fmt(r.vinc_setor / 1000) + " mil", `vínculos formais no setor cultural e criativo (${fmt1(r.pct_vinc_setor)}% do emprego formal)`, `RAIS ${r.ano}`)}
+    ${card(fmt(nuc.estab / 1000) + " mil", `estabelecimentos ativos no núcleo cultural, ${fmt(nuc.mei / nuc.estab * 100)}% deles MEI`, "CNPJ, maio/2026")}
+    ${card(fmt1(pibA.pct) + "%", `do PIB da cidade no recorte amplo; ${fmt1(pibN.pct)}% no núcleo cultural`, "Estimativa por massa salarial (RAIS) × PIB municipal 2023")}
+  </div>`;
+}
+```
+
+O setor é grande e concentrado. A maior parte do valor vem da tecnologia e das mídias; o núcleo cultural é menor em renda, mas reúne mais microempreendedores e mais trabalho por conta própria. No território, a cultura formalizada se concentra no centro expandido.
+
+```{ojs}
+//| echo: false
+html`<p><strong>Aberturas de estabelecimentos por ano, por grau do recorte</strong><br><span class="nota">Município de São Paulo, 2010–2025 · inclui MEI</span></p>`
+```
+
+```{ojs}
+//| echo: false
+Plot.plot({
+  height: 300, marginLeft: 50,
+  x: {label: null, tickFormat: d => String(d)},
+  y: {label: "aberturas no ano", grid: true, tickFormat: fmt},
+  color: {...corGrupo, legend: true},
+  marks: [
+    Plot.lineY(serMun.filter(d => d.medida === "aberturas" && d.grupo !== "total"),
+      {x: "ano", y: "valor", stroke: d => nomeGrupo[d.grupo], strokeWidth: 2, tip: true}),
+    Plot.ruleY([0])
+  ]
+})
+```
+
+## Trabalho (PNAD)
+
+Todas as pessoas ocupadas, formais ou não. Recorte SIIC/IBGE: quem trabalha em atividade cultural ou exerce ocupação cultural. Cada ponto é a média dos quatro trimestres do ano, com intervalo de confiança de 95%.
+
+```{ojs}
+//| echo: false
+indicadoresPnad = new Map([
+  ["% dos ocupados no setor cultural", "pct_cultura_no_total"],
+  ["Ocupados no setor cultural", "ocupados_cultura"],
+  ["Informalidade: cultura", "pct_informal_cultura"],
+  ["Informalidade: todos os ocupados", "pct_informal_total"],
+  ["Conta própria: cultura", "pct_conta_propria_cultura"],
+  ["Conta própria: todos os ocupados", "pct_conta_propria_total"],
+  ["Rendimento médio real: cultura (R$)", "rend_medio_cultura"],
+  ["Rendimento médio real: todos (R$)", "rend_medio_total"],
+  ["Ocupação cultural em atividade cultural (%)", "pct_tipo: ocupação cultural em atividade cultural"],
+  ["Ocupação cultural em outra atividade (%)", "pct_tipo: ocupação cultural em outra atividade"],
+  ["Outra ocupação em atividade cultural (%)", "pct_tipo: outra ocupação em atividade cultural"]
+])
+viewof indPnad = Inputs.select(indicadoresPnad, {label: "Indicador"})
+viewof terrPnad = Inputs.checkbox(new Map([["Capital", "capital"], ["Estado de SP", "estado"]]), {label: "Território", value: ["capital", "estado"]})
+```
+
+```{ojs}
+//| echo: false
+pnadSel = pnad.filter(d => d.indicador === indPnad && terrPnad.includes(d.territorio))
+  .map(d => ({...d, territorio: d.territorio === "capital" ? "Capital" : "Estado de SP", cv_alto: d.cv_pct > 15}))
+Plot.plot({
+  height: 340, marginLeft: 70,
+  x: {label: null, tickFormat: d => String(d)},
+  y: {label: null, grid: true, tickFormat: indPnad === "ocupados_cultura" ? (d => fmt(d / 1000) + " mil") : fmt},
+  color: {domain: ["Capital", "Estado de SP"], range: ["#b35806", "#5e3c99"], legend: true},
+  marks: [
+    Plot.areaY(pnadSel, {x: "ano", y1: "ic95_inf", y2: "ic95_sup", fill: "territorio", fillOpacity: 0.15}),
+    Plot.lineY(pnadSel, {x: "ano", y: "estimativa", stroke: "territorio", strokeWidth: 2}),
+    Plot.dot(pnadSel, {x: "ano", y: "estimativa", stroke: "territorio", fill: d => d.cv_alto ? "white" : d.territorio, r: 3.5,
+      title: d => `${d.territorio} ${d.ano}\nEstimativa: ${fmt2(d.estimativa)}\nIC 95%: ${fmt2(d.ic95_inf)} a ${fmt2(d.ic95_sup)}\nCV: ${fmt1(d.cv_pct)}%`})
+  ]
+})
+```
+
+::: {.nota}
+Pontos vazios: coeficiente de variação acima de 15%, leitura com cautela. A série não tem estimativa para 2020 e 2021. A série usa a primeira visita de cada trimestre e os 200 pesos replicados do IBGE para o erro-padrão.
+:::
+
+```{ojs}
+//| echo: false
+baixar(pnadSel, `pnad_${indPnad.replace(/\W+/g, "_")}.csv`)
+```
+
+**Cultura × todos os ocupados (capital, média 2022–2025)**
+
+```{ojs}
+//| echo: false
+{
+  const rot = {informal: "Informalidade (%)", conta_propria: "Conta própria (%)", contribui_prev: "Contribui para a previdência (%)", mediana_rend_real: "Mediana do rendimento real (R$)"};
+  const linhas = d3.groups(pnadVs, d => d.indicador).map(([k, v]) => {
+    const g = Object.fromEntries(v.map(d => [d.grupo, d]));
+    return {Indicador: rot[k] ?? k, Cultura: fmt1(g.cultura.estimativa), Todos: fmt1(g.total.estimativa),
+            Diferença: fmt1(g.dif.estimativa), "IC 95% da diferença": `${fmt1(g.dif.ic95_inf)} a ${fmt1(g.dif.ic95_sup)}`};
+  });
+  return html`${Inputs.table(linhas, {layout: "auto"})}${baixar(pnadVs, "pnad_cultura_vs_total.csv")}`;
+}
+```
+
+## Emprego formal (RAIS)
+
+Vínculos ativos em 31 de dezembro e massa salarial de dezembro, por grau do recorte ou por área criativa.
+
+```{ojs}
+//| echo: false
+viewof dimRais = Inputs.radio(new Map([["Grau do recorte", "grau"], ["Área criativa", "area"]]), {label: "Agrupar por", value: "grau"})
+viewof medRais = Inputs.radio(new Map([["Vínculos", "vinculos"], ["Massa salarial de dezembro (R$ milhões)", "massa_dez_mi"]]), {label: "Medida", value: "vinculos"})
+```
+
+```{ojs}
+//| echo: false
+raisSel = raisAgg.filter(d => d.dim === dimRais && !["Fora do recorte", "Sem área"].includes(d.grupo))
+Plot.plot({
+  height: 340, marginLeft: 60,
+  x: {label: null, tickFormat: d => String(d)},
+  y: {label: null, grid: true, tickFormat: fmt},
+  color: dimRais === "grau" ? {...corGrupo, legend: true} : {scheme: "Set2", legend: true},
+  marks: [
+    Plot.lineY(raisSel, {x: "ano", y: medRais, stroke: "grupo", strokeWidth: 2, tip: true}),
+    Plot.ruleY([0])
+  ]
+})
+```
+
+::: {.nota}
+A classe 73.19-0 (promoção de vendas) saiu do recorte na tabela-mestra v1; ela respondia pelo salto de 2022. Ver Método.
+:::
+
+```{ojs}
+//| echo: false
+baixar(raisSel, `rais_${dimRais}.csv`)
+```
+
+```{ojs}
+//| echo: false
+{
+  const t = raisInd.map(d => ({Ano: String(d.ano), "Vínculos no setor": fmt(d.vinc_setor), "% dos vínculos": fmt2(d.pct_vinc_setor),
+    "% da massa salarial": fmt2(d.pct_massa_setor), "% vínculos núcleo": fmt2(d.pct_vinc_nucleo), "% massa núcleo": fmt2(d.pct_massa_nucleo),
+    "Remuneração relativa (setor ÷ média)": fmt2(d.rem_rel_setor)}));
+  return html`${Inputs.table(t, {layout: "auto", rows: 12})}${baixar(raisInd, "rais_indicadores.csv")}`;
+}
+```
+
+## Empresas no território
+
+Estabelecimentos com CNPJ ativo em maio de 2026, por distrito ou subprefeitura. O endereço vem do CEP; MEI entram só em totais e células de 1 a 4 aparecem em branco.
+
+```{ojs}
+//| echo: false
+viewof nivel = Inputs.radio(new Map([["Distrito", "distrito"], ["Subprefeitura", "subprefeitura"]]), {label: "Nível", value: "distrito"})
+viewof grupoMapa = Inputs.radio(new Map([["Núcleo", "nucleo"], ["Criativa", "criativa"], ["Ampliada", "ampliada"]]), {label: "Grau", value: "nucleo"})
+viewof indMapa = Inputs.select(new Map([
+  ["Estabelecimentos por mil habitantes", "por_mil_hab"],
+  ["Estabelecimentos ativos", "ativos"],
+  ["% do total de empresas do território", "pct_total"],
+  ["% que são MEI", "pct_mei"],
+  ["Quociente locacional (só núcleo)", "ql"]
+]), {label: "Indicador"})
+```
+
+```{ojs}
+//| echo: false
+colMapa = indMapa === "ql" ? "ql_nucleo" : `${indMapa}_${grupoMapa}`
+tabMapa = nivel === "distrito" ? cnpjDist : cnpjSub
+chave = nivel === "distrito" ? (d => String(d.distrito)) : (d => d.subprefeitura)
+valores = new Map(tabMapa.map(d => [chave(d), d]))
+geoMapa = nivel === "distrito" ? geoDist : geoSub
+rotuloInd = ({por_mil_hab: "por mil hab.", ativos: "estabelecimentos", pct_total: "% do total", pct_mei: "% MEI", ql: "QL do núcleo"})[indMapa]
+Plot.plot({
+  width: 640, height: 780,
+  projection: {type: "mercator", domain: geoDist},
+  color: {type: "quantile", n: 5, scheme: "YlOrBr", legend: true, label: `${nomeGrupo[grupoMapa]} · ${rotuloInd}`, tickFormat: fmt1},
+  marks: [
+    Plot.geo(geoMapa, {
+      fill: f => valores.get(chave(f.properties))?.[colMapa],
+      stroke: "white", strokeWidth: 0.4,
+      title: f => {
+        const v = valores.get(chave(f.properties));
+        const nome = nivel === "distrito" ? `${f.properties.nome} (${f.properties.subprefeitura})` : f.properties.subprefeitura;
+        return `${nome}\n${rotuloInd}: ${v?.[colMapa] == null ? "—" : fmt2(v[colMapa])}\nAtivos: ${v ? fmt(v["ativos_" + grupoMapa]) : "—"}`;
+      }
+    }),
+    Plot.geo(geoSub, {stroke: "#333", strokeWidth: 0.8})
+  ]
+})
+```
+
+::: {.nota}
+Passe o mouse sobre o mapa para ver os valores. Cobertura: 94% dos estabelecimentos do núcleo têm distrito; os demais têm CEP sem coordenada.
+:::
+
+```{ojs}
+//| echo: false
+{
+  const linhas = tabMapa.map(d => ({
+    ...(nivel === "distrito" ? {Distrito: d.nome} : {}),
+    Subprefeitura: d.subprefeitura, Região: d.regiao,
+    População: d.pop, Ativos: d["ativos_" + grupoMapa], MEI: d["mei_" + grupoMapa],
+    "Por mil hab.": d["por_mil_hab_" + grupoMapa], "% do total": d["pct_total_" + grupoMapa],
+    "% MEI": d["pct_mei_" + grupoMapa], "QL núcleo": d.ql_nucleo
+  })).sort((a, b) => d3.descending(a["Por mil hab."], b["Por mil hab."]));
+  return html`${Inputs.table(linhas, {rows: 12, format: {População: fmt, Ativos: d => d == null ? "<5" : fmt(d), MEI: d => d == null ? "<5" : fmt(d),
+    "Por mil hab.": fmt2, "% do total": fmt2, "% MEI": fmt1, "QL núcleo": fmt2}})}
+    ${baixar(tabMapa, `cnpj_${nivel}_202605.csv`, `Baixar CSV completo (${nivel})`)}`;
+}
+```
+
+### Série histórica 2010–2025
+
+```{ojs}
+//| echo: false
+opcoesTerr = nivel === "distrito"
+  ? new Map([["Município (todos)", "__mun"], ...d3.sort(cnpjDist, d => d.nome).map(d => [d.nome, String(d.distrito)])])
+  : new Map([["Município (todos)", "__mun"], ...d3.sort(cnpjSub, d => d.subprefeitura).map(d => [d.subprefeitura, d.subprefeitura])])
+viewof terrSerie = Inputs.select(opcoesTerr, {label: nivel === "distrito" ? "Distrito" : "Subprefeitura"})
+viewof medSerie = Inputs.radio(new Map([["Aberturas no ano", "aberturas"], ["Ativos no fim do ano", "ativos"]]), {label: "Medida", value: "aberturas"})
+```
+
+```{ojs}
+//| echo: false
+serieSel = (terrSerie === "__mun" ? serMun
+  : nivel === "distrito" ? serDist.filter(d => String(d.distrito) === terrSerie)
+  : serSub.filter(d => d.subprefeitura === terrSerie))
+  .filter(d => d.medida === medSerie && d.grupo !== "total")
+  .map(d => ({...d, Grupo: nomeGrupo[d.grupo]}))
+Plot.plot({
+  height: 320, marginLeft: 55,
+  x: {label: null, tickFormat: d => String(d)},
+  y: {label: medSerie === "aberturas" ? "aberturas no ano" : "ativos em 31/12", grid: true, tickFormat: fmt},
+  color: {...corGrupo, legend: true},
+  marks: [Plot.lineY(serieSel, {x: "ano", y: "valor", stroke: "Grupo", strokeWidth: 2, tip: true}), Plot.ruleY([0])]
+})
+```
+
+::: {.nota}
+A série usa o endereço atual de cada empresa e as datas de início e de baixa. Baixas em lote da Receita (como em 2018) podem concentrar num ano fechamentos anteriores.
+:::
+
+```{ojs}
+//| echo: false
+baixar(serieSel.map(({Grupo, ...d}) => d), `cnpj_serie_${terrSerie === "__mun" ? "municipio" : terrSerie.replace(/\W+/g, "_")}.csv`)
+```
+
+## PIB estimado
+
+O IBGE não separa a cultura no PIB municipal. A estimativa aplica a participação do setor na massa salarial (RAIS e CEMPRE) ou na renda do trabalho (PNAD, com informais) ao PIB da cidade.
+
+```{ojs}
+//| echo: false
+viewof anoPib = Inputs.radio(["2022", "2023"], {label: "Ano", value: "2023"})
+```
+
+```{ojs}
+//| echo: false
+pibSel = pib.filter(d => String(d.ano) === anoPib).map(d => ({...d, rotulo: `${d.fonte === "PNAD" ? "amplo + ocupações culturais, com informais" : d.recorte} · ${d.fonte}`}))
+Plot.plot({
+  height: 420, marginLeft: 330, marginRight: 60,
+  x: {label: "% do PIB municipal", grid: true, tickFormat: fmt},
+  y: {label: null, domain: d3.sort(pibSel, d => -d.pct).map(d => d.rotulo)},
+  color: {domain: ["RAIS", "CEMPRE", "PNAD"], range: ["#b35806", "#2166ac", "#5e3c99"], legend: true},
+  marks: [
+    Plot.barX(pibSel, {y: "rotulo", x: "pct", fill: "fonte",
+      title: d => `${d.recorte} (${d.fonte})\n${fmt2(d.pct)}% do PIB\n≈ R$ ${fmt1(d.pib_estimado_bi)} bilhões`}),
+    Plot.ruleY(pibSel.filter(d => d.ep), {y: "rotulo", x1: d => d.pct - 1.96 * d.ep, x2: d => d.pct + 1.96 * d.ep, stroke: "black"}),
+    Plot.text(pibSel, {y: "rotulo", x: d => d.ep ? d.pct + 1.96 * d.ep : d.pct, text: d => fmt1(d.pct) + "%", dx: 4, textAnchor: "start"}),
+    Plot.ruleX([0])
+  ]
+})
+```
+
+```{ojs}
+//| echo: false
+baixar(pib, "pib_cultural_criativo_estimado.csv")
+```
+
+## Políticas municipais
+
+::: {.callout-important appearance="simple" title="Em construção (sprints 8 a 10)"}
+Esta aba vai cruzar os equipamentos e programas culturais públicos da cidade com a dinâmica das empresas culturais por distrito.
+:::
+
+A pergunta é quais políticas municipais estão **associadas** ao núcleo cultural e às demais agregações do setor. A palavra é associação: o desenho não permite afirmar causa.
+
+**Inventário previsto (só fontes públicas):**
+
+- Cultura: casas de cultura, bibliotecas, teatros e centros culturais; Pontos de Cultura; VAI; programas de fomento; PROMAC.
+- Educação: CEUs.
+- Desenvolvimento econômico e trabalho: Adesampa e programas de empreendedorismo.
+- Inovação e tecnologia: Fab Labs.
+- Turismo e eventos: Virada Cultural e carnaval de rua.
+- Orçamento: execução por ação e território (SOF), quando houver regionalização.
+
+**Análise prevista:** densidade de equipamentos e de editais por distrito × estoque, aberturas e MEI; comparação antes e depois da chegada de um equipamento; controles por população e renda.
+
+**Cuidados:** causalidade reversa (a política vai aonde a cultura já está); falácia ecológica; endereço residencial dos MEI.
+
+## Dados
+
+Todos os arquivos abaixo são agregados de fontes públicas. Baixe-os e reuse com citação (CC BY 4.0).
+
+| Arquivo | Conteúdo | Fonte |
+|---|---|---|
+| [pnad_indicadores.csv](dados/pnad_indicadores.csv) | Indicadores anuais 2016–2025, capital e estado, com IC | PNAD Contínua/IBGE |
+| [pnad_cultura_vs_total.csv](dados/pnad_cultura_vs_total.csv) | Cultura × todos os ocupados, 2022–2025 | PNAD Contínua/IBGE |
+| [pnad_renda_trabalho.csv](dados/pnad_renda_trabalho.csv) | Participação na renda do trabalho | PNAD Contínua/IBGE |
+| [rais_agregado.csv](dados/rais_agregado.csv) | Vínculos e massa salarial por grau e área, 2015–2025 | RAIS/MTE |
+| [rais_indicadores.csv](dados/rais_indicadores.csv) | Indicadores anuais do emprego formal | RAIS/MTE |
+| [cempre_grupos.csv](dados/cempre_grupos.csv) | Unidades locais, pessoal e salários, 2022–2024 | CEMPRE/IBGE |
+| [censo_informalidade.csv](dados/censo_informalidade.csv) | Informalidade por seção de atividade | Censo 2022/IBGE |
+| [pib_estimado.csv](dados/pib_estimado.csv) | PIB cultural e criativo estimado, 2022–2023 | Elaboração própria |
+| [pib_municipal.csv](dados/pib_municipal.csv) | PIB do município, 2015–2023 | IBGE |
+| [cnpj_mei_municipio.csv](dados/cnpj_mei_municipio.csv) | Estabelecimentos e MEI no município, maio/2026 | Receita Federal |
+| [cnpj_distrito.csv](dados/cnpj_distrito.csv) | Estabelecimentos por distrito, maio/2026 | Receita Federal, IBGE |
+| [cnpj_subprefeitura.csv](dados/cnpj_subprefeitura.csv) | Estabelecimentos por subprefeitura, maio/2026 | Receita Federal, IBGE, SMUL |
+| [cnpj_serie_distrito.csv](dados/cnpj_serie_distrito.csv) | Aberturas e ativos por distrito, 2010–2025 | Receita Federal |
+| [cnpj_serie_subprefeitura.csv](dados/cnpj_serie_subprefeitura.csv) | Aberturas e ativos por subprefeitura, 2010–2025 | Receita Federal |
+| [cnpj_serie_municipio.csv](dados/cnpj_serie_municipio.csv) | Aberturas e ativos no município, 2010–2025 | Receita Federal |
+| [cnpj_cobertura.csv](dados/cnpj_cobertura.csv) | Cobertura do georreferenciamento | Elaboração própria |
+| [distritos.geojson](dados/distritos.geojson) · [subprefeituras.geojson](dados/subprefeituras.geojson) | Limites simplificados | IBGE (Censo 2022), SMUL |
+
+**Como citar:** Farina, A. F. (2026). *Economia cultural e criativa da cidade de São Paulo: painel de dados abertos*. <https://micadw.github.io/dsa-economia-criativa-sp/>
+
+:::

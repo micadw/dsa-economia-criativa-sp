@@ -1,0 +1,73 @@
+cnae_classe,descricao,siic_tipo,siic_dominio,firjan_area,firjan_segmento,grau,cnae_dom,iss_codigos,status_validacao,cnae_subclasse_prefixo
+18.11-3,"Impressão de jornais, livros, revistas e outras publicações periódicas",periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,18113
+18.21-1,Serviços de pré-impressão,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,18211
+18.22-9,Serviços de acabamentos gráficos,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,18229
+18.30-0,Reprodução de materiais gravados em qualquer suporte,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,18300
+26.10-8,Fabricação de componentes eletrônicos,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,26108
+26.21-3,Fabricação de equipamentos de informática,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,26213
+26.22-1,Fabricação de periféricos para equipamentos de informática,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,26221
+26.31-1,Fabricação de equipamentos transmissores de comunicação,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,26311
+26.32-9,Fabricação de aparelhos telefônicos e de outros equipamentos de comunicação,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,26329
+26.40-0,"Fabricação de aparelhos de recepção, reprodução, gravação e amplificação de áudio e vídeo",periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,26400
+26.70-1,"Fabricação de equipamentos e instrumentos ópticos, fotográficos e cinematográficos",periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,26701
+26.80-9,"Fabricação de mídias virgens, magnéticas e ópticas",periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,26809
+32.11-6,Lapidação de gemas e fabricação de artefatos de ourivesaria e joalheria,central,C. Artes visuais e artesanato,Consumo,Moda,criativa,,,proposta,32116
+32.12-4,Fabricação de bijuterias e artefatos semelhantes,central,C. Artes visuais e artesanato,Consumo,Moda,criativa,,,proposta,32124
+32.20-5,Fabricação de instrumentos musicais,central,B. Apresentações artísticas e celebrações,Cultura,Música,criativa,,,proposta,32205
+32.40-0,Fabricação de brinquedos e jogos recreativos,central,C. Artes visuais e artesanato,Consumo,Design,criativa,,,proposta,32400
+46.47-8,"Comércio atacadista de artigos de escritório e de papelaria; livros, jornais e outras publicações",central,D. Livro e imprensa,Mídias,Editorial,criativa,,,proposta,46478
+46.51-6,"Comércio atacadista de computadores, periféricos e suprimentos de informática",periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,46516
+46.52-4,Comércio atacadista de componentes eletrônicos e equipamentos de telefonia e comunicação,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,46524
+47.51-2,Comércio varejista especializado de equipamentos e suprimentos de informática,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,47512
+47.52-1,Comércio varejista especializado de equipamentos de telefonia e comunicação,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,47521
+47.56-3,Comércio varejista especializado de instrumentos musicais e acessórios,central,B. Apresentações artísticas e celebrações,Cultura,Música,criativa,,,proposta,47563
+47.61-0,"Comércio varejista de livros, jornais, revistas e papelaria",central,D. Livro e imprensa,Mídias,Editorial,criativa,,,proposta,47610
+47.62-8,"Comércio varejista de discos, cds, dvds e fitas",central,B. Apresentações artísticas e celebrações,Cultura,Música,criativa,,,proposta,47628
+47.83-1,Comércio varejista de jóias e relógios,central,C. Artes visuais e artesanato,Consumo,Moda,criativa,,,proposta,47831
+58.11-5,Edição de livros,central,D. Livro e imprensa,Mídias,Editorial,núcleo,,,proposta,58115
+58.12-3,Edição de jornais,central,D. Livro e imprensa,Mídias,Editorial,criativa,,,proposta,58123
+58.13-1,Edição de revistas,central,D. Livro e imprensa,Mídias,Editorial,criativa,,,proposta,58131
+58.21-2,Edição integrada à impressão de livros,central,D. Livro e imprensa,Mídias,Editorial,criativa,,,proposta,58212
+58.22-1,Edição integrada à impressão de jornais,central,D. Livro e imprensa,Mídias,Editorial,criativa,,,proposta,58221
+58.23-9,Edição integrada à impressão de revistas,central,D. Livro e imprensa,Mídias,Editorial,criativa,,,proposta,58239
+59.11-1,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",central,E. Mídias audiovisuais e interativas,Mídias,Audiovisual,núcleo,,,proposta,59111
+59.12-0,"Atividades de pós-produção cinematográfica, de vídeos e de programas de televisão",central,E. Mídias audiovisuais e interativas,Mídias,Audiovisual,núcleo,,,proposta,59120
+59.13-8,"Distribuição cinematográfica, de vídeo e de programas de televisão",central,E. Mídias audiovisuais e interativas,Mídias,Audiovisual,criativa,,,proposta,59138
+59.14-6,Atividades de exibição cinematográfica,central,E. Mídias audiovisuais e interativas,Mídias,Audiovisual,criativa,,,proposta,59146
+59.20-1,Atividades de gravação de som e de edição de música,central,B. Apresentações artísticas e celebrações,Cultura,Música,núcleo,,,proposta,59201
+60.10-1,Atividades de rádio,central,E. Mídias audiovisuais e interativas,Mídias,Audiovisual,criativa,,,proposta,60101
+60.21-7,Atividades de televisão aberta,central,E. Mídias audiovisuais e interativas,Mídias,Audiovisual,criativa,,,proposta,60217
+60.22-5,Programadoras e atividades relacionadas à televisão por assinatura,central,E. Mídias audiovisuais e interativas,Mídias,Audiovisual,criativa,,,proposta,60225
+61.10-8,Telecomunicações por fio,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,61108
+61.20-5,Telecomunicações sem fio,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,61205
+61.30-2,Telecomunicações por satélite,periférica,Equipamentos e materiais de apoio,,,ampliada,,,proposta,61302
+61.41-8,Operadoras de televisão por assinatura por cabo,central,E. Mídias audiovisuais e interativas,,,ampliada,,,proposta,61418
+61.42-6,Operadoras de televisão por assinatura por microondas,central,E. Mídias audiovisuais e interativas,,,ampliada,,,proposta,61426
+61.43-4,Operadoras de televisão por assinatura por satélite,central,E. Mídias audiovisuais e interativas,,,ampliada,,,proposta,61434
+61.90-6,Outras atividades de telecomunicações,central,E. Mídias audiovisuais e interativas,,,ampliada,,,proposta,61906
+62.01-5,Desenvolvimento de programas de computador sob encomenda,periférica,Equipamentos e materiais de apoio,Tecnologia,TIC,criativa,,,proposta,62015
+62.02-3,Desenvolvimento e licenciamento de programas de computador customizáveis,periférica,Equipamentos e materiais de apoio,Tecnologia,TIC,criativa,,,proposta,62023
+62.03-1,Desenvolvimento e licenciamento de programas de computador não-customizáveis,periférica,Equipamentos e materiais de apoio,Tecnologia,TIC,criativa,,,proposta,62031
+63.11-9,"Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet",periférica,Equipamentos e materiais de apoio,Tecnologia,TIC,criativa,,,proposta,63119
+63.19-4,"Portais, provedores de conteúdo e outros serviços de informação na internet",central,E. Mídias audiovisuais e interativas,Tecnologia,TIC,criativa,,,proposta,63194
+63.91-7,Agências de notícias,central,D. Livro e imprensa,Mídias,Editorial,criativa,,,proposta,63917
+63.99-2,Outras atividades de prestação de serviços de informação não especificadas anteriormente,central,D. Livro e imprensa,Tecnologia,TIC,criativa,,,proposta,63992
+71.11-1,Serviços de arquitetura,central,F. Design e serviços criativos,Consumo,Arquitetura,núcleo,,,proposta,71111
+73.11-4,Agências de publicidade,central,F. Design e serviços criativos,Consumo,Publicidade & Marketing,núcleo,,,proposta,73114
+73.12-2,"Agenciamento de espaços para publicidade, exceto em veículos de comunicação",periférica,Equipamentos e materiais de apoio,Consumo,Publicidade & Marketing,criativa,,,proposta,73122
+73.19-0,Atividades de publicidade não especificadas anteriormente,central,F. Design e serviços criativos,Consumo,Publicidade & Marketing,criativa,,,proposta,73190
+74.10-2,Design e decoração de interiores,central,F. Design e serviços criativos,Consumo,Design,núcleo,,,proposta,74102
+74.20-0,Atividades fotográficas e similares,central,C. Artes visuais e artesanato,Mídias,Audiovisual,núcleo,,,proposta,74200
+77.22-5,"Aluguel de fitas de vídeo, dvds e similares",central,E. Mídias audiovisuais e interativas,Mídias,Audiovisual,criativa,,,proposta,77225
+77.23-3,"Aluguel de objetos do vestuário, jóias e acessórios",central,F. Design e serviços criativos,Consumo,Moda,criativa,,,proposta,77233
+85.92-9,Ensino de arte e cultura,central,Educação e capacitação,Cultura,Expressões Culturais,núcleo,,,proposta,85929
+85.93-7,Ensino de idiomas,central,Educação e capacitação,,,ampliada,,,proposta,85937
+90.01-9,"Artes cênicas, espetáculos e atividades complementares",central,B. Apresentações artísticas e celebrações,Cultura,Artes Cênicas,núcleo,,,proposta,90019
+90.02-7,Criação artística,central,B. Apresentações artísticas e celebrações,Cultura,Patrimônio e Artes,núcleo,,,proposta,90027
+90.03-5,"Gestão de espaços para artes cênicas, espetáculos e outras atividades artísticas",central,B. Apresentações artísticas e celebrações,Cultura,Artes Cênicas,núcleo,,,proposta,90035
+91.01-5,Atividades de bibliotecas e arquivos,central,D. Livro e imprensa,Cultura,Patrimônio e Artes,núcleo,,,proposta,91015
+91.02-3,"Atividades de museus e de exploração, restauração artística e conservação de lugares e prédios históricos e atrações similares",central,A. Patrimônio natural e cultural,Cultura,Patrimônio e Artes,núcleo,,,proposta,91023
+91.03-1,"Atividades de jardins botânicos, zoológicos, parques nacionais, reservas ecológicas e áreas de proteção ambiental",central,A. Patrimônio natural e cultural,Cultura,Patrimônio e Artes,criativa,,,proposta,91031
+93.21-2,Parques de diversão e parques temáticos,central,H. Esportes e recreação,,,ampliada,,,proposta,93212
+93.29-8,Atividades de recreação e lazer não especificadas anteriormente,central,H. Esportes e recreação,,,ampliada,,,proposta,93298
+94.93-6,Atividades de organizações associativas ligadas à cultura e à arte,central,B. Apresentações artísticas e celebrações,Cultura,Expressões Culturais,núcleo,,,proposta,94936
