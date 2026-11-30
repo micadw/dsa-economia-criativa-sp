@@ -338,24 +338,206 @@ baixar(pib, "pib_cultural_criativo_estimado.csv")
 
 ## Políticas municipais
 
-::: {.callout-important appearance="simple" title="Em construção (sprints 8 a 10)"}
-Esta aba vai cruzar os equipamentos e programas culturais públicos da cidade com a dinâmica das empresas culturais por distrito.
+Equipamentos e programas públicos ligados à cultura e à economia criativa, por distrito, cruzados com as empresas culturais. Só fontes públicas: cadastro da SMC, GeoSampa e a planilha de transparência do Fomento à Cultura da Periferia.
+
+::: {.callout-important appearance="simple" title="Associação não é efeito"}
+Os cruzamentos mostram onde políticas e empresas aparecem juntas. Não dizem que uma causa a outra: a política pode ir aonde a cultura já está, e o centro concentra tudo ao mesmo tempo.
 :::
 
-A pergunta é quais políticas municipais estão **associadas** ao núcleo cultural e às demais agregações do setor. A palavra é associação: o desenho não permite afirmar causa.
+```{ojs}
+//| echo: false
+pol = FileAttachment("dados/politicas_distrito.csv").csv({typed: true})
+inv = FileAttachment("dados/politicas_inventario.csv").csv({typed: true})
+fcpAno = FileAttachment("dados/editais_fcp_distrito_ano.csv").csv({typed: true})
+fcpEd = FileAttachment("dados/editais_fcp_edicoes.csv").csv({typed: true})
+fcp10 = FileAttachment("dados/editais_fcp_10a.csv").csv({typed: true})
+nomeArea = ({1: "Área 1 (menos vulnerável)", 2: "Área 2", 3: "Área 3 (periferia)", 4: "Área 4 (centro vulnerável)"})
+corArea = ({domain: Object.values(nomeArea), range: ["#9ecae1", "#fdae6b", "#e6550d", "#756bb1"]})
+polBase = {
+  const c = new Map(cnpjDist.map(d => [String(d.distrito), d]));
+  return pol.map(d => {
+    const e = c.get(String(d.distrito)) ?? {};
+    return {...d, distrito: String(d.distrito), pop: e.pop, nucleo: e.ativos_nucleo, nucleo_mil: e.por_mil_hab_nucleo,
+            pct_mei_nucleo: e.pct_mei_nucleo, area: nomeArea[d.area_fomento_periferia]};
+  });
+}
+```
 
-**Inventário previsto (só fontes públicas):**
+**Mapa das políticas**
 
-- Cultura: casas de cultura, bibliotecas, teatros e centros culturais; Pontos de Cultura; VAI; programas de fomento; PROMAC.
-- Educação: CEUs.
-- Desenvolvimento econômico e trabalho: Adesampa e programas de empreendedorismo.
-- Inovação e tecnologia: Fab Labs.
-- Turismo e eventos: Virada Cultural e carnaval de rua.
-- Orçamento: execução por ação e território (SOF), quando houver regionalização.
+```{ojs}
+//| echo: false
+indicadoresPol = new Map([
+  ["Equipamentos culturais da SMC", "smc_total"],
+  ["CEUs (SME)", "ceu"],
+  ["Fab Labs (SMIT)", "fab_lab"],
+  ["Telecentros (SMIT)", "telecentro"],
+  ["Teias – coworking público (Adesampa)", "teia"],
+  ["Atendimento ao empreendedor (Adesampa)", "adesampa_atendimento"],
+  ["Atrativos turísticos (SMTUR)", "atrativos_turisticos"],
+  ["Equip. culturais de outras esferas", "outras_esferas_cultura"],
+  ["Projetos do Fomento à Periferia 2016–2023", "fcp_projetos_2016_2023"],
+  ["Valor do Fomento à Periferia 2016–2023 (R$)", "fcp_valor_2016_2023"],
+  ["Bens tombados (lotes)", "bens_tombados_lotes"]
+])
+viewof indPol = Inputs.select(indicadoresPol, {label: "Política", value: "smc_total"})
+viewof escalaPol = Inputs.radio(new Map([["Por 100 mil habitantes", "pc"], ["Total", "abs"]]), {label: "Medida", value: "pc"})
+viewof nivelPol = Inputs.radio(new Map([["Distrito", "distrito"], ["Subprefeitura", "subprefeitura"]]), {label: "Nível", value: "distrito"})
+viewof verArea = Inputs.toggle({label: "Ver áreas da Lei de Fomento à Periferia", value: false})
+```
 
-**Análise prevista:** densidade de equipamentos e de editais por distrito × estoque, aberturas e MEI; comparação antes e depois da chegada de um equipamento; controles por população e renda.
+```{ojs}
+//| echo: false
+polTerr = {
+  if (nivelPol === "distrito") return polBase.map(d => ({...d, chave: d.distrito, rotulo: `${d.nome} (${d.subprefeitura})`}));
+  return d3.rollups(polBase, v => ({chave: v[0].subprefeitura, rotulo: v[0].subprefeitura, subprefeitura: v[0].subprefeitura,
+      regiao: v[0].regiao, pop: d3.sum(v, d => d.pop), nucleo: d3.sum(v, d => d.nucleo),
+      ...Object.fromEntries([...indicadoresPol.values()].map(k => [k, d3.sum(v, d => d[k])]))}), d => d.subprefeitura)
+    .map(([, o]) => o);
+}
+valPol = d => escalaPol === "pc" ? (d.pop ? d[indPol] / d.pop * 1e5 : null) : d[indPol]
+mapaPol = new Map(polTerr.map(d => [d.chave, d]))
+Plot.plot({
+  width: 640, height: 780,
+  projection: {type: "mercator", domain: geoDist},
+  color: verArea
+    ? {...corArea, type: "ordinal", legend: true}
+    : {type: "quantile", n: 5, scheme: "Purples", legend: true, unknown: "#f2f2f2", tickFormat: fmt1,
+       label: escalaPol === "pc" ? "por 100 mil hab." : "total"},
+  marks: [
+    Plot.geo(verArea ? geoDist : (nivelPol === "distrito" ? geoDist : geoSub), {
+      fill: f => {
+        if (verArea) return polBase.find(d => d.distrito === String(f.properties.distrito))?.area;
+        const d = mapaPol.get(nivelPol === "distrito" ? String(f.properties.distrito) : f.properties.subprefeitura);
+        const v = d ? valPol(d) : null; return v > 0 ? v : null;
+      },
+      stroke: "white", strokeWidth: 0.4,
+      title: f => {
+        const d = mapaPol.get(nivelPol === "distrito" || verArea ? String(f.properties.distrito) : f.properties.subprefeitura)
+          ?? polTerr.find(x => x.subprefeitura === f.properties.subprefeitura);
+        if (!d) return "";
+        return `${d.rotulo}\n${[...indicadoresPol].find(([, v]) => v === indPol)[0]}: ${fmt(d[indPol])}` +
+          (d.pop ? `\nPor 100 mil hab.: ${fmt2(d[indPol] / d.pop * 1e5)}` : "") + (d.area ? `\n${d.area}` : "");
+      }
+    }),
+    Plot.geo(geoSub, {stroke: "#333", strokeWidth: 0.8})
+  ]
+})
+```
 
-**Cuidados:** causalidade reversa (a política vai aonde a cultura já está); falácia ecológica; endereço residencial dos MEI.
+```{ojs}
+//| echo: false
+{
+  const linhas = polTerr.map(d => ({...(nivelPol === "distrito" ? {Distrito: d.nome} : {}), Subprefeitura: d.subprefeitura,
+    ...(nivelPol === "distrito" ? {"Área da Lei de Fomento": d.area} : {}), População: d.pop,
+    Total: d[indPol], "Por 100 mil hab.": d.pop ? d[indPol] / d.pop * 1e5 : null, "Empresas do núcleo": d.nucleo}))
+    .sort((a, b) => d3.descending(a["Por 100 mil hab."], b["Por 100 mil hab."]));
+  return html`${Inputs.table(linhas, {rows: 10, format: {População: fmt, Total: fmt1, "Por 100 mil hab.": fmt2, "Empresas do núcleo": fmt}})}
+    ${baixar(pol, "politicas_distrito.csv", "Baixar CSV completo (todas as políticas por distrito)")}`;
+}
+```
+
+**Quem recebe o quê: participação de cada área da Lei de Fomento à Periferia**
+
+```{ojs}
+//| echo: false
+partArea = {
+  const g = d3.groups(polBase, d => d.area);
+  const tot = k => d3.sum(polBase, d => d[k]);
+  const itens = [["pop", "População"], ["smc_total", "Equipamentos SMC"], ["ceu", "CEUs"],
+                 ["outras_esferas_cultura", "Equip. de outras esferas"], ["fcp_projetos_2016_2023", "Projetos do Fomento à Periferia"],
+                 ["nucleo", "Empresas do núcleo"]];
+  return g.flatMap(([area, v]) => itens.map(([k, rot]) => ({area, item: rot, pct: d3.sum(v, d => d[k]) / tot(k) * 100})));
+}
+Plot.plot({
+  height: 330, marginBottom: 50, marginLeft: 45,
+  fx: {label: null, domain: Object.values(nomeArea)},
+  x: {axis: null, domain: ["População", "Equipamentos SMC", "CEUs", "Equip. de outras esferas", "Projetos do Fomento à Periferia", "Empresas do núcleo"]},
+  y: {label: "% do total da cidade", grid: true},
+  color: {legend: true, domain: ["População", "Equipamentos SMC", "CEUs", "Equip. de outras esferas", "Projetos do Fomento à Periferia", "Empresas do núcleo"],
+          range: ["#bdbdbd", "#b35806", "#e08214", "#8073ac", "#1a9850", "#2166ac"]},
+  marks: [Plot.barY(partArea, {fx: "area", x: "item", y: "pct", fill: "item", title: d => `${d.area}\n${d.item}: ${fmt1(d.pct)}%`}), Plot.ruleY([0])]
+})
+```
+
+::: {.nota}
+Áreas definidas pela Lei 16.496/2016 com a renda domiciliar do Censo 2010. A Área 3 (periferia) recebe a maior parte dos recursos do programa.
+:::
+
+**Fomento à Cultura da Periferia: projetos selecionados por ano e área**
+
+```{ojs}
+//| echo: false
+fcpAnoArea = {
+  const a = new Map(polBase.map(d => [d.distrito, d.area]));
+  return d3.rollups(fcpAno, v => d3.sum(v, d => d.projetos), d => d.ano, d => a.get(String(d.distrito)))
+    .flatMap(([ano, xs]) => xs.map(([area, n]) => ({ano, area, projetos: n})));
+}
+Plot.plot({
+  height: 280, marginLeft: 45,
+  x: {label: null, tickFormat: d => String(d)},
+  y: {label: "projetos", grid: true},
+  color: {...corArea, legend: true},
+  marks: [Plot.barY(fcpAnoArea, {x: "ano", y: "projetos", fill: "area", title: d => `${d.ano} · ${d.area}: ${fmt1(d.projetos)}`}), Plot.ruleY([0])]
+})
+```
+
+```{ojs}
+//| echo: false
+html`${Inputs.table(fcpEd.map(d => ({Edição: d.edicao + "ª", Ano: String(d.ano), Projetos: d.projetos, "Valor (R$ milhões)": d.valor / 1e6})),
+  {layout: "auto", format: {"Valor (R$ milhões)": fmt1}})}
+  <p class="nota">10ª edição (2025): 30 projetos, R$ 13,4 milhões — a lista final traz só área e macrorregião, não o distrito.</p>
+  ${baixar(fcpAno, "fomento_periferia_distrito_ano_2016_2023.csv")} ${baixar(fcp10, "fomento_periferia_10a_edicao.csv", "Baixar CSV (10ª edição)")}`
+```
+
+**Políticas × empresas culturais, distrito a distrito**
+
+```{ojs}
+//| echo: false
+viewof xPol = Inputs.select(indicadoresPol, {label: "Eixo X (por 100 mil hab.)", value: "smc_total"})
+viewof yPol = Inputs.select(new Map([["Empresas do núcleo por mil hab.", "nucleo_mil"], ["% MEI no núcleo", "pct_mei_nucleo"]]), {label: "Eixo Y"})
+```
+
+```{ojs}
+//| echo: false
+{
+  const pts = polBase.filter(d => d.pop).map(d => ({...d, x: d[xPol] / d.pop * 1e5, y: d[yPol]}));
+  const rank = a => { const s = a.map((v, i) => [v, i]).sort((p, q) => p[0] - q[0]); const r = Array(a.length);
+    for (let i = 0; i < s.length;) { let j = i; while (j + 1 < s.length && s[j + 1][0] === s[i][0]) j++;
+      for (let k = i; k <= j; k++) r[s[k][1]] = (i + j) / 2; i = j + 1; } return r; };
+  const ok = pts.filter(d => d.x != null && d.y != null);
+  const pearson = (a, b) => { const ma = d3.mean(a), mb = d3.mean(b);
+    const n = d3.sum(a, (v, i) => (v - ma) * (b[i] - mb)); const da = Math.sqrt(d3.sum(a, v => (v - ma) ** 2)), db = Math.sqrt(d3.sum(b, v => (v - mb) ** 2));
+    return da && db ? n / (da * db) : null; };
+  const rho = pearson(rank(ok.map(d => d.x)), rank(ok.map(d => d.y)));
+  return html`${Plot.plot({
+    height: 380, marginLeft: 55,
+    x: {label: "por 100 mil habitantes", type: "symlog", grid: true},
+    y: {label: null, grid: true},
+    color: {...corArea, legend: true},
+    marks: [Plot.dot(pts, {x: "x", y: "y", fill: "area", r: 5, stroke: "white", title: d => `${d.nome}\nX: ${fmt2(d.x)}\nY: ${fmt1(d.y)}\n${d.area}`})]
+  })}<p class="nota">Correlação de Spearman entre os 96 distritos: ρ = ${rho == null ? "—" : fmt2(rho)}. Cada ponto é um distrito; a cor mostra a área da Lei de Fomento.</p>`;
+}
+```
+
+**Inventário completo**
+
+```{ojs}
+//| echo: false
+viewof secPol = Inputs.select(["Todas", ...new Set(inv.map(d => d.secretaria))], {label: "Secretaria"})
+viewof buscaPol = Inputs.search(inv.filter(d => secPol === "Todas" || d.secretaria === secPol), {placeholder: "Buscar por nome, tipo ou distrito"})
+```
+
+```{ojs}
+//| echo: false
+html`${Inputs.table(buscaPol.map(d => ({Secretaria: d.secretaria, Política: d.politica, Tipo: d.tipo, Esfera: d.esfera, Nome: d.nome,
+  Situação: d.status, "Inaugurado em": d.ano_inauguracao ? String(d.ano_inauguracao) : "", Distrito: d.nome_distrito, Subprefeitura: d.subprefeitura})), {rows: 12})}
+  ${baixar(buscaPol, "politicas_inventario.csv", "Baixar CSV (itens filtrados)")}`
+```
+
+::: {.nota}
+Ainda fora do inventário, por falta de dado aberto por território: VAI e demais editais da SMC, Virada Cultural, carnaval de rua, PROMAC e orçamento regionalizado da cultura. Nomes de pessoas que aparecem nas listas oficiais não são usados.
+:::
 
 ## Dados
 
@@ -379,6 +561,11 @@ Todos os arquivos abaixo são agregados de fontes públicas. Baixe-os e reuse co
 | [cnpj_serie_subprefeitura.csv](dados/cnpj_serie_subprefeitura.csv) | Aberturas e ativos por subprefeitura, 2010–2025 | Receita Federal |
 | [cnpj_serie_municipio.csv](dados/cnpj_serie_municipio.csv) | Aberturas e ativos no município, 2010–2025 | Receita Federal |
 | [cnpj_cobertura.csv](dados/cnpj_cobertura.csv) | Cobertura do georreferenciamento | Elaboração própria |
+| [politicas_distrito.csv](dados/politicas_distrito.csv) | Políticas culturais e correlatas por distrito | SMC, GeoSampa, elaboração própria |
+| [politicas_inventario.csv](dados/politicas_inventario.csv) | Inventário item a item (equipamentos e unidades) | SMC, GeoSampa |
+| [politicas_smc_chegadas.csv](dados/politicas_smc_chegadas.csv) | Inaugurações de equipamentos da SMC por distrito e ano | SMC |
+| [editais_fcp_distrito_ano.csv](dados/editais_fcp_distrito_ano.csv) | Fomento à Periferia: projetos e valor por distrito e ano, 2016–2023 | SMC (transparência do programa) |
+| [editais_fcp_edicoes.csv](dados/editais_fcp_edicoes.csv) · [editais_fcp_10a.csv](dados/editais_fcp_10a.csv) | Fomento à Periferia por edição e 10ª edição por área | SMC |
 | [distritos.geojson](dados/distritos.geojson) · [subprefeituras.geojson](dados/subprefeituras.geojson) | Limites simplificados | IBGE (Censo 2022), SMUL |
 
 **Como citar:** Farina, A. F. (2026). *Economia cultural e criativa da cidade de São Paulo: painel de dados abertos*. <https://micadw.github.io/dsa-economia-criativa-sp/>

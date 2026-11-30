@@ -17,6 +17,7 @@ import geopandas as gpd
 import pandas as pd
 
 from .config import pasta_dados
+from . import editais
 from .territorio_ouro import distritos
 
 WFS = "https://wfs.geosampa.prefeitura.sp.gov.br/geoserver/ows"
@@ -171,8 +172,13 @@ def montar() -> dict[str, pd.DataFrame]:
     resumo = (base.merge(resumo.reset_index(), on="distrito", how="left")
               .merge(tombados(dist), on="distrito", how="left")
               .merge(areas_fomento_periferia(dist), on="distrito", how="left"))
+    fcp = editais.montar()["total"].dropna(subset=["distrito"])
+    resumo = resumo.merge(fcp, on="distrito", how="left")
     num = resumo.columns.difference(["distrito", "nome", "subprefeitura", "regiao", "area_fomento_periferia"])
-    resumo[num] = resumo[num].fillna(0).astype(int)
+    inteiros = [c for c in num if not c.startswith("fcp_")]
+    resumo[inteiros] = resumo[inteiros].fillna(0).astype(int)
+    resumo["fcp_projetos_2016_2023"] = resumo["fcp_projetos_2016_2023"].fillna(0).round(2)
+    resumo["fcp_valor_2016_2023"] = resumo["fcp_valor_2016_2023"].fillna(0).round(2)
 
     # chegada de equipamentos da SMC por distrito e ano (para o antes/depois do Sprint 9)
     chegadas = (smc.dropna(subset=["ano_inauguracao", "distrito"])

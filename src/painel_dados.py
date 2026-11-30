@@ -29,6 +29,11 @@ COPIAS = {
     "cnpj_cobertura_territorial_202605.csv": "cnpj_cobertura.csv",
     "distritos_sp.geojson": "distritos.geojson",
     "subprefeituras_sp.geojson": "subprefeituras.geojson",
+    "politicas_distrito.csv": "politicas_distrito.csv",
+    "politicas_smc_chegadas_2000_2025.csv": "politicas_smc_chegadas.csv",
+    "editais_fcp_distrito_ano_2016_2023.csv": "editais_fcp_distrito_ano.csv",
+    "editais_fcp_edicoes.csv": "editais_fcp_edicoes.csv",
+    "editais_fcp_10a_area_macroregiao.csv": "editais_fcp_10a.csv",
 }
 
 NOMES_GRUPO = {"nucleo": "Núcleo", "núcleo": "Núcleo", "criativa": "Criativa",
@@ -56,6 +61,11 @@ def preparar() -> list[str]:
     s = pd.read_csv(o / "cnpj_serie_distrito_2010_2025.csv", dtype={"distrito": str})
     s[["distrito", "grupo", "ano", "medida", "valor"]].to_csv(
         DESTINO / "cnpj_serie_distrito.csv", index=False)
+    # inventário de itens: sem status interno nem colunas redundantes
+    i = pd.read_csv(o / "politicas_inventario_itens.csv", dtype={"distrito": str})
+    i[["secretaria", "politica", "tipo", "esfera", "nome", "status", "ano_inauguracao",
+       "distrito", "nome_distrito", "subprefeitura", "regiao"]].to_csv(
+        DESTINO / "politicas_inventario.csv", index=False)
     return sorted(p.name for p in DESTINO.iterdir())
 
 

@@ -1,0 +1,206 @@
+distrito,ano,projetos,valor,nome,subprefeitura,regiao
+355030803,2020,1.5,491259.68,Anhanguera,Perus,Norte
+355030803,2021,1.0,314742.0,Anhanguera,Perus,Norte
+355030803,2022,1.0,384447.55,Anhanguera,Perus,Norte
+355030803,2023,1.0,419667.37,Anhanguera,Perus,Norte
+355030805,2023,1.0,397800.0,Artur Alvim,Penha,Leste
+355030810,2016,1.0,300000.0,Brás,Mooca,Leste
+355030810,2023,1.0,418050.0,Brás,Mooca,Leste
+355030811,2016,2.0,509861.0,Brasilândia,Freguesia/Brasilândia,Norte
+355030811,2017,1.0,303280.0,Brasilândia,Freguesia/Brasilândia,Norte
+355030811,2018,2.0,464722.5,Brasilândia,Freguesia/Brasilândia,Norte
+355030811,2019,1.5,435240.0,Brasilândia,Freguesia/Brasilândia,Norte
+355030811,2020,1.0,327090.0,Brasilândia,Freguesia/Brasilândia,Norte
+355030811,2021,3.0,993623.6,Brasilândia,Freguesia/Brasilândia,Norte
+355030811,2023,1.0,416180.0,Brasilândia,Freguesia/Brasilândia,Norte
+355030812,2020,1.0,195000.0,Butantã,Butantã,Oeste
+355030812,2022,1.0,372134.48,Butantã,Butantã,Oeste
+355030813,2016,1.0,288555.0,Cachoeirinha,Casa Verde/Cachoeirinha,Norte
+355030817,2016,1.0,285840.0,Campo Limpo,Campo Limpo,Sul
+355030817,2017,4.0,1004934.0,Campo Limpo,Campo Limpo,Sul
+355030817,2019,3.7,1023044.6,Campo Limpo,Campo Limpo,Sul
+355030817,2020,1.0,341710.0,Campo Limpo,Campo Limpo,Sul
+355030817,2021,1.0,372121.0,Campo Limpo,Campo Limpo,Sul
+355030817,2022,1.0,384000.0,Campo Limpo,Campo Limpo,Sul
+355030817,2023,1.0,375030.0,Campo Limpo,Campo Limpo,Sul
+355030819,2017,1.0,240000.0,Capão Redondo,Campo Limpo,Sul
+355030819,2019,0.2,45476.0,Capão Redondo,Campo Limpo,Sul
+355030819,2020,1.0,190968.1,Capão Redondo,Campo Limpo,Sul
+355030819,2022,1.0,384440.0,Capão Redondo,Campo Limpo,Sul
+355030819,2023,1.0,368040.0,Capão Redondo,Campo Limpo,Sul
+355030821,2019,1.0,331068.45,Casa Verde,Casa Verde/Cachoeirinha,Norte
+355030822,2016,1.0,300000.0,Cidade Ademar,Cidade Ademar,Sul
+355030822,2017,1.0,306538.49,Cidade Ademar,Cidade Ademar,Sul
+355030822,2018,0.33,103892.66,Cidade Ademar,Cidade Ademar,Sul
+355030822,2019,1.0,296360.0,Cidade Ademar,Cidade Ademar,Sul
+355030822,2020,2.0,513307.0,Cidade Ademar,Cidade Ademar,Sul
+355030822,2021,0.5,185490.0,Cidade Ademar,Cidade Ademar,Sul
+355030822,2022,3.0,1073190.0,Cidade Ademar,Cidade Ademar,Sul
+355030823,2016,1.0,297807.6,Cidade Dutra,Capela do Socorro,Sul
+355030823,2018,0.33,104900.0,Cidade Dutra,Capela do Socorro,Sul
+355030823,2019,0.83,204828.83,Cidade Dutra,Capela do Socorro,Sul
+355030823,2022,0.33,128000.0,Cidade Dutra,Capela do Socorro,Sul
+355030824,2022,1.0,384447.55,Cidade Lider,Itaquera,Leste
+355030825,2016,1.0,299920.0,Cidade Tiradentes,Cidade Tiradentes,Leste
+355030825,2017,1.0,102548.0,Cidade Tiradentes,Cidade Tiradentes,Leste
+355030825,2018,0.5,157145.0,Cidade Tiradentes,Cidade Tiradentes,Leste
+355030825,2019,3.0,961988.45,Cidade Tiradentes,Cidade Tiradentes,Leste
+355030825,2021,0.17,62032.75,Cidade Tiradentes,Cidade Tiradentes,Leste
+355030825,2022,1.0,340974.66,Cidade Tiradentes,Cidade Tiradentes,Leste
+355030825,2023,3.0,1228650.0,Cidade Tiradentes,Cidade Tiradentes,Leste
+355030827,2020,0.5,170220.0,Cursino,Ipiranga,Sul
+355030828,2016,1.0,299120.0,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+355030828,2017,2.0,522275.0,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+355030828,2018,1.0,315290.0,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+355030828,2019,1.0,330350.0,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+355030828,2022,1.0,384447.55,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+355030828,2023,2.0,834420.0,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+355030829,2016,1.0,299996.0,Freguesia do Ó,Freguesia/Brasilândia,Norte
+355030829,2019,0.5,105000.0,Freguesia do Ó,Freguesia/Brasilândia,Norte
+355030829,2022,2.0,768850.0,Freguesia do Ó,Freguesia/Brasilândia,Norte
+355030829,2023,1.0,418160.0,Freguesia do Ó,Freguesia/Brasilândia,Norte
+355030830,2017,1.0,293846.0,Grajaú,Capela do Socorro,Sul
+355030830,2018,3.67,1154081.41,Grajaú,Capela do Socorro,Sul
+355030830,2019,2.03,581144.83,Grajaú,Capela do Socorro,Sul
+355030830,2020,6.0,1967313.96,Grajaú,Capela do Socorro,Sul
+355030830,2021,1.5,536989.0,Grajaú,Capela do Socorro,Sul
+355030830,2022,4.83,1651282.55,Grajaú,Capela do Socorro,Sul
+355030830,2023,2.0,839246.0,Grajaú,Capela do Socorro,Sul
+355030831,2018,0.5,157145.0,Guaianases,Guaianases,Leste
+355030831,2019,1.0,331068.0,Guaianases,Guaianases,Leste
+355030831,2021,0.17,62032.75,Guaianases,Guaianases,Leste
+355030831,2022,1.0,384375.0,Guaianases,Guaianases,Leste
+355030831,2023,2.0,694840.0,Guaianases,Guaianases,Leste
+355030833,2021,0.17,62032.75,Iguatemi,São Mateus,Leste
+355030833,2022,1.0,153322.0,Iguatemi,São Mateus,Leste
+355030834,2018,0.5,95830.0,Ipiranga,Ipiranga,Sul
+355030834,2020,1.5,511905.5,Ipiranga,Ipiranga,Sul
+355030834,2021,1.0,372196.49,Ipiranga,Ipiranga,Sul
+355030836,2016,1.0,248960.0,Itaim Paulista,Itaim Paulista,Leste
+355030836,2020,1.0,341500.0,Itaim Paulista,Itaim Paulista,Leste
+355030836,2021,2.0,742980.0,Itaim Paulista,Itaim Paulista,Leste
+355030836,2022,1.0,372608.0,Itaim Paulista,Itaim Paulista,Leste
+355030836,2023,1.0,419667.37,Itaim Paulista,Itaim Paulista,Leste
+355030837,2020,1.0,341760.0,Itaquera,Itaquera,Leste
+355030837,2022,0.33,128086.67,Itaquera,Itaquera,Leste
+355030837,2023,3.0,1221747.37,Itaquera,Itaquera,Leste
+355030838,2017,1.0,303084.0,Jabaquara,Jabaquara,Sul
+355030838,2018,1.0,294080.0,Jabaquara,Jabaquara,Sul
+355030838,2020,1.0,341764.26,Jabaquara,Jabaquara,Sul
+355030838,2022,1.0,384447.55,Jabaquara,Jabaquara,Sul
+355030838,2023,2.0,797923.0,Jabaquara,Jabaquara,Sul
+355030839,2017,1.0,299767.72,Jaçanã,Jaçanã/Tremembé,Norte
+355030839,2021,1.0,317305.4,Jaçanã,Jaçanã/Tremembé,Norte
+355030839,2022,1.0,384000.0,Jaçanã,Jaçanã/Tremembé,Norte
+355030842,2016,1.0,165900.0,Jaraguá,Pirituba,Norte
+355030842,2018,1.0,314923.0,Jaraguá,Pirituba,Norte
+355030842,2019,1.0,331000.0,Jaraguá,Pirituba,Norte
+355030842,2020,2.0,674777.0,Jaraguá,Pirituba,Norte
+355030842,2021,3.0,1073466.49,Jaraguá,Pirituba,Norte
+355030842,2022,2.0,768209.0,Jaraguá,Pirituba,Norte
+355030842,2023,4.0,1668094.74,Jaraguá,Pirituba,Norte
+355030843,2016,1.0,300000.0,Jardim Ângela,M'Boi Mirim,Sul
+355030843,2017,1.0,299237.0,Jardim Ângela,M'Boi Mirim,Sul
+355030843,2018,2.0,546441.0,Jardim Ângela,M'Boi Mirim,Sul
+355030843,2019,1.2,376476.0,Jardim Ângela,M'Boi Mirim,Sul
+355030843,2021,2.0,736380.0,Jardim Ângela,M'Boi Mirim,Sul
+355030843,2022,2.0,658417.69,Jardim Ângela,M'Boi Mirim,Sul
+355030843,2023,3.0,1255787.0,Jardim Ângela,M'Boi Mirim,Sul
+355030844,2019,1.0,217888.0,Jardim Helena,São Miguel,Leste
+355030844,2021,3.0,1076254.0,Jardim Helena,São Miguel,Leste
+355030844,2023,1.0,410590.0,Jardim Helena,São Miguel,Leste
+355030846,2016,1.0,300000.0,Jardim São Luís,M'Boi Mirim,Sul
+355030846,2018,2.0,430750.52,Jardim São Luís,M'Boi Mirim,Sul
+355030846,2019,1.5,472170.0,Jardim São Luís,M'Boi Mirim,Sul
+355030846,2020,1.0,154353.0,Jardim São Luís,M'Boi Mirim,Sul
+355030846,2021,2.0,636332.0,Jardim São Luís,M'Boi Mirim,Sul
+355030846,2022,3.0,917862.0,Jardim São Luís,M'Boi Mirim,Sul
+355030846,2023,1.0,410000.0,Jardim São Luís,M'Boi Mirim,Sul
+355030847,2016,1.0,300000.0,José Bonifácio,Itaquera,Leste
+355030847,2017,1.0,303680.0,José Bonifácio,Itaquera,Leste
+355030847,2018,1.0,315290.0,José Bonifácio,Itaquera,Leste
+355030847,2020,1.0,341764.26,José Bonifácio,Itaquera,Leste
+355030849,2023,1.0,152400.0,Liberdade,Sé,Centro
+355030852,2018,1.0,314750.0,Marsilac,Parelheiros,Sul
+355030855,2017,1.0,300000.0,Parelheiros,Parelheiros,Sul
+355030855,2018,0.67,208792.66,Parelheiros,Parelheiros,Sul
+355030855,2019,2.33,534563.33,Parelheiros,Parelheiros,Sul
+355030855,2020,1.0,341360.0,Parelheiros,Parelheiros,Sul
+355030855,2021,1.0,356000.0,Parelheiros,Parelheiros,Sul
+355030855,2022,2.83,961762.55,Parelheiros,Parelheiros,Sul
+355030858,2022,1.0,347300.0,Pedreira,Cidade Ademar,Sul
+355030858,2023,1.0,419000.0,Pedreira,Cidade Ademar,Sul
+355030859,2016,2.0,595430.0,Penha,Penha,Leste
+355030859,2017,2.0,608520.0,Penha,Penha,Leste
+355030859,2019,1.0,150000.0,Penha,Penha,Leste
+355030859,2022,3.0,1148362.3,Penha,Penha,Leste
+355030860,2020,1.0,264900.0,Perdizes,Lapa,Oeste
+355030861,2016,1.0,300000.0,Perus,Perus,Norte
+355030861,2017,1.0,267250.0,Perus,Perus,Norte
+355030861,2019,2.0,661229.82,Perus,Perus,Norte
+355030861,2020,0.5,170875.0,Perus,Perus,Norte
+355030861,2021,2.0,744392.98,Perus,Perus,Norte
+355030861,2022,1.0,384447.0,Perus,Perus,Norte
+355030863,2017,1.0,305000.0,Pirituba,Pirituba,Norte
+355030863,2018,2.0,589280.0,Pirituba,Pirituba,Norte
+355030863,2019,1.0,252601.0,Pirituba,Pirituba,Norte
+355030863,2020,1.0,340180.0,Pirituba,Pirituba,Norte
+355030863,2021,2.0,744299.4,Pirituba,Pirituba,Norte
+355030864,2020,2.0,682093.17,Ponte Rasa,Ermelino Matarazzo,Leste
+355030865,2016,1.0,284975.0,Raposo Tavares,Butantã,Oeste
+355030865,2021,1.0,372170.0,Raposo Tavares,Butantã,Oeste
+355030865,2023,2.0,836420.0,Raposo Tavares,Butantã,Oeste
+355030866,2022,1.0,384400.0,República,Sé,Centro
+355030867,2020,0.5,170220.0,Rio Pequeno,Butantã,Oeste
+355030868,2016,1.0,299660.0,Sacomã,Ipiranga,Sul
+355030868,2018,0.5,95830.0,Sacomã,Ipiranga,Sul
+355030868,2019,1.0,330000.0,Sacomã,Ipiranga,Sul
+355030868,2020,0.5,170848.5,Sacomã,Ipiranga,Sul
+355030868,2021,1.0,372196.4,Sacomã,Ipiranga,Sul
+355030870,2023,1.0,403150.0,Santana,Santana/Tucuruvi,Norte
+355030871,2019,0.2,45476.0,Santo Amaro,Santo Amaro,Sul
+355030871,2020,1.0,291482.0,Santo Amaro,Santo Amaro,Sul
+355030871,2023,1.0,419120.0,Santo Amaro,Santo Amaro,Sul
+355030873,2016,2.0,599928.0,São Mateus,São Mateus,Leste
+355030873,2019,1.0,294800.0,São Mateus,São Mateus,Leste
+355030873,2021,0.17,62032.75,São Mateus,São Mateus,Leste
+355030873,2023,1.0,300000.0,São Mateus,São Mateus,Leste
+355030874,2016,2.0,599359.0,São Miguel,São Miguel,Leste
+355030874,2017,2.0,363626.0,São Miguel,São Miguel,Leste
+355030874,2021,2.0,650856.49,São Miguel,São Miguel,Leste
+355030874,2022,1.0,384000.0,São Miguel,São Miguel,Leste
+355030874,2023,2.0,839267.37,São Miguel,São Miguel,Leste
+355030875,2021,0.17,62032.75,São Rafael,São Mateus,Leste
+355030876,2017,2.0,546963.9,Sapopemba,Sapopemba,Leste
+355030876,2018,1.0,257115.4,Sapopemba,Sapopemba,Leste
+355030876,2019,1.0,331000.0,Sapopemba,Sapopemba,Leste
+355030876,2020,2.0,665770.0,Sapopemba,Sapopemba,Leste
+355030876,2022,3.0,897857.55,Sapopemba,Sapopemba,Leste
+355030878,2017,1.0,306215.0,Sé,Sé,Centro
+355030878,2018,1.0,314900.0,Sé,Sé,Centro
+355030879,2016,1.0,300000.0,Socorro,Capela do Socorro,Sul
+355030881,2016,1.0,299942.08,Tremembé,Jaçanã/Tremembé,Norte
+355030881,2017,1.0,306298.19,Tremembé,Jaçanã/Tremembé,Norte
+355030881,2018,1.0,314412.8,Tremembé,Jaçanã/Tremembé,Norte
+355030883,2016,1.0,299928.0,Vila Andrade,Campo Limpo,Sul
+355030886,2018,1.0,266050.0,Vila Guilherme,Vila Maria/Vila Guilherme,Norte
+355030886,2019,1.0,291670.0,Vila Guilherme,Vila Maria/Vila Guilherme,Norte
+355030886,2021,1.0,371920.0,Vila Guilherme,Vila Maria/Vila Guilherme,Norte
+355030886,2022,0.5,110312.0,Vila Guilherme,Vila Maria/Vila Guilherme,Norte
+355030886,2023,2.0,838660.0,Vila Guilherme,Vila Maria/Vila Guilherme,Norte
+355030887,2022,0.33,128086.67,Vila Jacuí,São Miguel,Leste
+355030889,2016,1.0,281320.6,Vila Maria,Vila Maria/Vila Guilherme,Norte
+355030889,2017,1.0,179855.0,Vila Maria,Vila Maria/Vila Guilherme,Norte
+355030889,2019,1.0,324120.0,Vila Maria,Vila Maria/Vila Guilherme,Norte
+355030889,2022,0.5,110312.0,Vila Maria,Vila Maria/Vila Guilherme,Norte
+355030891,2018,1.0,314500.0,Vila Matilde,Penha,Leste
+355030891,2019,1.0,330320.0,Vila Matilde,Penha,Leste
+355030892,2020,1.0,341520.0,Vila Medeiros,Vila Maria/Vila Guilherme,Norte
+355030892,2023,2.0,739182.2,Vila Medeiros,Vila Maria/Vila Guilherme,Norte
+355030896,2016,1.0,299871.4,Lajeado,Guaianases,Leste
+355030896,2017,1.0,306500.0,Lajeado,Guaianases,Leste
+355030896,2018,1.0,315290.0,Lajeado,Guaianases,Leste
+355030896,2020,1.0,341698.0,Lajeado,Guaianases,Leste
+355030896,2021,1.17,374202.75,Lajeado,Guaianases,Leste
+355030896,2022,0.33,128086.67,Lajeado,Guaianases,Leste
+355030896,2023,1.0,419158.0,Lajeado,Guaianases,Leste

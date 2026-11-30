@@ -26,6 +26,9 @@ As áreas (Consumo, Cultura, Mídias, Tecnologia) seguem a proposta da Firjan. N
 | Censo 2022 (IBGE) | Informalidade por atividade e população por distrito | 2022 |
 | CNPJ (Receita Federal) | Estabelecimentos, MEI, datas de abertura e baixa | retrato de maio/2026 |
 | PIB dos Municípios (IBGE) | PIB da cidade | 2015–2023 |
+| Cadastro de equipamentos da SMC | Equipamentos culturais municipais e ano de inauguração | 2025 |
+| GeoSampa (PMSP) | CEUs, Fab Labs, telecentros, Adesampa, turismo, tombados, áreas da Lei 16.496/2016 | 2025–2026 |
+| Fomento à Cultura da Periferia (SMC) | Projetos selecionados por distrito (planilha de transparência) e lista da 10ª edição | 2016–2025 |
 
 Os microdados vêm dos portais oficiais e da [Base dos Dados](https://basedosdados.org).
 
@@ -43,10 +46,11 @@ Os microdados vêm dos portais oficiais e da [Base dos Dados](https://basedosdad
 - Baixas em lote da Receita podem concentrar num só ano fechamentos ocorridos antes.
 - Estabelecimento não é emprego nem renda: um CNPJ pode ter zero ou mil pessoas.
 - O PIB estimado é uma aproximação, não uma conta satélite oficial.
+- Na aba de políticas, os cruzamentos são associações entre distritos, não efeitos.
 
 ## Privacidade
 
-Nenhum dado individual é publicado. MEI aparecem só em totais. Células com 1 a 4 estabelecimentos ficam em branco.
+Nenhum dado individual é publicado. MEI aparecem só em totais. Células com 1 a 4 estabelecimentos ficam em branco. Das listas de editais, que trazem nomes de proponentes, o estudo guarda só contagens e valores por território; a camada de responsáveis legais do GeoSampa não é usada.
 
 ## Reprodução
 
