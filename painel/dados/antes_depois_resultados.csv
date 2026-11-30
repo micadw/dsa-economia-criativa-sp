@@ -1,0 +1,25 @@
+politica,politica_rotulo,desfecho,desfecho_rotulo,fe_ano_area,did,ep,p,ic95_inf,ic95_sup,media_pre_tratados,efeito_pct,p_pretendencia,n_tratados,n_controles
+spcine,Sala do Circuito Spcine,nucleo_10k,Aberturas no núcleo por 10 mil hab.,False,-1.2775,0.6505,0.0528,-2.5524,-0.0025,6.7379,-18.9593,0.3409,19,68
+spcine,Sala do Circuito Spcine,nucleo_10k,Aberturas no núcleo por 10 mil hab.,True,-0.1364,0.288,0.6369,-0.7009,0.4281,6.7379,-2.0247,0.1461,19,68
+spcine,Sala do Circuito Spcine,pct_nucleo,% do núcleo nas aberturas totais,False,0.1426,0.1852,0.4435,-0.2204,0.5055,3.7854,3.7661,0.0082,19,68
+spcine,Sala do Circuito Spcine,pct_nucleo,% do núcleo nas aberturas totais,True,-0.0245,0.1275,0.8483,-0.2744,0.2255,3.7854,-0.6463,0.0318,19,68
+spcine,Sala do Circuito Spcine,criativa_10k,Aberturas na criativa por 10 mil hab.,False,-0.8596,0.3433,0.0142,-1.5324,-0.1867,4.3886,-19.5863,0.5615,19,68
+spcine,Sala do Circuito Spcine,criativa_10k,Aberturas na criativa por 10 mil hab.,True,-0.3356,0.2131,0.1189,-0.7532,0.082,4.3886,-7.6469,0.8365,19,68
+spcine,Sala do Circuito Spcine,ampliada_10k,Aberturas na ampliada por 10 mil hab.,False,-1.1337,0.4317,0.0102,-1.9798,-0.2876,4.4936,-25.2292,0.8323,19,68
+spcine,Sala do Circuito Spcine,ampliada_10k,Aberturas na ampliada por 10 mil hab.,True,-0.2902,0.3085,0.3495,-0.8949,0.3145,4.4936,-6.4582,0.8389,19,68
+equip_smc,Novo equipamento cultural da SMC,nucleo_10k,Aberturas no núcleo por 10 mil hab.,False,-0.8597,0.9421,0.364,-2.7062,0.9868,6.0818,-14.1358,0.4903,11,78
+equip_smc,Novo equipamento cultural da SMC,nucleo_10k,Aberturas no núcleo por 10 mil hab.,True,0.0524,0.4332,0.904,-0.7966,0.9014,6.0818,0.8611,0.3136,11,78
+equip_smc,Novo equipamento cultural da SMC,pct_nucleo,% do núcleo nas aberturas totais,False,0.0958,0.2459,0.6977,-0.3861,0.5777,3.0201,3.1721,0.6601,11,78
+equip_smc,Novo equipamento cultural da SMC,pct_nucleo,% do núcleo nas aberturas totais,True,-0.0116,0.1539,0.9399,-0.3132,0.2899,3.0201,-0.3853,0.5106,11,78
+equip_smc,Novo equipamento cultural da SMC,criativa_10k,Aberturas na criativa por 10 mil hab.,False,-0.3257,0.5161,0.5297,-1.3373,0.686,7.2492,-4.4924,0.6618,11,78
+equip_smc,Novo equipamento cultural da SMC,criativa_10k,Aberturas na criativa por 10 mil hab.,True,-0.1808,0.267,0.5,-0.7041,0.3424,7.2492,-2.4945,0.5835,11,78
+equip_smc,Novo equipamento cultural da SMC,ampliada_10k,Aberturas na ampliada por 10 mil hab.,False,1.4114,2.7769,0.6125,-4.0313,6.8542,7.0125,20.1271,0.5535,11,78
+equip_smc,Novo equipamento cultural da SMC,ampliada_10k,Aberturas na ampliada por 10 mil hab.,True,0.3622,1.3523,0.7894,-2.2883,3.0128,7.0125,5.1652,0.3333,11,78
+fcp,Primeiro projeto do Fomento à Periferia,nucleo_10k,Aberturas no núcleo por 10 mil hab.,False,-1.1605,0.3363,0.001,-1.8197,-0.5013,3.9474,-29.3996,0.3905,46,17
+fcp,Primeiro projeto do Fomento à Periferia,nucleo_10k,Aberturas no núcleo por 10 mil hab.,True,-0.201,0.2222,0.3694,-0.6366,0.2347,3.9474,-5.0907,0.7584,46,17
+fcp,Primeiro projeto do Fomento à Periferia,pct_nucleo,% do núcleo nas aberturas totais,False,0.1296,0.123,0.296,-0.1114,0.3706,2.8063,4.6175,0.6726,46,17
+fcp,Primeiro projeto do Fomento à Periferia,pct_nucleo,% do núcleo nas aberturas totais,True,0.1123,0.1141,0.3289,-0.1113,0.3358,2.8063,4.0001,0.9948,46,17
+fcp,Primeiro projeto do Fomento à Periferia,criativa_10k,Aberturas na criativa por 10 mil hab.,False,-0.3771,0.2461,0.1305,-0.8595,0.1053,2.828,-13.3358,0.0616,46,17
+fcp,Primeiro projeto do Fomento à Periferia,criativa_10k,Aberturas na criativa por 10 mil hab.,True,-0.0682,0.2435,0.7803,-0.5454,0.409,2.828,-2.4115,0.2482,46,17
+fcp,Primeiro projeto do Fomento à Periferia,ampliada_10k,Aberturas na ampliada por 10 mil hab.,False,-0.2532,0.3541,0.4774,-0.9473,0.441,2.4481,-10.3412,0.2767,46,17
+fcp,Primeiro projeto do Fomento à Periferia,ampliada_10k,Aberturas na ampliada por 10 mil hab.,True,-0.0354,0.3003,0.9065,-0.6239,0.5531,2.4481,-1.4458,0.1937,46,17

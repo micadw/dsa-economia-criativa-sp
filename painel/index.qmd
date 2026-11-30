@@ -520,6 +520,51 @@ viewof yPol = Inputs.select(new Map([["Empresas do núcleo por mil hab.", "nucle
 }
 ```
 
+**Antes e depois da chegada**
+
+Diferenças em diferenças escalonadas e empilhadas, com pesos corretivos: cada distrito que recebeu a política é comparado com distritos que nunca a receberam, quatro anos antes e cinco depois. Os pontos mostram a diferença em relação ao ano anterior à chegada.
+
+```{ojs}
+//| echo: false
+adRes = FileAttachment("dados/antes_depois_resultados.csv").csv({typed: true})
+adES = FileAttachment("dados/antes_depois_event_study.csv").csv({typed: true})
+viewof polAD = Inputs.radio(new Map([["Sala do Circuito Spcine (2016)", "spcine"], ["Novo equipamento da SMC (2012–2021)", "equip_smc"],
+  ["1º projeto do Fomento à Periferia (2016–2021)", "fcp"]]), {label: "Política", value: "spcine"})
+viewof yAD = Inputs.select(new Map([["Aberturas no núcleo por 10 mil hab.", "nucleo_10k"], ["% do núcleo nas aberturas totais", "pct_nucleo"],
+  ["Aberturas na criativa por 10 mil hab.", "criativa_10k"], ["Aberturas na ampliada por 10 mil hab.", "ampliada_10k"]]), {label: "Desfecho"})
+viewof feAD = Inputs.radio(new Map([["Só distritos da mesma área da Lei de Fomento (principal)", true], ["Todos os distritos", false]]), {label: "Comparação", value: true})
+```
+
+```{ojs}
+//| echo: false
+{
+  const es = adES.filter(d => d.politica === polAD && d.desfecho === yAD && String(d.fe_ano_area).toLowerCase() === String(feAD));
+  const r = adRes.find(d => d.politica === polAD && d.desfecho === yAD && String(d.fe_ano_area).toLowerCase() === String(feAD));
+  return html`${Plot.plot({
+    height: 320, marginLeft: 55,
+    x: {label: "anos desde a chegada", ticks: d3.range(-4, 6)},
+    y: {label: "diferença em relação a t = −1", grid: true},
+    marks: [
+      Plot.ruleY([0], {stroke: "#333"}), Plot.ruleX([-0.5], {stroke: "#999", strokeDasharray: "3,3"}),
+      Plot.ruleX(es, {x: "rel", y1: "ic95_inf", y2: "ic95_sup", stroke: "#b35806", strokeWidth: 2}),
+      Plot.dot(es, {x: "rel", y: "coef", fill: "#b35806", r: 4, title: d => `t = ${d.rel}\n${fmt2(d.coef)} (IC 95%: ${fmt2(d.ic95_inf)} a ${fmt2(d.ic95_sup)})`})
+    ]
+  })}
+  <p><strong>Diferença média depois da chegada:</strong> ${fmt2(r.did)} (IC 95%: ${fmt2(r.ic95_inf)} a ${fmt2(r.ic95_sup)}; p = ${fmt2(r.p)}),
+  ou ${fmt1(r.ic95_inf / r.media_pre_tratados * 100)}% a ${fmt1(r.ic95_sup / r.media_pre_tratados * 100)}% da média anterior dos tratados.
+  ${r.n_tratados} distritos tratados e ${r.n_controles} de comparação. Teste de tendências paralelas antes da chegada: p = ${fmt2(r.p_pretendencia)}.</p>`;
+}
+```
+
+::: {.nota}
+Na comparação principal, nenhuma das três políticas mostra mudança nas aberturas de empresas culturais depois da chegada. Comparando com todos os distritos, aparecem quedas, mas elas surgem também nas atividades não culturais: é efeito de composição (as políticas foram para a periferia). As políticas não foram desenhadas para abrir empresas; efeitos sobre público, coletivos e trabalho informal não aparecem no CNPJ.
+:::
+
+```{ojs}
+//| echo: false
+baixar(adRes, "antes_depois_resultados.csv", "Baixar CSV (todas as estimativas)")
+```
+
 **Inventário completo**
 
 ```{ojs}
@@ -566,6 +611,7 @@ Todos os arquivos abaixo são agregados de fontes públicas. Baixe-os e reuse co
 | [politicas_smc_chegadas.csv](dados/politicas_smc_chegadas.csv) | Inaugurações de equipamentos da SMC por distrito e ano | SMC |
 | [editais_fcp_distrito_ano.csv](dados/editais_fcp_distrito_ano.csv) | Fomento à Periferia: projetos e valor por distrito e ano, 2016–2023 | SMC (transparência do programa) |
 | [editais_fcp_edicoes.csv](dados/editais_fcp_edicoes.csv) · [editais_fcp_10a.csv](dados/editais_fcp_10a.csv) | Fomento à Periferia por edição e 10ª edição por área | SMC |
+| [antes_depois_resultados.csv](dados/antes_depois_resultados.csv) · [antes_depois_event_study.csv](dados/antes_depois_event_study.csv) | Estimativas de antes e depois (DiD empilhado) | Elaboração própria |
 | [distritos.geojson](dados/distritos.geojson) · [subprefeituras.geojson](dados/subprefeituras.geojson) | Limites simplificados | IBGE (Censo 2022), SMUL |
 
 **Como citar:** Farina, A. F. (2026). *Economia cultural e criativa da cidade de São Paulo: painel de dados abertos*. <https://micadw.github.io/dsa-economia-criativa-sp/>

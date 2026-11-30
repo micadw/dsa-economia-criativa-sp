@@ -12,3 +12,10 @@
 - Retrato do CNPJ: maio/2026 (último gratuito na Base dos Dados). Série 2010–2025 reconstruída por data de início e data de situação cadastral.
 - Saídas públicas: MEI só em totais; células de 1 a 4 suprimidas; sem pontos individuais.
 - CEP sem coordenada fica em `sem_distrito` (6% do núcleo; 7% do total).
+
+## 2026-11-30 — Antes e depois (Sprint 9)
+
+- DiD escalonado empilhado com pesos corretivos (Wing, Freedman e Hollingsworth, 2024); janela −4..+5; controles nunca tratados; FE distrito×bloco e ano×bloco.
+- Especificação principal: FE ano×área da Lei 16.496/2016×bloco (compara distritos de renda parecida). Sem ela, o resultado reflete composição (sinal igual em atividades não culturais).
+- Desfecho em CNPJ sem supressão só no cálculo; saídas publicam apenas coeficientes.
+- Fomento à Periferia: amostra restrita às Áreas 2 e 3.

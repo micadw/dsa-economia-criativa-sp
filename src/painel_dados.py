@@ -34,6 +34,8 @@ COPIAS = {
     "editais_fcp_distrito_ano_2016_2023.csv": "editais_fcp_distrito_ano.csv",
     "editais_fcp_edicoes.csv": "editais_fcp_edicoes.csv",
     "editais_fcp_10a_area_macroregiao.csv": "editais_fcp_10a.csv",
+    "antes_depois_resultados.csv": "antes_depois_resultados.csv",
+    "antes_depois_event_study.csv": "antes_depois_event_study.csv",
 }
 
 NOMES_GRUPO = {"nucleo": "Núcleo", "núcleo": "Núcleo", "criativa": "Criativa",
