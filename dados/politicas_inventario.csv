@@ -1,0 +1,950 @@
+secretaria,politica,tipo,esfera,nome,status,ano_inauguracao,distrito,nome_distrito,subprefeitura,regiao
+SMC,Equipamento cultural municipal,Outro,Municipal,Edifício Sampaio Moreira,Em funcionamento,1924.0,355030878,Sé,Sé,Centro
+SMC,Equipamento cultural municipal,Outro,Municipal,Auditório Conpresp,Em funcionamento,1924.0,355030878,Sé,Sé,Centro
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca do Núcleo de Gestão Documental do Departamento do Patrimônio Histórico,Em funcionamento,2018.0,355030878,Sé,Sé,Centro
+SMC,Equipamento cultural municipal,Outro,Municipal,Central Técnica - Canindé,Em funcionamento,,355030856,Pari,Mooca,Leste
+SMC,Equipamento cultural municipal,Outro,Municipal,Arquivo Histórico Municipal,Em funcionamento,,355030809,Bom Retiro,Sé,Centro
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca do Arquivo Histórico Municipal,Em funcionamento,,355030809,Bom Retiro,Sé,Centro
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Edifício Ramos de Azevedo,Em funcionamento,1920.0,355030809,Bom Retiro,Sé,Centro
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Edifício Anexo,Em funcionamento,1920.0,355030809,Bom Retiro,Sé,Centro
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Torre da Memória,Em funcionamento,1957.0,355030809,Bom Retiro,Sé,Centro
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Mário de Andrade,Em funcionamento,1925.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Hemeroteca da Biblioteca Mário de Andrade,Em funcionamento,2012.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Outro,Municipal, Auditório Rubens Borba de Moraes da BMA,Em funcionamento,1942.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro Cultural São Paulo - CCSP,Em funcionamento,1982.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Pública Municipal Louis Braille,Em funcionamento,1947.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Pública Municipal Sérgio Milliet,Em funcionamento,1982.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Sala de Leitura Infantil,Em funcionamento,,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Gibiteca Henfil,Em funcionamento,1991.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,"Acervos do Centro Cultural São Paulo (5 FUNDOS: Arquivo Multimeios,
+Coleção de Arte da Cidade,
+Núcleo Memória CCSP,
+Discoteca Oneyda Alvarenga,
+Acervo Histórico da Discoteca Oneyda Alvarenga)",Em funcionamento,1935.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Adoniran Barbosa,Em funcionamento,1982.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Jardel Filho,Em funcionamento,1982.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Teatro,Municipal,Espaço Cênico Ademar Guerra,Em funcionamento,2017.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala de Cinema SPCINE - Lima Barreto,Em funcionamento,2016.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala de Cinema SPCINE - Paulo Emílio,Em funcionamento,2016.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Teatro,Municipal,Theatro Municipal de São Paulo,Em funcionamento,1911.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Praça das Artes,Em funcionamento,2013.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Escola de arte,Municipal,Escola Municipal de Dança (EMD),Em funcionamento,1968.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Escola de arte,Municipal,Escola Municipal de Música (EMM),Em funcionamento,1969.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Museu do Theatro Municipal,Em funcionamento,1993.0,355030856,Pari,Mooca,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Adelpha Figueiredo,Em obras,1967.0,355030856,Pari,Mooca,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Affonso Taunay,Em funcionamento,1965.0,355030853,Mooca,Mooca,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Afonso Schmidt,Em funcionamento,1946.0,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Alceu Amoroso Lima,Em funcionamento,1981.0,355030862,Pinheiros,Pinheiros,Oeste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Álvares de Azevedo,Em funcionamento,1956.0,355030889,Vila Maria,Vila Maria/Vila Guilherme,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Álvaro Guerra,Em funcionamento,1955.0,355030802,Alto de Pinheiros,Pinheiros,Oeste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Amadeu Amaral,Em funcionamento,1966.0,355030827,Cursino,Ipiranga,Sul
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Aureliano Leite,Em funcionamento,1981.0,355030872,São Lucas,Vila Prudente,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Belmonte,Em funcionamento,1953.0,355030871,Santo Amaro,Santo Amaro,Sul
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Brito Broca,Em funcionamento,1965.0,355030895,São Domingos,Pirituba,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Camila Cerqueira César,Em funcionamento,1988.0,355030812,Butantã,Butantã,Oeste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Cassiano Ricardo,Em funcionamento,1954.0,355030880,Tatuapé,Mooca,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Castro Alves,Em funcionamento,1988.0,355030868,Sacomã,Ipiranga,Sul
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Chácara do Castelo,Em obras,1956.0,355030890,Vila Mariana,Vila Mariana,Sul
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Clarice Lispector,Em funcionamento,1950.0,355030848,Lapa,Lapa,Oeste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Cora Coralina,Em funcionamento,1966.0,355030831,Guaianases,Guaianases,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Érico Veríssimo,Em funcionamento,1985.0,355030842,Jaraguá,Pirituba,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Gilberto Freyre,Em funcionamento,1988.0,355030876,Sapopemba,Sapopemba,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Hans Christian Andersen,Em funcionamento,1952.0,355030880,Tatuapé,Mooca,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Helena Silveira,Em funcionamento,1988.0,355030817,Campo Limpo,Campo Limpo,Sul
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Jamil Almansur Haddad,Em funcionamento,1991.0,355030896,Lajeado,Guaianases,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca José Mauro de Vasconcelos,Em funcionamento,1991.0,355030839,Jaçanã,Jaçanã/Tremembé,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Jovina Rocha Álvares Pessoa,Em funcionamento,1982.0,355030805,Artur Alvim,Penha,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Lenyra Fraccaroli,Em funcionamento,1956.0,355030820,Carrão,Aricanduva/Formosa/Carrão,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Malba Tahan,Em funcionamento,1987.0,355030879,Socorro,Capela do Socorro,Sul
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Marcos Rey,Em funcionamento,1981.0,355030817,Campo Limpo,Campo Limpo,Sul
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Mário Schenberg,Em funcionamento,1953.0,355030848,Lapa,Lapa,Oeste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Menotti Del Picchia,Em funcionamento,1992.0,355030850,Limão,Casa Verde/Cachoeirinha,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Milton Santos,Em funcionamento,2001.0,355030824,Cidade Lider,Itaquera,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Monteiro Lobato,Em funcionamento,1936.0,355030826,Consolação,Sé,Centro
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Narbal Fontes,Em funcionamento,1954.0,355030870,Santana,Santana/Tucuruvi,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Nuto SantAnna,Em funcionamento,1957.0,355030870,Santana,Santana/Tucuruvi,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Padre José de Anchieta,Em funcionamento,1968.0,355030861,Perus,Perus,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Paulo Sérgio Duarte Milliet,Em funcionamento,1956.0,355030801,Água Rasa,Mooca,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Pedro Nava,Em funcionamento,1988.0,355030851,Mandaqui,Santana/Tucuruvi,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Prof. Arnaldo Magalhães Giácomo,Em funcionamento,1956.0,355030880,Tatuapé,Mooca,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Raimundo de Menezes,Em funcionamento,1980.0,355030874,São Miguel,São Miguel,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Raul Bopp,Em funcionamento,1961.0,355030849,Liberdade,Sé,Centro
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Ricardo Ramos,Em funcionamento,1956.0,355030893,Vila Prudente,Vila Prudente,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Roberto Santos,Em funcionamento,1953.0,355030834,Ipiranga,Ipiranga,Sul
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPcine - Roberto Santos,Em funcionamento,2016.0,355030834,Ipiranga,Ipiranga,Sul
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Rubens Borba de Moraes,Em funcionamento,1990.0,355030828,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Sérgio Buarque de Holanda,Em funcionamento,1981.0,355030837,Itaquera,Itaquera,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Sylvia Orthof,Em funcionamento,1981.0,355030882,Tucuruvi,Santana/Tucuruvi,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Thales Castanho de Andrade,Em funcionamento,1965.0,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Vicente de Carvalho,Em obras,1984.0,355030847,José Bonifácio,Itaquera,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Vicente Paulo Guimarães,Em funcionamento,1990.0,355030884,Vila Curuçá,Itaim Paulista,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Vinicius de Moraes,Em funcionamento,1984.0,355030847,José Bonifácio,Itaquera,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Viriato Corrêa,Em funcionamento,1952.0,355030890,Vila Mariana,Vila Mariana,Sul
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Bosque de leitura Parque Anhanguera,Em funcionamento,2007.0,355030803,Anhanguera,Perus,Norte
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Bosque de leitura Parque Cidade de Toronto,Em funcionamento,2009.0,355030895,São Domingos,Pirituba,Norte
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Bosque de leitura Parque do Carmo,Em funcionamento,2006.0,355030857,Parque do Carmo,Itaquera,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Bosque de leitura Parque do Trote,Em funcionamento,2011.0,355030886,Vila Guilherme,Vila Maria/Vila Guilherme,Norte
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Bosque de Leitura Parque Esportivo dos Trabalhadores,Fechado,2011.0,355030885,Vila Formosa,Aricanduva/Formosa/Carrão,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Parque Guarapiranga,Fechado,2012.0,355030846,Jardim São Luís,M'Boi Mirim,Sul
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Parque Ibirapuera,Fechado temporariamente,1983.0,355030832,Moema,Vila Mariana,Sul
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Parque Jardim da Luz,Fechado,2006.0,355030809,Bom Retiro,Sé,Centro
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Parque Lajeado,Fechado temporariamente,2011.0,355030896,Lajeado,Guaianases,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Parque Lions Club Tucuruvi,Em funcionamento,2010.0,355030882,Tucuruvi,Santana/Tucuruvi,Norte
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Parque Raposo Tavares,Em funcionamento,2010.0,355030865,Raposo Tavares,Butantã,Oeste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Parque Rodrigo de Gásperi,Fechado,2012.0,355030863,Pirituba,Pirituba,Norte
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Parque Santo Dias,Fechado,2009.0,355030819,Capão Redondo,Campo Limpo,Sul
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura André Vital,Fechado,2006.0,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Butantã,Fechado temporariamente,2011.0,355030802,Alto de Pinheiros,Pinheiros,Oeste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Carolina Maria de Jesus,Fechado,2008.0,355030855,Parelheiros,Parelheiros,Sul
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Graciliano Ramos,Fechado temporariamente,2009.0,355030830,Grajaú,Capela do Socorro,Sul
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Jardim Lapenna,Em funcionamento,2009.0,355030874,São Miguel,São Miguel,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Juscelino Kubitschek,Em funcionamento,2006.0,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Parque do Piqueri,Em funcionamento,1999.0,355030880,Tatuapé,Mooca,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Parque do Rodeio,Em funcionamento,2006.0,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Praça do Bambuzal,Fechado temporariamente,2008.0,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura São Mateus,Fechado temporariamente,2010.0,355030875,São Rafael,São Mateus,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Severino do Ramo,Fechado temporariamente,2011.0,355030836,Itaim Paulista,Itaim Paulista,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Tide Setúbal,Fechado,2012.0,355030874,São Miguel,São Miguel,Leste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura União dos Moradores do Parque Anhanguera,Fechado,2008.0,355030803,Anhanguera,Perus,Norte
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Vila Mara,Fechado,2008.0,355030844,Jardim Helena,São Miguel,Leste
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Polo Cultural e Criativo - Chácara do Jockey,Em funcionamento,2023.0,355030812,Butantã,Butantã,Oeste
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Parque Chácara do Jockey,Fechado temporariamente,2023.0,355030894,Vila Sônia,Butantã,Oeste
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Cidade Ademar,Em obras,2025.0,355030822,Cidade Ademar,Cidade Ademar,Sul
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal M'Boi Mirim,Em funcionamento,1984.0,355030846,Jardim São Luís,M'Boi Mirim,Sul
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Butantã,Em funcionamento,1992.0,355030812,Butantã,Butantã,Oeste
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Ipiranga  Chico Science,Em funcionamento,1991.0,355030834,Ipiranga,Ipiranga,Sul
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Freguesia do Ó  Salvador Ligabue,Em funcionamento,1992.0,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Brasilândia - Sônia Franieck,Em funcionamento,2009.0,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Santo Amaro Manoel Cardoso de Mendonça,Em funcionamento,1897.0,355030871,Santo Amaro,Santo Amaro,Sul
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Santo Amaro  Júlio Guerra (Antiga Casa Amarela),Em funcionamento,1928.0,355030871,Santo Amaro,Santo Amaro,Sul
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Vila Guilherme  Casarão,Em funcionamento,1924.0,355030886,Vila Guilherme,Vila Maria/Vila Guilherme,Norte
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Cora Coralina  (Hip Hop Sul),Em funcionamento,1992.0,355030871,Santo Amaro,Santo Amaro,Sul
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Cidade Tiradentes (Hip Hop Leste),Em funcionamento,1895.0,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Campo Limpo - Dora Nascimento,Em funcionamento,2014.0,355030817,Campo Limpo,Campo Limpo,Sul
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Guaianases  Richard David Manuel Junior,Em funcionamento,2017.0,355030831,Guaianases,Guaianases,Leste
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal São Miguel  Antônio Marcos,Em funcionamento,1992.0,355030874,São Miguel,São Miguel,Leste
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Tremembé,Em funcionamento,1928.0,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal  Itaim Paulista,Em funcionamento,1985.0,355030836,Itaim Paulista,Itaim Paulista,Leste
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal São Mateus,Em funcionamento,2014.0,355030873,São Mateus,São Mateus,Leste
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de CulturaMunicipal  Itaquera  Raul Seixas,Em funcionamento,1930.0,355030847,José Bonifácio,Itaquera,Leste
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal Parelheiros,Em funcionamento,2018.0,355030855,Parelheiros,Parelheiros,Sul
+SMC,Equipamento cultural municipal,Casa de Cultura,Municipal,Casa de Cultura Municipal São Rafael,Em funcionamento,2016.0,355030875,São Rafael,São Mateus,Leste
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal, Centro Cultural da Diversidade,Em funcionamento,2008.0,355030835,Itaim Bibi,Pinheiros,Oeste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Anne Frank,Em funcionamento,1946.0,355030835,Itaim Bibi,Pinheiros,Oeste
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Décio de Almeida Prado - Centro Cultural da Diversidade (CCD),Em funcionamento,2008.0,355030835,Itaim Bibi,Pinheiros,Oeste
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro Cultural Olido,Em funcionamento,2003.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Ponto/Bosque de leitura,Municipal,Ponto de leitura Olido,Em funcionamento,2008.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPcine - Cine Olido,Em funcionamento,2016.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Teatro,Municipal,Anfiteatro Sala Olido - Galeria Olido,Em funcionamento,1957.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Teatro,Municipal,Anfiteatro Sala Paissandu - Galeria Olido,Em funcionamento,1958.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro de Memória do Circo - Galeria Olido,Em funcionamento,2009.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro Cultural Grajaú - Palhaço Carequinha,Em funcionamento,2006.0,355030830,Grajaú,Capela do Socorro,Sul
+SMC,Equipamento cultural municipal,Teatro,Municipal,Sala de espetáculo do Centro Cultural Grajaú,Em funcionamento,2006.0,355030830,Grajaú,Capela do Socorro,Sul
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPcine - Cine Sabotage,Em funcionamento,2019.0,355030830,Grajaú,Capela do Socorro,Sul
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro Cultural Juventude - Ruth Cardoso,Em funcionamento,2006.0,355030813,Cachoeirinha,Casa Verde/Cachoeirinha,Norte
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Jayme Cortez,Em funcionamento,2006.0,355030813,Cachoeirinha,Casa Verde/Cachoeirinha,Norte
+SMC,Equipamento cultural municipal,Teatro,Municipal,Sala de espetáculo do Centro Cultural da Juventude ,Em funcionamento,2006.0,355030813,Cachoeirinha,Casa Verde/Cachoeirinha,Norte
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro de Formação Cultural Cidade Tiradentes (CFCCT),Em funcionamento,2012.0,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Maria Firmina dos Reis,Em funcionamento,2012.0,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro Cultural Penha,Em funcionamento,2012.0,355030859,Penha,Penha,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca José Paulo Paes,Em funcionamento,1970.0,355030859,Penha,Penha,Leste
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Martins Penna - Centro Cultural da Penha,Em funcionamento,1970.0,355030859,Penha,Penha,Leste
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro Cultural Santo Amaro,Em funcionamento,1965.0,355030871,Santo Amaro,Santo Amaro,Sul
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Prestes Maia,Em funcionamento,1965.0,355030871,Santo Amaro,Santo Amaro,Sul
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Leopoldo Froes - Centro Cultural Santo Amaro,Em funcionamento,1965.0,355030871,Santo Amaro,Santo Amaro,Sul
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro Cultural Vila Formosa,Em funcionamento,2016.0,355030885,Vila Formosa,Aricanduva/Formosa/Carrão,Leste
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Paulo Setúbal,Em funcionamento,1966.0,355030885,Vila Formosa,Aricanduva/Formosa/Carrão,Leste
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Zanoni Ferrite - Centro Cultural Vila Formosa,Em funcionamento,2010.0,355030885,Vila Formosa,Aricanduva/Formosa/Carrão,Leste
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro Cultural Vila Itororó,Em funcionamento,1922.0,355030807,Bela Vista,Sé,Centro
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro de Culturas Negras Jabaquara - Mãe Sylvia de Oxalá,Em funcionamento,1985.0,355030838,Jabaquara,Jabaquara,Sul
+SMC,Equipamento cultural municipal,Biblioteca,Municipal,Biblioteca Paulo Duarte,Em funcionamento,1985.0,355030838,Jabaquara,Jabaquara,Sul
+SMC,Equipamento cultural municipal,Teatro,Municipal,Sala de espetáculo do Centro de Culturas Negras Jabaquara,Em funcionamento,1980.0,355030838,Jabaquara,Jabaquara,Sul
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Centro de Referência da Dança,Em funcionamento,1938.0,355030866,República,Sé,Centro
+SMC,Equipamento cultural municipal,Escola de arte,Municipal,Escola Municipal de Iniciação Artísticas - EMIA Chácara das Flores,Em funcionamento,2023.0,355030836,Itaim Paulista,Itaim Paulista,Leste
+SMC,Equipamento cultural municipal,Escola de arte,Municipal,Escola Municipal de Iniciação Artísticas - EMIA Brasilândia,Em funcionamento,2022.0,355030811,Brasilândia,Freguesia/Brasilândia,Norte
+SMC,Equipamento cultural municipal,Escola de arte,Municipal,Escola Municipal de Iniciação Artísticas - EMIA Chácara do Jockey,Em funcionamento,2022.0,355030812,Butantã,Butantã,Oeste
+SMC,Equipamento cultural municipal,Escola de arte,Municipal,Escola Municipal de Iniciação Artísticas - EMIA Parelheiros,Em funcionamento,2024.0,355030855,Parelheiros,Parelheiros,Sul
+SMC,Equipamento cultural municipal,Escola de arte,Municipal,Escola Municipal de Iniciação Artísticas - EMIA Perus,Em funcionamento,2023.0,355030861,Perus,Perus,Norte
+SMC,Equipamento cultural municipal,Escola de arte,Municipal,Escola Municipal de Iniciação Artísticas - EMIA Jabaquara,Em funcionamento,1980.0,355030838,Jabaquara,Jabaquara,Sul
+SMC,Equipamento cultural municipal,Estúdio Criativo,Municipal,Estúdio Criativo da Juventude (Rede Daora) - Casa de Cultura Butantã,Em funcionamento,2023.0,355030812,Butantã,Butantã,Oeste
+SMC,Equipamento cultural municipal,Estúdio Criativo,Municipal,Estúdio Criativo da Juventude (Rede Daora) - Casa de Cultura Chico Science,Em funcionamento,2023.0,355030834,Ipiranga,Ipiranga,Sul
+SMC,Equipamento cultural municipal,Estúdio Criativo,Municipal,Estúdio Criativo da Juventude (Rede Daora) - Teatro Flávio Império,Em funcionamento,2023.0,355030818,Cangaiba,Penha,Leste
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Pavilhão das Culturas Brasileiras - PACUBRA,Em funcionamento,1954.0,355030832,Moema,Vila Mariana,Sul
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Capela do Morumbi,Em funcionamento,1912.0,355030854,Morumbi,Butantã,Oeste
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Casa do Grito,Em funcionamento,1844.0,355030834,Ipiranga,Ipiranga,Sul
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Mon. à Independência  Cripta Imperial,Fechado,1952.0,355030834,Ipiranga,Ipiranga,Sul
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Casa do Sertanista,Em funcionamento,,355030812,Butantã,Butantã,Oeste
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Casa do Bandeirante,Em funcionamento,,355030812,Butantã,Butantã,Oeste
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Chácara Lane,Em funcionamento,1906.0,355030826,Consolação,Sé,Centro
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Casa do Tatuapé,Em funcionamento,1668.0,355030880,Tatuapé,Mooca,Leste
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Sítio da Ressaca,Fechado,1719.0,355030838,Jabaquara,Jabaquara,Sul
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Solar da Marquesa de Santos,Em funcionamento,,355030878,Sé,Sé,Centro
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Casa da Imagem (Casa nº 1),Em funcionamento,,355030878,Sé,Sé,Centro
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Beco do Pinto,Em funcionamento,,355030878,Sé,Sé,Centro
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Casa do Modernista,Em funcionamento,1928.0,355030890,Vila Mariana,Vila Mariana,Sul
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Pavilhão Lucas Nogueira Garcez - OCA,Fechado temporariamente,1951.0,355030832,Moema,Vila Mariana,Sul
+SMC,Equipamento cultural municipal,Outro,Municipal,Auditório Ibirapuera,Em funcionamento,1950.0,355030832,Moema,Vila Mariana,Sul
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Sítio Morrinhos - Centro de Arqueologia,Fechado,1702.0,355030821,Casa Verde,Casa Verde/Cachoeirinha,Norte
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Centro de Arqueologia de São Paulo (CASP) do Departamento do Patrimônio Histórico   Sítio Morrinhos,Em obras,1702.0,355030821,Casa Verde,Casa Verde/Cachoeirinha,Norte
+SMC,Equipamento cultural municipal,Museu/Acervo,Municipal,Sítio Mirim,Em obras,,355030887,Vila Jacuí,São Miguel,Leste
+SMC,Equipamento cultural municipal,Centro Cultural,Municipal,Tendal da Lapa,Em funcionamento,1989.0,355030848,Lapa,Lapa,Oeste
+SMC,Equipamento cultural municipal,Teatro,Municipal,Sala de espetáculo do Tendal da Lapa,Em funcionamento,2010.0,355030848,Lapa,Lapa,Oeste
+SMC,Equipamento cultural municipal,Teatro,Municipal,Anfiteatro do Centro de Formação Cultural da Cidade de Tiradentes,Em funcionamento,2012.0,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPcine - Centro de Formação Cultural Cidade Tiradentes,Em funcionamento,2016.0,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Alfredo Mesquita,Em funcionamento,1988.0,355030870,Santana,Santana/Tucuruvi,Norte
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Arthur Azevedo,Em funcionamento,1952.0,355030853,Mooca,Mooca,Leste
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Cacilda Becker,Em funcionamento,1988.0,355030848,Lapa,Lapa,Oeste
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Flávio Império,Em funcionamento,1992.0,355030818,Cangaiba,Penha,Leste
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro João Caetano,Em obras,1952.0,355030890,Vila Mariana,Vila Mariana,Sul
+SMC,Equipamento cultural municipal,Teatro,Municipal,Teatro Paulo Eiró,Em funcionamento,1957.0,355030871,Santo Amaro,Santo Amaro,Sul
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU Arthur Alvim,Em funcionamento,2024.0,355030805,Artur Alvim,Penha,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU Barro Branco / Cidade Tiradentes,Em funcionamento,2024.0,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU Carrão/Tatuapé,Em funcionamento,2024.0,355030880,Tatuapé,Mooca,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU Freguesia do Ó,Em funcionamento,2024.0,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU Parque Do Carmo,Em funcionamento,2024.0,355030857,Parque do Carmo,Itaquera,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU Parque Novo Mundo - Leônidas da Silva,Em funcionamento,2024.0,355030889,Vila Maria,Vila Maria/Vila Guilherme,Norte
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU Pinheirinho DÁgua - Luiz Gama,Em funcionamento,2024.0,355030842,Jaraguá,Pirituba,Norte
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU São Miguel,Em funcionamento,2024.0,355030874,São Miguel,São Miguel,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU São Pedro / José Bonifácio,Em funcionamento,2024.0,355030847,José Bonifácio,Itaquera,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU Taipas,Em funcionamento,2024.0,355030811,Brasilândia,Freguesia/Brasilândia,Norte
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU Tremembé,Em funcionamento,2024.0,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Sala Especial SPCine - CEU Vila Alpina / Vila Prudente,Em funcionamento,2024.0,355030872,São Lucas,Vila Prudente,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Aricanduva,Em funcionamento,2016.0,355030824,Cidade Lider,Itaquera,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Butantã,Em funcionamento,2016.0,355030812,Butantã,Butantã,Oeste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Caminho do Mar,Em funcionamento,2016.0,355030838,Jabaquara,Jabaquara,Sul
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Feitiço da Vila,Em funcionamento,2016.0,355030819,Capão Redondo,Campo Limpo,Sul
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Jaçanã,Em funcionamento,2016.0,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Jambeiro,Em funcionamento,2016.0,355030837,Itaquera,Itaquera,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Meninos,Em funcionamento,2016.0,355030868,Sacomã,Ipiranga,Sul
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Parque Veredas,Em funcionamento,2016.0,355030836,Itaim Paulista,Itaim Paulista,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Paz,Em funcionamento,2016.0,355030811,Brasilândia,Freguesia/Brasilândia,Norte
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Perus,Em funcionamento,2016.0,355030861,Perus,Perus,Norte
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Quinta do Sol,Em funcionamento,2016.0,355030818,Cangaiba,Penha,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU São Rafael,Em funcionamento,2016.0,355030875,São Rafael,São Mateus,Leste
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Três Lagos,Em funcionamento,2016.0,355030830,Grajaú,Capela do Socorro,Sul
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Vila Atlântica,Em funcionamento,2016.0,355030895,São Domingos,Pirituba,Norte
+SMC,Equipamento cultural municipal,Sala de cinema (Circuito Spcine),Municipal,Salas Especiais SPcine - CEU Vila do Sol,Em funcionamento,2016.0,355030843,Jardim Ângela,M'Boi Mirim,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Biblioteca Eida Constantino,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Biblioteca IDB,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca Latino-Americana Victor Civita - Fundação Memorial da América Latina,,,355030806,Barra Funda,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,"Biblioteca do Museu das Favelas - CRIA (Centro de Referência, Pesquisa e Biblioteca das Favelas)",,,355030878,Sé,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Bibliotech da Fábrica de Cultura 4.0 Parque Belém,,,355030808,Belém,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca da Fabrica de Cultura da Brasilândia,,,355030811,Brasilândia,Freguesia/Brasilândia,Norte
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca e Midiateca do Centro de Referência do Futebol Brasileiro,,,355030860,Perdizes,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Bibliotech da Fábrica de Cultura 4.0 Vila Curuçá,,,355030884,Vila Curuçá,Itaim Paulista,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,BPE Biblioteca de São Paulo,,,355030870,Santana,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Biblioteca Sabesp,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca da Fábrica de Cultura do Jardim São Luís,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Etec de Artes - Biblioteca Rogério Caserta,,,355030870,Santana,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca MAS,,,355030869,Santa Cecília,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,CETESB - Biblioteca Prof. Dr. Lucas Nogueira Garcez,,,355030862,Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca da Fábrica de Cultura Capão Redondo,,,355030819,Capão Redondo,Campo Limpo,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Bibliotech da Fábrica de Cultural 4.0 Cidade Tiradentes,,,355030847,José Bonifácio,Itaquera,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Bibliotech da Fábrica de Cultural 4.0 Itaim Paulista,,,355030836,Itaim Paulista,Itaim Paulista,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Celso de Rui Beisiegel,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,BPE Parque Villa-Lobos,,,355030802,Alto de Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca Fábrica de Cultura Jaçanã,,,355030839,Jaçanã,Jaçanã/Tremembé,Norte
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca Paulo Mendes de Almeida,,,355030832,Moema,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Bibliotech da Fábrica de Cultura 4.0 Sapopemba,,,355030876,Sapopemba,Sapopemba,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Biblioteca Espaço Alana,,,355030844,Jardim Helena,São Miguel,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca Fatec Itaquera Prof. Miguel Reale,,,355030837,Itaquera,Itaquera,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,BC Caio Fernando Abreu,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Biblioteca Dona Edite,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Biblioteca Comunitária JAMAC,,,355030822,Cidade Ademar,Cidade Ademar,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Biblioteca Comunitária Luiza Erundina,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Biblioteca Comunitária de Heliópolis/UNAS,,,355030868,Sacomã,Ipiranga,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Clayton Moura,,,355030858,Pedreira,Cidade Ademar,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Biblioteca Arsenal da Esperança - BAE,,,355030853,Mooca,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Selecione,,,355030878,Sé,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Particular,Sanae Kato Hasui,,,355030822,Cidade Ademar,Cidade Ademar,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,EE MMDC,,,355030853,Mooca,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,ETEC Prof Aprigio Gonzaga,,,355030859,Penha,Penha,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca Etec Tiquatira,,,355030859,Penha,Penha,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Etec Jaraguá,,,355030842,Jaraguá,Pirituba,Norte
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Biblioteca ETEC Itaquera II,,,355030837,Itaquera,Itaquera,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Sala de Leitura - E.E. Pandiá Calógeras,,,355030853,Mooca,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Sala de Leitura - E.E. João Firmino de Campos,,,355030893,Vila Prudente,Vila Prudente,Leste
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Sala de Leitura - E.E. Profa. Eurydice Zerbini,,,355030868,Sacomã,Ipiranga,Sul
+Outras esferas,Equipamento cultural não municipal,Biblioteca,Estadual,Sala de Leitura - Tarsila do Amaral,,,355030822,Cidade Ademar,Cidade Ademar,Sul
+Outras esferas,Equipamento cultural não municipal,Centro Cultural,Federal,Complexo Cultural Funarte SP,,,355030869,Santa Cecília,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Centro Cultural,Estadual,Mundo do Circo,,,355030870,Santana,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINESYSTEM MORUMBI TOWN,,,355030883,Vila Andrade,Campo Limpo,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,EMPRESA SUPERCAP DE CINEMAS LTDA,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,COMPLEXO CINEMATOGRÁFICO MARABA,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,AQUARIUS CINEMATOGRAFICA LTDA,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,716 CINEMARK ARICANDUVA,,,355030824,Cidade Lider,Itaquera,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,687 CINEMARK SHOPPING D,,,355030856,Pari,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,710 CINEMARK SP MARKET,,,355030816,Campo Grande,Santo Amaro,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,727 CINEMARK VILLA LOBOS,,,355030802,Alto de Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,758 CINEMARK TUCURUVI,,,355030882,Tucuruvi,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,688 CINEMARK MARKET PLACE,,,355030871,Santo Amaro,Santo Amaro,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,705 CINEMARK CENTRAL PLAZA,,,355030893,Vila Prudente,Vila Prudente,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,UCI BRASIL - SHOPPING JARDIM SUL,,,355030883,Vila Andrade,Campo Limpo,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,721 CINEMARK HIGIENOPOLIS,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,714 CINEMARK INTERLAGOS,,,355030816,Campo Grande,Santo Amaro,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINE REPUBLICA IPIRANGA,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,SANTOS CINEMATOGRAFIA IPIRANGA,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINÉPOLIS ITAQUERA,,,355030837,Itaquera,Itaquera,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINE A CONTINENTAL,,,355030841,Jaguaré,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,682 CINEMARK CIDADE JARDIM,,,355030854,Morumbi,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINE ITAIM PAULISTA,,,355030836,Itaim Paulista,Itaim Paulista,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,2114 CINEMARK LAR CENTER,,,355030886,Vila Guilherme,Vila Maria/Vila Guilherme,Norte
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,RESERVA CULTURAL BELA VISTA,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,2119 CINEMARK CIDADE SÃO PAULO,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINE MARQUISE PAULISTA,,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINEPOLIS JK VIP,,,355030835,Itaim Bibi,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINEFLIX CANTAREIRA,,,355030842,Jaraguá,Pirituba,Norte
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,2110 CINEMARK TIETÊ PLAZA,,,355030863,Pirituba,Pirituba,Norte
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,715 CINEMARK ELDORADO,,,355030862,Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,PONTO ZEN EMPREENDIMENTOS S/S LTDA,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,INSTITUTO PAULISTA,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,2102 CINEMARK WEST PLAZA,,,355030806,Barra Funda,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,2132 CINEMARK SHOPPING IGUATEMI SP,,,355030862,Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,KINOPLEX PARQUE DA CIDADE,,,355030871,Santo Amaro,Santo Amaro,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,COMPLEXO CINEMATOGRÁFICO IBIRAPUERA,,,355030832,Moema,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,NUCLEO CINEMAS - JARDIM IGUATEMI,,,355030833,Iguatemi,São Mateus,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,MULTIPLEX CAMPO LIMPO,,,355030819,Capão Redondo,Campo Limpo,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,EMPRESA CINEMATOGRÁFICA LARGO DO AROUCHE,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINE BIJOU,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,UCI PLAZA SUL,,,355030827,Cursino,Ipiranga,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,662 CINEMARK SHOPPING RAPOSO TAVARES,,,355030865,Raposo Tavares,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,ASSOCIAÇÃO CULTURAL ARTÍSTICA DE HELIÓPOLIS E SACOMÃ,,,355030868,Sacomã,Ipiranga,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINÉPOLIS LARGO XIII,,,355030871,Santo Amaro,Santo Amaro,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINE LT3,,,355030860,Perdizes,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,ESPAÇO ITAÚ DE CINEMA AUGUSTA,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINESESC,,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINEMATOGRÁFICA SÃO PAULO LTDA - EPP,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Federal,CINE SEGALL,,,355030890,Vila Mariana,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,2103 CINEMARK MOOCA PLAZA SHOPPING,,,355030853,Mooca,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,GRUPOCINE LAPA,,,355030848,Lapa,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,UCI BRASIL - SANTANA PARQUE SHOPPING,,,355030851,Mandaqui,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CENTRO DE CULTURA BELAS ARTES CINEMA,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Estadual,CINUSP PAULO EMÍLIO,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINE DOM JOSÉ,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,711 CINEMARK TATUAPE,,,355030880,Tatuapé,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,684 CINEMARK SANTA CRUZ.,,,355030890,Vila Mariana,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,MOVIECOM PENHA,,,355030859,Penha,Penha,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,PSICADEIRO - SALA BEATRIZ SEGALL,,,355030835,Itaim Bibi,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINESALA,,,355030862,Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINESYSTEM FREI CANECA,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,690 CINEMARK BOULEVARD TATUAPÉ,,,355030880,Tatuapé,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,KINOPLEX ITAIM,,,355030835,Itaim Bibi,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Estadual,CINUSP MARIA ANTÔNIA,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,KINOPLEX VILA OLÍMPIA,,,355030835,Itaim Bibi,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINESYSTEM POMPEIA,,,355030806,Barra Funda,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINEPOLIS JARDIM PAMPLONA,,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CENTRO DA TERRA,,,355030860,Perdizes,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,UCI BRASIL - ANALIA FRANCO,,,355030885,Vila Formosa,Aricanduva/Formosa/Carrão,Leste
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,MATILHA CULTURAL,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINE-TEATRO DENOY DE OLIVEIRA,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,CINE PLAZA,,,355030871,Santo Amaro,Santo Amaro,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,723 CINEMARK PAULISTA,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,MOVIECOM BOAVISTA,,,355030871,Santo Amaro,Santo Amaro,Sul
+Outras esferas,Equipamento cultural não municipal,Sala de cinema,Particular,699 CINEMARK CENTER NORTE,,,355030886,Vila Guilherme,Vila Maria/Vila Guilherme,Norte
+Outras esferas,Equipamento cultural não municipal,Teatro,Estadual,Teatro Sérgio Cardoso,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Teatro,Estadual,Sala São Paulo,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Teatro,Estadual,Estação Motiva Cultural,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Teatro,Estadual,Theatro São Pedro,,,355030869,Santa Cecília,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Teatro,Estadual,Auditório Simon Bolivar,,,355030806,Barra Funda,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Teatro,Federal,Teatro de Arena Eugênio Kusnet,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Teatro,Estadual,Teatro Caetano de Campos,,,355030849,Liberdade,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Centro Cultural Banco do Brasil São Paulo,,,355030878,Sé,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Acervo Artístico-cultural dos Palácios do Governo do Estado de São Paulo - Palácio do Horto,,,355030851,Mandaqui,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Acervo Artístico-cultural dos Palácios do Governo do Estado de São Paulo - Palácio dos Bandeirantes,,,355030854,Morumbi,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Casa das Rosas,,,355030890,Vila Mariana,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Casa Guilherme de Almeida,,,355030860,Perdizes,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Casa Mário de Andrade,,,355030869,Santa Cecília,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Centro de Estudos e Memória do Teatro Paulista,,,355030870,Santana,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Coleção Entomológica de Referência - Universidade de São Paulo - USP,,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Memorial da América Latina,,,355030806,Barra Funda,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu da Diversidade Sexual,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu da Faculdade de Direito - Universidade de São Paulo,,,355030878,Sé,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu da Imagem e do Som - MIS - SP,,,355030862,Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu da Imigração,,,355030853,Mooca,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu de Arte Contemporânea da Universidade de São Paulo - MAC USP,,,355030832,Moema,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu de Arte Sacra de São Paulo - MAS,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu do Instituto Adolfo Lutz,,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu do Instituto Biológico,,,355030832,Moema,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu do Tribunal de Justiça de São Paulo,,,355030878,Sé,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu Florestal Octávio Vecchi,,,355030851,Mandaqui,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu Histórico Professor Carlos da Silva Lacaz - Faculdade de Medicina da Universidade de São Paulo,,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Paço das Artes Francisco Matarazzo Sobrinho,,,355030862,Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Parque Estadual Alberto Löfgren,,,355030851,Mandaqui,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Centro Histórico Cultural da Enfermagem Ibero Americana,,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu das Culturas Indígenas,,,355030806,Barra Funda,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu Geológico Valdemar Lefèvre,,,355030890,Vila Mariana,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Instituto Butantan - Museu de Saúde Pública Emílio Ribas,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Jardim Botânico de São Paulo,,,355030827,Cursino,Ipiranga,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu de Zoologia da Universidade de São Paulo - MZUSP,,,355030834,Ipiranga,Ipiranga,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu Penitenciário Paulista,,,355030870,Santana,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Parque Ecológico Guarapiranga,,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Parque Estadual do Jaraguá,,,355030842,Jaraguá,Pirituba,Norte
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu do Rio Tietê,,,355030818,Cangaiba,Penha,Leste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Parque Ecológico do Tietê,,,355030818,Cangaiba,Penha,Leste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Estação Pinacoteca,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Herbário do Departamento de Botânica (Universidade de São Paulo),,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Memorial da Resistência de São Paulo,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu da Educação e do Brinquedo - Universidade de São Paulo,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu da Farmácia - Universidade de São Paulo,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu Biológico - Instituto Butantan,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu da Vacina,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu de Microbiologia - Instituto Butantan,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu Histórico - Instituto Butantan,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Coleção de Artes Visuais/instituto de Estudos Brasileiros da Universidade de São Paulo,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu das Favelas,,,355030869,Santa Cecília,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu de Arqueologia e Etnologia da Universidade de São Paulo - MAE,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Parque Estadual da Serra da Cantareira - Núcleo Engordador,,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Pinacoteca de São Paulo (Pinacoteca da Luz),,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,PLANETA INSETO,,,355030832,Moema,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu da Língua Portuguesa,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu Memorial da Inclusão - Os Caminhos da Pessoa Com Deficiência,,,355030806,Barra Funda,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu do Futebol,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Parque Estadual da Serra da Cantareira - Núcleo Pedra Grande,,,355030870,Santana,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu Catavento,,,355030878,Sé,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu Afro Brasil Emanoel Araújo,,,355030832,Moema,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu Paulista da Universidade de São Paulo - Museu do Ipiranga,,,355030834,Ipiranga,Ipiranga,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Parque Estadual Fontes do Ipiranga,,,355030827,Cursino,Ipiranga,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu da Polícia Civil do Estado de São Paulo,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu de Anatomia Humana Professor Alfonso Bovero - Universidade de São Paulo,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu de Geociências da Universidade de São Paulo,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Laboratório de Demonstrações Físicas - Instituto de Física da Universidade de São Paulo,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Estadual,Museu de Anatomia Veterinária Professor Doutor Plínio Pinto e Silva - Faculdade de Medicina Veterinária e Zootecnia da USP,,,355030812,Butantã,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Federal,"Centro de Memória da 3.ª Região - Tribunal Regional Federal da 3.ª Região - ""Desembargador Federal Sérgio Nascimento""",,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Federal,Museu da Caixa Econômica Federal,,,355030878,Sé,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Federal,Museu Lasar Segall,,,355030890,Vila Mariana,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Federal,Museu de Anatomia Professor Renato Locchi - Universidade Federal de São Paulo,,,355030890,Vila Mariana,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Acervo Gaviões da Fiel - Tia Geni,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Acervo Histórico Irmã Beata Heinrich,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Casa  Museu Ema Klabin,,,355030862,Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Centro de Memória Dorina Nowill,,,355030890,Vila Mariana,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Centro de Memória Votorantim,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Centro de Referência Paulo Freire,,,355030848,Lapa,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Fundação Maria Luisa e Oscar Americano,,,355030854,Morumbi,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Instituto de Arte Contemporânea,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Instituto Lina Bo. e P. M. Bardi,,,355030854,Morumbi,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Instituto Museu e Biblioteca de Odontologia de São Paulo,,,355030870,Santana,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Itaú Numismática - Museu Herculano Pires,,,355030890,Vila Mariana,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,MASP - Museu de Arte de São Paulo Assis Chateaubriand,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Memorial da Imigração Judaica no Brasil,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,MIAU - Museu da Imprensa Automotiva,,,355030848,Lapa,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,MUB3 - Museu da Bolsa do Brasil,,,355030878,Sé,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu A Casa do Objeto Brasileiro,,,355030862,Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Belas Artes de São Paulo - MUBA,,,355030890,Vila Mariana,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Capela de São Miguel Arcanjo,,,355030874,São Miguel,São Miguel,Leste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Contemporâneo das Invenções,,,355030860,Perdizes,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu da Gastronomia Brasileira,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu da Lâmpada,,,355030815,Campo Belo,Santo Amaro,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu da Obra Salesiana no Brasil,,,355030869,Santa Cecília,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu da Santa Casa de São Paulo,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu da Sociedade Brasileira de Cirurgia Plástica Ivo Pitanguy,,,355030835,Itaim Bibi,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu de História da Medicina da Associação Paulista de Medicina,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu de História Natural do Colégio Dante Alighieri,,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu do Computador &amp; Futuro da Tecnologia,,,355030869,Santa Cecília,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,"Museu do Rádio, da Televisão e Novas Mídias",,,355030860,Perdizes,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu do Relógio Professor Dimas de Melo Pimenta,,,355030888,Vila Leopoldina,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu dos Óculos Gioconda Giannini,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Espírita de São Paulo,,,355030848,Lapa,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Memória do Bixiga,,,355030807,Bela Vista,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Paulo Machado de Carvalho - Museu do Futebol,,,355030806,Barra Funda,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Vicente de Azevedo,,,355030834,Ipiranga,Ipiranga,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Xingu,,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Instituto Moreira Salles - Centro Cultural,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu da Cultura - Pontifícia Universidade Católica de São Paulo,,,355030860,Perdizes,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu de Arte Brasileira - Fundação Armando Álvares Penteado,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Histórico da Imigração Japonesa no Brasil,,,355030849,Liberdade,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,"Museu de Arte Mágica, Ilusionismo, Prestidigitação e Ventriloquia João Peixoto dos Santos",,,355030876,Sapopemba,Sapopemba,Leste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Centro Pró-memória Hans Nobiling do Esporte Club Pinheiros,,,355030862,Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu da Energia de São Paulo,,,355030869,Santa Cecília,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Instituto Tomie Ohtake,,,355030862,Pinheiros,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Centro Cultural do Liceu de Artes e Ofícios de São Paulo,,,355030878,Sé,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Centro Pró-memória - Club Athlético Paulistano,,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Memorial Sport Club Corinthians Paulista,,,355030880,Tatuapé,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Abadia São Geraldo,,,355030894,Vila Sônia,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Judaico de São Paulo (MUJ),,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Anchieta,,,355030878,Sé,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Fundação José e Paulina Nemirovsky,,,355030806,Barra Funda,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Armando de Arruda Pereira,,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Leasowe Castle House,,,355030863,Pirituba,Pirituba,Norte
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu Histórico da Portuguesa - Associação Portuguesa de Desportos,,,355030856,Pari,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu de Arte Moderna de São Paulo - MAM,,,355030832,Moema,Vila Mariana,Sul
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Museu da Imaginação,,,355030848,Lapa,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Memorial do São Paulo Futebol Clube,,,355030854,Morumbi,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Centro Histórico do Hospital Albert Einstein,,,355030854,Morumbi,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Museu/Acervo,Particular,Centro de Memória Bunge,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,São Paulo Escola Superior de Teatro,,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU Vila Atlântica,,,355030895,São Domingos,Pirituba,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Polifonia Julio Prestes,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Acordes Amácio Mazzaropi,,,355030849,Liberdade,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Acordes CEU Cidade Dutra,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU Campo Limpo,,,355030817,Campo Limpo,Campo Limpo,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU Alvarenga,,,355030858,Pedreira,Cidade Ademar,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Polifonia Casa de Cultura da Penha,,,355030859,Penha,Penha,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Harmonia Brooklin,,,355030835,Itaim Bibi,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Godofredo Furtado (São Paulo),,,355030845,Jardim Paulista,Pinheiros,Oeste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Professor Milton da Silva Rodrigues (São Paulo),,,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Professor Sebastião de Souza Bueno (São Paulo),,,355030892,Vila Medeiros,Vila Maria/Vila Guilherme,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Renato Braga (São Paulo),,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Caetano de Campos (São Paulo),,,355030826,Consolação,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Professor Anísio Teixeira (São Paulo),,,355030847,José Bonifácio,Itaquera,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Rio Tiriassu,,,355030810,Brás,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Ruth Pistori,,,355030856,Pari,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Professora Maria Augusta de Avila (São Paulo),,,355030805,Artur Alvim,Penha,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Yervant Kissajikian (São Paulo),,,355030847,José Bonifácio,Itaquera,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Municipal  Derville Allegretti,,,355030870,Santana,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,São Paulo Escola Superior de Teatro,,,355030810,Brás,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Vila Curuçá,,,355030884,Vila Curuçá,Itaim Paulista,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Parque Belém,,,355030808,Belém,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Brasilândia,,,355030811,Brasilândia,Freguesia/Brasilândia,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Acordes CEU Jambeiro,,,355030847,José Bonifácio,Itaquera,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Acordes CCA Itaquera,,,355030857,Parque do Carmo,Itaquera,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU Butantã,,,355030867,Rio Pequeno,Butantã,Oeste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Adelaide Rosa Fernandes Machado de Souza (São Paulo),,,355030830,Grajaú,Capela do Socorro,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Professora Benedita Ribas F. Silveira (São Paulo),,,355030880,Tatuapé,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Ibrahim Nobre (São Paulo),,,355030816,Campo Grande,Santo Amaro,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Professor Mauro de Oliveira (São Paulo),,,355030860,Perdizes,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Bela Vista,,,355030808,Belém,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Governador Mário Covas CI,,,355030808,Belém,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Onix,,,355030808,Belém,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA São Paulo,,,355030808,Belém,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Vila Guilherme CI,,,355030808,Belém,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Jardim São Luís,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Escola de Música do Estado de São Paulo – Tom Jobim (EMESP),,,355030866,República,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU Meninos,,,355030868,Sacomã,Ipiranga,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU Quinta do Sol,,,355030818,Cangaiba,Penha,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU Vila do Sol,,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Municipal de Ensino Fundamental e Médio Vereador Antônio Sampaio (São Paulo),,,355030870,Santana,Santana/Tucuruvi,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Raul Cristiano Machado Cortez (São Paulo),,,355030848,Lapa,Lapa,Oeste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Tercio de Moraes Pereira (São Paulo),,,355030874,São Miguel,São Miguel,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Liceu Coração de Jesus (São Paulo),,,355030869,Santa Cecília,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Itaparica CIP,,,355030810,Brás,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA João do Pulo,,,355030889,Vila Maria,Vila Maria/Vila Guilherme,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Nova Vida,,,355030889,Vila Maria,Vila Maria/Vila Guilherme,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Ouro Preto,,,355030889,Vila Maria,Vila Maria/Vila Guilherme,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Topázio,,,355030810,Brás,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Itaim Paulista,,,355030836,Itaim Paulista,Itaim Paulista,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Acordes CEU Parque São Carlos,,,355030887,Vila Jacuí,São Miguel,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU Pêra Marmelo,,,355030842,Jaraguá,Pirituba,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Polifonia CEU Vila Curuçá,,,355030884,Vila Curuçá,Itaim Paulista,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Acordes CEU Caminho do Mar,,,355030838,Jabaquara,Jabaquara,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Chiquinha Gonzaga CI,,,355030853,Mooca,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Itaquera,,,355030837,Itaquera,Itaquera,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Juquiá,,,355030810,Brás,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Rio Paraná,,,355030810,Brás,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Rio Tâmisa,,,355030810,Brás,Mooca,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,CULTSP PRO – Edifício Oswald de Andrade,,,355030809,Bom Retiro,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,São Paulo Escola de Dança – Complexo Júlio Prestes,,,355030869,Santa Cecília,Sé,Centro
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Jaçanã,,,355030839,Jaçanã,Jaçanã/Tremembé,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Núcleo Taipas,,,355030842,Jaraguá,Pirituba,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Acordes CEU Parque Veredas,,,355030836,Itaim Paulista,Itaim Paulista,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU São Rafael,,,355030875,São Rafael,São Mateus,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Callia Maestro (São Paulo),,,355030823,Cidade Dutra,Capela do Socorro,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Deputado Raul Pilla (São Paulo),,,355030887,Vila Jacuí,São Miguel,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo CASA Pirituba,,,355030863,Pirituba,Pirituba,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Sapopemba,,,355030876,Sapopemba,Sapopemba,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Cidade Tiradentes,,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Capão Redondo,,,355030819,Capão Redondo,Campo Limpo,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Fábrica de Cultura Vila Nova Cachoeirinha,,,355030813,Cachoeirinha,Casa Verde/Cachoeirinha,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Acordes CEU Perus,,,355030861,Perus,Perus,Norte
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU Rosa da China,,,355030876,Sapopemba,Sapopemba,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU São Mateus,,,355030833,Iguatemi,São Mateus,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Melodia CEU Navegantes,,,355030830,Grajaú,Capela do Socorro,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Acordes CEU Inácio Monteiro,,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Acordes CEU Casa Blanca,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+Outras esferas,Equipamento cultural não municipal,Outro,Estadual,Polo Escola Estadual Professor Américo de Moura (São Paulo),,,355030893,Vila Prudente,Vila Prudente,Leste
+SME,CEU,CEU,Municipal,CEU (VILA DO SOL),,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SME,CEU,CEU,Municipal,CEU (PARQUE BOLOGNE),,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SME,CEU,CEU,Municipal,CEU (CHACARA SANTA MARIA),,,355030819,Capão Redondo,Campo Limpo,Sul
+SME,CEU,CEU,Municipal,CEU (JARDIM MODELO),,,355030819,Capão Redondo,Campo Limpo,Sul
+SME,CEU,CEU,Municipal,CEU (JARDIM ELEDY),,,355030817,Campo Limpo,Campo Limpo,Sul
+SME,CEU,CEU,Municipal,CEU (VILA DAS BELEZAS),,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+SME,CEU,CEU,Municipal,CEU (PIRAJUSSARA),,,355030817,Campo Limpo,Campo Limpo,Sul
+SME,CEU,CEU,Municipal,CEU (JARDIM PAULO VI),,,355030865,Raposo Tavares,Butantã,Oeste
+SME,CEU,CEU,Municipal,CEU (JARDIM ESMERALDA),,,355030867,Rio Pequeno,Butantã,Oeste
+SME,CEU,CEU,Municipal,CEU (JARAGUA),,,355030895,São Domingos,Pirituba,Norte
+SME,CEU,CEU,Municipal,CEU (JARDIM ANHANGUERA),,,355030803,Anhanguera,Perus,Norte
+SME,CEU,CEU,Municipal,"CEU (JARDIM SANTA LUCRECIA, JARDIM SANTA LUCRÉCIA)",,,355030842,Jaraguá,Pirituba,Norte
+SME,CEU,CEU,Municipal,CEU (VILA FANTON),,,355030861,Perus,Perus,Norte
+SME,CEU,CEU,Municipal,CEU (JARDIM NOVO PARELHEIROS),,,355030855,Parelheiros,Parelheiros,Sul
+SME,CEU,CEU,Municipal,CEU (JARDIM BELCITO),,,355030830,Grajaú,Capela do Socorro,Sul
+SME,CEU,CEU,Municipal,"CEU (CANTINHO DO CEU, CANTINHO DO CÉU)",,,355030830,Grajaú,Capela do Socorro,Sul
+SME,CEU,CEU,Municipal,CEU (VILA RUBI),,,355030823,Cidade Dutra,Capela do Socorro,Sul
+SME,CEU,CEU,Municipal,"CEU (CIDADE DUTRA, INTERLAGOS)",,,355030823,Cidade Dutra,Capela do Socorro,Sul
+SME,CEU,CEU,Municipal,CEU (BALNEARIO SAO FRANCISCO),,,355030858,Pedreira,Cidade Ademar,Sul
+SME,CEU,CEU,Municipal,CEU (VILA DO ENCONTRO),,,355030838,Jabaquara,Jabaquara,Sul
+SME,CEU,CEU,Municipal,CEU (PARQUE BRISTOL),,,355030868,Sacomã,Ipiranga,Sul
+SME,CEU,CEU,Municipal,CEU (JARDIM PARQUE MORUMBI),,,355030883,Vila Andrade,Campo Limpo,Sul
+SME,CEU,CEU,Municipal,"CEU (JAGUARE, JAGUARÉ)",,,355030841,Jaguaré,Lapa,Oeste
+SME,CEU,CEU,Municipal,CEU (PARQUE SAO LUIS),,,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+SME,CEU,CEU,Municipal,"CEU (BRASILANDIA, JARDIM PAULISTANO ZONA NORTE)",,,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+SME,CEU,CEU,Municipal,CEU (CONJUNTO RESIDENCIAL ELISIO TEIXEIRA LEI),,,355030842,Jaraguá,Pirituba,Norte
+SME,CEU,CEU,Municipal,CEU (JARDIM PARANA),,,355030811,Brasilândia,Freguesia/Brasilândia,Norte
+SME,CEU,CEU,Municipal,CEU (CONJUNTO CITY JARAGUA),,,355030842,Jaraguá,Pirituba,Norte
+SME,CEU,CEU,Municipal,CEU (SAO JOAO CLIMACO),,,355030868,Sacomã,Ipiranga,Sul
+SME,CEU,CEU,Municipal,CEU (JARDIM SAO ROBERTO),,,355030876,Sapopemba,Sapopemba,Leste
+SME,CEU,CEU,Municipal,CEU (SAO JOAO CLIMACO),,,355030868,Sacomã,Ipiranga,Sul
+SME,CEU,CEU,Municipal,CEU (IPIRANGA),,,355030868,Sacomã,Ipiranga,Sul
+SME,CEU,CEU,Municipal,CEU (JARDIM SAPOPEMBA),,,355030876,Sapopemba,Sapopemba,Leste
+SME,CEU,CEU,Municipal,CEU (JARDIM AVELINO),,,355030893,Vila Prudente,Vila Prudente,Leste
+SME,CEU,CEU,Municipal,CEU (PARQUE SANTO ANTONIO),,,355030804,Aricanduva,Aricanduva/Formosa/Carrão,Leste
+SME,CEU,CEU,Municipal,CEU (JARDIM NOSSA SENHORA DO CARMO),,,355030857,Parque do Carmo,Itaquera,Leste
+SME,CEU,CEU,Municipal,"CEU (JARDIM SANTA TERESINHA, JARDIM SANTA TEREZINHA, JARDIM SANTA)",,,355030824,Cidade Lider,Itaquera,Leste
+SME,CEU,CEU,Municipal,CEU (CONJUNTO HABITACIONAL PADRE JOSE DE ANCHIETA),,,355030805,Artur Alvim,Penha,Leste
+SME,CEU,CEU,Municipal,CEU (TATUAPE),,,355030880,Tatuapé,Mooca,Leste
+SME,CEU,CEU,Municipal,CEU (PARQUE VILA MARIA),,,355030889,Vila Maria,Vila Maria/Vila Guilherme,Norte
+SME,CEU,CEU,Municipal,CEU (VILA MOREIRA),,,355030859,Penha,Penha,Leste
+SME,CEU,CEU,Municipal,CEU (JARDIM SAO CARLOS ZONA LESTE),,,355030887,Vila Jacuí,São Miguel,Leste
+SME,CEU,CEU,Municipal,CEU (PARQUE CISPER),,,355030818,Cangaiba,Penha,Leste
+SME,CEU,CEU,Municipal,CEU (GUAPIRA),,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SME,CEU,CEU,Municipal,CEU (PARQUE CASA DE PEDRA),,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SME,CEU,CEU,Municipal,CEU (CONJUNTO PROMORAR RIO CLARO),,,355030875,São Rafael,São Mateus,Leste
+SME,CEU,CEU,Municipal,"CEU (JARDIM DA LARANJEIRA ZONA LESTE, JARDIM IGUATEMI)",,,355030833,Iguatemi,São Mateus,Leste
+SME,CEU,CEU,Municipal,CEU (PARQUE BOA ESPERANCA),,,355030833,Iguatemi,São Mateus,Leste
+SME,CEU,CEU,Municipal,CEU (CIDADE TIRADENTES),,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SME,CEU,CEU,Municipal,CEU (CONJUNTO HABITACIONAL BARRO BRANCO II),,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SME,CEU,CEU,Municipal,"CEU (COHAB INACIO MONTEIRO, CONJUNTO HABITACIONAL INACIO MONTEIRO)",,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SME,CEU,CEU,Municipal,CEU (JARDIM SAO PEDRO),,,355030847,José Bonifácio,Itaquera,Leste
+SME,CEU,CEU,Municipal,CEU (LAJEADO),,,355030896,Lajeado,Guaianases,Leste
+SME,CEU,CEU,Municipal,CEU (JARDIM HELENA),,,355030847,José Bonifácio,Itaquera,Leste
+SME,CEU,CEU,Municipal,"CEU (CIDADE ANTONIO ESTEVAO DE CARVALHO, CIDADE ANTÔNIO ESTEVÃO D)",,,355030837,Itaquera,Itaquera,Leste
+SME,CEU,CEU,Municipal,CEU (CHACARA DONA OLIVIA),,,355030836,Itaim Paulista,Itaim Paulista,Leste
+SME,CEU,CEU,Municipal,CEU (JARDIM SAO VICENTE),,,355030874,São Miguel,São Miguel,Leste
+SME,CEU,CEU,Municipal,CEU (ITAIM PAULISTA),,,355030884,Vila Curuçá,Itaim Paulista,Leste
+SME,CEU,CEU,Municipal,CEU (JARDIM CELIA),,,355030844,Jardim Helena,São Miguel,Leste
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab Galeria Olido,,,355030866,República,Sé,Centro
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab Centro de Formação Cultural Cidade Tiradentes,,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab Chácara do Jockey,,,355030894,Vila Sônia,Butantã,Oeste
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab CEU Heliopolis,,,355030868,Sacomã,Ipiranga,Sul
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab Vila Itororo,,,355030807,Bela Vista,Sé,Centro
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab Centro Cultural Sao Paulo,,,355030849,Liberdade,Sé,Centro
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab CEU Parque Anhanguera,,,355030803,Anhanguera,Perus,Norte
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab Centro Cultural da Juventude,,,355030813,Cachoeirinha,Casa Verde/Cachoeirinha,Norte
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab CEU Tres Pontes,,,355030844,Jardim Helena,São Miguel,Leste
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab Casa da Memoria de Itaquera,,,355030837,Itaquera,Itaquera,Leste
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab Centro Cultural da Penha,,,355030859,Penha,Penha,Leste
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab Sao Joaquim - Guarapiranga,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab CEU Vila Rubi,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+SMIT,Fab Lab,Fab Lab,Municipal,Fab Lab CEU Alvarenga,,,355030858,Pedreira,Cidade Ademar,Sul
+SMIT,Telecentro,Telecentro,Municipal,26 de Julho,,,355030876,Sapopemba,Sapopemba,Leste
+SMIT,Telecentro,Telecentro,Municipal,ACDEM,,,355030828,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+SMIT,Telecentro,Telecentro,Municipal,ACDEM III - São Francisco,,,355030828,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+SMIT,Telecentro,Telecentro,Municipal,Acessa Cio da Terra,,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,Acessa Criança Feliz,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,Acessa Jardim Verônia,,,355030828,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+SMIT,Telecentro,Telecentro,Municipal,Acessa Savic Digilab,,,355030882,Tucuruvi,Santana/Tucuruvi,Norte
+SMIT,Telecentro,Telecentro,Municipal,Acessa Turma da Touca,,,355030817,Campo Limpo,Campo Limpo,Sul
+SMIT,Telecentro,Telecentro,Municipal,Acessa Unas Lagoa,,,355030868,Sacomã,Ipiranga,Sul
+SMIT,Telecentro,Telecentro,Municipal,Alegria de Viver,,,355030842,Jaraguá,Pirituba,Norte
+SMIT,Telecentro,Telecentro,Municipal,Jô Clemente,,,355030890,Vila Mariana,Vila Mariana,Sul
+SMIT,Telecentro,Telecentro,Municipal,Aquarela - Guaianazes,,,355030831,Guaianases,Guaianases,Leste
+SMIT,Telecentro,Telecentro,Municipal,Aquarela - Parque Central,,,355030831,Guaianases,Guaianases,Leste
+SMIT,Telecentro,Telecentro,Municipal,Batuquedum,,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,Bezerra de Menezes,,,355030890,Vila Mariana,Vila Mariana,Sul
+SMIT,Telecentro,Telecentro,Municipal,Bom Jesus Digilab,,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,Brasilândia B-3,,,355030842,Jaraguá,Pirituba,Norte
+SMIT,Telecentro,Telecentro,Municipal,Cantinho Feliz,,,355030877,Saúde,Vila Mariana,Sul
+SMIT,Telecentro,Telecentro,Municipal,Cáritas - Sta Maria Goretti,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,Castro Alves Digilab,,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMIT,Telecentro,Telecentro,Municipal,CDC MAC,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+SMIT,Telecentro,Telecentro,Municipal,CDC Parque Veredas,,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMIT,Telecentro,Telecentro,Municipal,Clube Escola Loureço Cabrera - Acezos,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+SMIT,Telecentro,Telecentro,Municipal,Conjunto Garagem,,,355030887,Vila Jacuí,São Miguel,Leste
+SMIT,Telecentro,Telecentro,Municipal,Conquistando um Espaço,,,355030838,Jabaquara,Jabaquara,Sul
+SMIT,Telecentro,Telecentro,Municipal,CPS Bororó,,,355030830,Grajaú,Capela do Socorro,Sul
+SMIT,Telecentro,Telecentro,Municipal,Dom Bosco I,,,355030837,Itaquera,Itaquera,Leste
+SMIT,Telecentro,Telecentro,Municipal,Dom Bosco II,,,355030837,Itaquera,Itaquera,Leste
+SMIT,Telecentro,Telecentro,Municipal,Estrela Nova,,,355030817,Campo Limpo,Campo Limpo,Sul
+SMIT,Telecentro,Telecentro,Municipal,Fim de Semana,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,Fórum dos Mutirões,,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMIT,Telecentro,Telecentro,Municipal,Instituto Cio da Terra,,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,Jardim Autódromo,,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMIT,Telecentro,Telecentro,Municipal,Jardim Coimbra,,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,Jardim Nova Vitória,,,355030833,Iguatemi,São Mateus,Leste
+SMIT,Telecentro,Telecentro,Municipal,Lar Ditoso,,,355030847,José Bonifácio,Itaquera,Leste
+SMIT,Telecentro,Telecentro,Municipal,Probrasil,,,355030855,Parelheiros,Parelheiros,Sul
+SMIT,Telecentro,Telecentro,Municipal,PROPAV,,,355030842,Jaraguá,Pirituba,Norte
+SMIT,Telecentro,Telecentro,Municipal,Reciclar,,,355030875,São Rafael,São Mateus,Leste
+SMIT,Telecentro,Telecentro,Municipal,SAMPAV,,,355030836,Itaim Paulista,Itaim Paulista,Leste
+SMIT,Telecentro,Telecentro,Municipal,Sobei,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+SMIT,Telecentro,Telecentro,Municipal,Unas Mina Digilab,,,355030868,Sacomã,Ipiranga,Sul
+SMIT,Telecentro,Telecentro,Municipal,Unibes Digilab,,,355030809,Bom Retiro,Sé,Centro
+SMIT,Telecentro,Telecentro,Municipal,Vila Carioca,,,355030834,Ipiranga,Ipiranga,Sul
+SMIT,Telecentro,Telecentro,Municipal,Vila Medeiros,,,355030892,Vila Medeiros,Vila Maria/Vila Guilherme,Norte
+SMIT,Telecentro,Telecentro,Municipal,Vivendo e Aprendendo,,,355030874,São Miguel,São Miguel,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Helena Silveira,,,355030817,Campo Limpo,Campo Limpo,Sul
+SMIT,Telecentro,Telecentro,Municipal,Arthur Alvim,,,355030805,Artur Alvim,Penha,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Afonso Schmidt,,,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Álvares de Azevedo,,,355030889,Vila Maria,Vila Maria/Vila Guilherme,Norte
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Amadeu Amaral,,,355030827,Cursino,Ipiranga,Sul
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Castro Alves,,,355030868,Sacomã,Ipiranga,Sul
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Érico Veríssimo,,,355030842,Jaraguá,Pirituba,Norte
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Gilberto Freyre,,,355030876,Sapopemba,Sapopemba,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Jamil Almansur Haddad,,,355030896,Lajeado,Guaianases,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca José Mauro de Vasconcelos,,,355030839,Jaçanã,Jaçanã/Tremembé,Norte
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Lenyra Fraccaroli,,,355030820,Carrão,Aricanduva/Formosa/Carrão,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Malba Tahan,,,355030879,Socorro,Capela do Socorro,Sul
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Nuto Sant'Anna,,,355030870,Santana,Santana/Tucuruvi,Norte
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Padre José de Anchieta,,,355030861,Perus,Perus,Norte
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Paulo Sérgio Duarte Milliet,,,355030801,Água Rasa,Mooca,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Pedro Nava,,,355030851,Mandaqui,Santana/Tucuruvi,Norte
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Prefeito Prestes Maia,,,355030871,Santo Amaro,Santo Amaro,Sul
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Prof. Arnaldo Magalhães Giácomo,,,355030880,Tatuapé,Mooca,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Ricardo Ramos,,,355030893,Vila Prudente,Vila Prudente,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Sérgio Buarque de Holanda,,,355030837,Itaquera,Itaquera,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Thales Castanho de Andrade,,,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Vicente Paulo Guimarães,,,355030884,Vila Curuçá,Itaim Paulista,Leste
+SMIT,Telecentro,Telecentro,Municipal,Centro de Formação Cultural Cid. Tiradentes,,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU Alto Alegre,,,355030833,Iguatemi,São Mateus,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU Caminho do Mar,,,355030838,Jabaquara,Jabaquara,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU Cantos do Amanhecer,,,355030819,Capão Redondo,Campo Limpo,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU Feitiço da Vila,,,355030819,Capão Redondo,Campo Limpo,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU Guarapiranga,,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU Inácio Monteiro,,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU Jaguaré,,,355030841,Jaguaré,Lapa,Oeste
+SMIT,Telecentro,Telecentro,Municipal,CEU Lajeado,,,355030896,Lajeado,Guaianases,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU Parque Anhanguera,,,355030803,Anhanguera,Perus,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU Paz,,,355030811,Brasilândia,Freguesia/Brasilândia,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU Sapopemba,,,355030876,Sapopemba,Sapopemba,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Água Azul,,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Alvarenga,,,355030858,Pedreira,Cidade Ademar,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Aricanduva,,,355030824,Cidade Lider,Itaquera,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Azul da Cor do Mar,,,355030837,Itaquera,Itaquera,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Butantã,,,355030867,Rio Pequeno,Butantã,Oeste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Campo Limpo,,,355030817,Campo Limpo,Campo Limpo,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Capão Redondo,,,355030819,Capão Redondo,Campo Limpo,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Casa Blanca,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Cidade Dutra,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Jaçanã,,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Jambeiro,,,355030896,Lajeado,Guaianases,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Jardim Paulistano,,,355030811,Brasilândia,Freguesia/Brasilândia,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Meninos,,,355030868,Sacomã,Ipiranga,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Navegantes,,,355030830,Grajaú,Capela do Socorro,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Paraisópolis,,,355030883,Vila Andrade,Campo Limpo,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Parelheiros,,,355030855,Parelheiros,Parelheiros,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Parque Bristol,,,355030868,Sacomã,Ipiranga,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Parque Veredas,,,355030836,Itaim Paulista,Itaim Paulista,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Pêra Marmelo,,,355030842,Jaraguá,Pirituba,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Perus,,,355030861,Perus,Perus,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Quinta do Sol,,,355030818,Cangaiba,Penha,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Rosa da China,,,355030876,Sapopemba,Sapopemba,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB São Mateus,,,355030833,Iguatemi,São Mateus,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB São Rafael,,,355030875,São Rafael,São Mateus,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Tiquatira,,,355030859,Penha,Penha,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Três Lagos,,,355030830,Grajaú,Capela do Socorro,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Vila Atlântica,,,355030895,São Domingos,Pirituba,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Vila Curuçá,,,355030884,Vila Curuçá,Itaim Paulista,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Vila do Sol,,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU Vila Rubi,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+SMIT,Telecentro,Telecentro,Municipal,Telecentro Praça do Bambuzal,,,355030843,Jardim Ângela,M'Boi Mirim,Sul
+SMIT,Telecentro,Telecentro,Municipal,Telecentro Sacomá,,,355030868,Sacomã,Ipiranga,Sul
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Paulo Setúbal,,,355030885,Vila Formosa,Aricanduva/Formosa/Carrão,Leste
+SMIT,Telecentro,Telecentro,Municipal,Centro de Referencia e Cidadania do Idoso - CRECI,,,355030866,República,Sé,Centro
+SMIT,Telecentro,Telecentro,Municipal,CEU Três Pontes,,,355030844,Jardim Helena,São Miguel,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Formosa,,,355030804,Aricanduva,Aricanduva/Formosa/Carrão,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU UAB Parque São Carlos,,,355030887,Vila Jacuí,São Miguel,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Affonso Taunay,,,355030853,Mooca,Mooca,Leste
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Infanto Juvenil Moteiro Lobato,,,355030826,Consolação,Sé,Centro
+SMIT,Telecentro,Telecentro,Municipal,Biblioteca Mario Schemberg,,,355030848,Lapa,Lapa,Oeste
+SMIT,Telecentro,Telecentro,Municipal,Casa da Mulher Paulistana,,,355030830,Grajaú,Capela do Socorro,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU Arthur Alvim,,,355030805,Artur Alvim,Penha,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU Barro Branco - Cidade Tiradentes,,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU Coreto de Taipas,,,355030842,Jaraguá,Pirituba,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU Freguesia do Ó,,,355030829,Freguesia do Ó,Freguesia/Brasilândia,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU Heliópolis,,,355030868,Sacomã,Ipiranga,Sul
+SMIT,Telecentro,Telecentro,Municipal,CEU Montserrat - Carrão/Tatuapé,,,355030880,Tatuapé,Mooca,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU Parque do Carmo,,,355030857,Parque do Carmo,Itaquera,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU Parque Novo Mundo,,,355030889,Vila Maria,Vila Maria/Vila Guilherme,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU São Miguel,,,355030874,São Miguel,São Miguel,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU São Pedro - José Bonifácio,,,355030847,José Bonifácio,Itaquera,Leste
+SMIT,Telecentro,Telecentro,Municipal,CEU Pinheirinho Luis Gama,,,355030842,Jaraguá,Pirituba,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU Tremembé,,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMIT,Telecentro,Telecentro,Municipal,CEU UIRAPURU,,,355030865,Raposo Tavares,Butantã,Oeste
+SMIT,Telecentro,Telecentro,Municipal,CEU Vila Alpina/Vila Prudente,,,355030893,Vila Prudente,Vila Prudente,Leste
+SMIT,Telecentro,Telecentro,Municipal,Espaço LGBTQIA - Casa Verde - ACESD,,,355030821,Casa Verde,Casa Verde/Cachoeirinha,Norte
+SMIT,Telecentro,Telecentro,Municipal,ESPAÇO POLO CULTURAL DA TERCEIRA  Cambuci,,,355030814,Cambuci,Sé,Centro
+SMIT,Telecentro,Telecentro,Municipal,Orgulho LGBTQAI - São Miguel Paulista - Parceira SMDHC -  ACESD,,,355030874,São Miguel,São Miguel,Leste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP M'Boi Mirim,,,355030846,Jardim São Luís,M'Boi Mirim,Sul
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Três Lagos,,,355030830,Grajaú,Capela do Socorro,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,SAMPACAST  LAPA,,,355030848,Lapa,Lapa,Oeste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Ipiranga,,,355030827,Cursino,Ipiranga,Sul
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Butantã,,,355030894,Vila Sônia,Butantã,Oeste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Mulher - Santo Amaro (uso exclusivo para mulheres),,,355030871,Santo Amaro,Santo Amaro,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP São Miguel Paulista,,,355030887,Vila Jacuí,São Miguel,Leste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Heliópolis,,,355030868,Sacomã,Ipiranga,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,SAMPACAST  PINHEIRO,,,355030862,Pinheiros,Pinheiros,Oeste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Vila Prudente,,,355030872,São Lucas,Vila Prudente,Leste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Taipas,,,355030842,Jaraguá,Pirituba,Norte
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Cate Central,,,355030866,República,Sé,Centro
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Parque Novo Mundo,,,355030889,Vila Maria,Vila Maria/Vila Guilherme,Norte
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Capela do Socorro,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Vergueiro,,,355030849,Liberdade,Sé,Centro
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA São Miguel,,,355030887,Vila Jacuí,São Miguel,Leste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Jardim Edite,,,355030835,Itaim Bibi,Pinheiros,Oeste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Cidade Tiradentes,,,355030847,José Bonifácio,Itaquera,Leste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,SEBRAE ER Sul,,,355030871,Santo Amaro,Santo Amaro,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Jabaquara,,,355030838,Jabaquara,Jabaquara,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Freguesia do Ó / Brasilândia,,,355030813,Cachoeirinha,Casa Verde/Cachoeirinha,Norte
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Penha,,,355030859,Penha,Penha,Leste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Cidade Ademar,,,355030816,Campo Grande,Santo Amaro,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Itaim Paulista,,,355030884,Vila Curuçá,Itaim Paulista,Leste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Jaçanã,,,355030839,Jaçanã,Jaçanã/Tremembé,Norte
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Subprefeitura Sapopemba,,,355030876,Sapopemba,Sapopemba,Leste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP São Mateus,,,355030873,São Mateus,São Mateus,Leste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Ermelino Matarazzo,,,355030828,Ermelino Matarazzo,Ermelino Matarazzo,Leste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Parelheiros,,,355030855,Parelheiros,Parelheiros,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,SAMPACAST SÃO MIGUEL,,,355030887,Vila Jacuí,São Miguel,Leste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,SAMPACAST  HELIÓPOLIS,,,355030868,Sacomã,Ipiranga,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Parelheiros,,,355030855,Parelheiros,Parelheiros,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Butantã,,,355030894,Vila Sônia,Butantã,Oeste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,HUB Green Sampa - Centro de Inovação Verde Bruno Covas,,,355030862,Pinheiros,Pinheiros,Oeste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Santana/Tucuruvi,,,355030882,Tucuruvi,Santana/Tucuruvi,Norte
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,SAMPACAST  VERGUEIRO,,,355030849,Liberdade,Sé,Centro
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Itaquera,,,355030837,Itaquera,Itaquera,Leste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Grajaú,,,355030830,Grajaú,Capela do Socorro,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Campo Limpo,,,355030883,Vila Andrade,Campo Limpo,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Perus/Anhanguera,,,355030861,Perus,Perus,Norte
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Cachoeirinha,,,355030813,Cachoeirinha,Casa Verde/Cachoeirinha,Norte
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Lapa,,,355030848,Lapa,Lapa,Oeste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Centro,,,355030866,República,Sé,Centro
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Pinheirinho D'água,,,355030842,Jaraguá,Pirituba,Norte
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Pinheiros,,,355030862,Pinheiros,Pinheiros,Oeste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Casa Verde,,,355030821,Casa Verde,Casa Verde/Cachoeirinha,Norte
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,SEBRAE ER Centro,,,355030866,República,Sé,Centro
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Vila Mariana,,,355030890,Vila Mariana,Vila Mariana,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Itaquera,,,355030824,Cidade Lider,Itaquera,Leste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Cidade Tiradentes,,,355030825,Cidade Tiradentes,Cidade Tiradentes,Leste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Pirituba,,,355030863,Pirituba,Pirituba,Norte
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Mooca,,,355030853,Mooca,Mooca,Leste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Interlagos,,,355030879,Socorro,Capela do Socorro,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Guaianases,,,355030896,Lajeado,Guaianases,Leste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Vila Guilherme/Vila Maria,,,355030889,Vila Maria,Vila Maria/Vila Guilherme,Norte
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,CIC Jaraguá,,,355030842,Jaraguá,Pirituba,Norte
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Sé,,,355030878,Sé,Sé,Centro
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Santo Amaro,,,355030871,Santo Amaro,Santo Amaro,Sul
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Unidade Ade Sampa - Brás,,,355030810,Brás,Mooca,Leste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Green Sampa (Pinheiros),,,355030862,Pinheiros,Pinheiros,Oeste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Aricanduva,,,355030824,Cidade Lider,Itaquera,Leste
+SMDET/Adesampa,Atendimento ao empreendedor,Atendimento,Municipal,Descomplica SP Lapa,,,355030848,Lapa,Lapa,Oeste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Jaçanã,,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Vila Curuçá,,,355030884,Vila Curuçá,Itaim Paulista,Leste
+SMDET/Adesampa,Teia (coworking público),Teia,Municipal,TEIA Perus,,,355030861,Perus,Perus,Norte
+SMTUR,Atrativo turístico,Cultura e lazer,—,Pina Luz,,,355030809,Bom Retiro,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Beco do Aprendiz,,,355030862,Pinheiros,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Templo religioso,—,Catedral Metropolitana Ortodoxa,,,355030890,Vila Mariana,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Compras,—,Ceagesp,,,355030888,Vila Leopoldina,Lapa,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu do Futebol,,,355030826,Consolação,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu Brasileiro da Escultura (MuBE),,,355030862,Pinheiros,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Pavilhão Japonês,,,355030832,Moema,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Estádio Cícero Pompeu de Toledo - MorumBIS,,,355030854,Morumbi,Butantã,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Instituto Moreira Salles,,,355030826,Consolação,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Igreja das Chagas do Seraphico Pai São Francisco,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Autódromo de Interlagos,,,355030823,Cidade Dutra,Capela do Socorro,Sul
+SMTUR,Atrativo turístico,Templo religioso,—,Igreja São José de Anchieta,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Instituto Itaú Cultural,,,355030890,Vila Mariana,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Obelisco Mausoléu aos Heróis de 32,,,355030832,Moema,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Casa do Grito,,,355030834,Ipiranga,Ipiranga,Sul
+SMTUR,Atrativo turístico,Natureza,—,Parque Villa-Lobos,,,355030802,Alto de Pinheiros,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Palácio da Justiça,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Catedral Metropolitana Nossa Senhora da Assunção e São Paulo - Catedral da Sé,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Parque Prefeito Mário Covas,,,355030845,Jardim Paulista,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu Afro Brasil,,,355030832,Moema,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Theatro Municipal,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Praça do Patriarca,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Allianz Parque,,,355030860,Perdizes,Lapa,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Cemitério da Consolação,,,355030826,Consolação,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Parque da Água Branca,,,355030806,Barra Funda,Lapa,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Edifício Matarazzo - Prefeitura de São Paulo,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Sampa Sky,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Praça Benedito Calixto,,,355030845,Jardim Paulista,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Monumento a Pedro Álvares de Cabral,,,355030832,Moema,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Natureza,—,Parque Trianon - Tenente Siqueira Campos,,,355030845,Jardim Paulista,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Edifício Altino Arantes - Farol Santander,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Parque do Povo - Mário Pimenta Camargo,,,355030835,Itaim Bibi,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Monumento à Duque de Caxias,,,355030869,Santa Cecília,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Roda Rico,,,355030802,Alto de Pinheiros,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Natureza,—,Parque Independência,,,355030834,Ipiranga,Ipiranga,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Pateo do Collegio,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Planetário Professor Acácio Riberi - Planetário Municipal do Carmo,,,355030857,Parque do Carmo,Itaquera,Leste
+SMTUR,Atrativo turístico,Natureza,—,Parque Estadual da Cantareira (Núcleo Pedra Grande),,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMTUR,Atrativo turístico,Cultura e lazer,—,Caixa Cultural,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu da Língua Portuguesa,,,355030809,Bom Retiro,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Igreja de São Cristovão,,,355030809,Bom Retiro,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Cinemateca Brasileira,,,355030890,Vila Mariana,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Natureza,—,Parque da Independência,,,355030834,Ipiranga,Ipiranga,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Largo São Francisco,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Compras,—,Rua 25 de Março,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Sala São Paulo,,,355030809,Bom Retiro,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Jardim Botânico,,,355030827,Cursino,Ipiranga,Sul
+SMTUR,Atrativo turístico,Natureza,—,Polo de Ecoturismo de São Paulo,,,355030855,Parelheiros,Parelheiros,Sul
+SMTUR,Atrativo turístico,Natureza,—,Parque Estadual da Serra do Mar - Núcleo Curucutu,,,355030852,Marsilac,Parelheiros,Sul
+SMTUR,Atrativo turístico,Compras,—,Galeria do Rock,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Aquário de São Paulo,,,355030834,Ipiranga,Ipiranga,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Instituto Tomie Ohtake,,,355030862,Pinheiros,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Compras,—,Mercado Municipal,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Casa das Rosas,,,355030890,Vila Mariana,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Natureza,—,Parque da Juventude,,,355030870,Santana,Santana/Tucuruvi,Norte
+SMTUR,Atrativo turístico,Templo religioso,—,Mosteiro de São Bento,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Pina Contemporânea,,,355030809,Bom Retiro,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Estação Pinacoteca,,,355030809,Bom Retiro,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu Catavento,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Parque Ibirapuera,,,355030832,Moema,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Japan House,,,355030807,Bela Vista,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Neo Química Arena,,,355030837,Itaquera,Itaquera,Leste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu de Arte Moderna - MAM,,,355030832,Moema,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Templo religioso,—,Capela Nossa Senhora dos Aflitos,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu das Favelas,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Planetário Professor Aristóteles Orsini - Planetário do Ibirapuera,,,355030832,Moema,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Palácio dos Bandeirantes,,,355030835,Itaim Bibi,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Centro Cultural Banco do Brasil,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Igreja da Ordem Terceira do Carmo,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Parque Augusta - Prefeito Bruno Covas,,,355030826,Consolação,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Biblioteca de São Paulo,,,355030870,Santana,Santana/Tucuruvi,Norte
+SMTUR,Atrativo turístico,Natureza,—,Parque Estadual da Cantareira,,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMTUR,Atrativo turístico,Templo religioso,—,Igreja Nossa Senhora da Consolação,,,355030826,Consolação,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Mosteiro da Luz e Igreja de São Frei Galvão,,,355030809,Bom Retiro,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Monumento à Independência,,,355030834,Ipiranga,Ipiranga,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Beco do Batman,,,355030862,Pinheiros,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Templo religioso,—,Igreja de Santo Antônio,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Monumento a Ramos de Azevedo,,,355030812,Butantã,Butantã,Oeste
+SMTUR,Atrativo turístico,Templo religioso,—,Igreja Nossa Senhora do Rosário dos Homens Pretos,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Paróquia Nossa Senhora do Brasil,,,355030845,Jardim Paulista,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Natureza,—,Praça Ramos de Azevedo,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Casa Modernista,,,355030890,Vila Mariana,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Natureza,—,Parque Jardim da Luz,,,355030809,Bom Retiro,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Edifício Copan,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Parque da Aclimação,,,355030849,Liberdade,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu da Imigração do Estado de São Paulo,,,355030853,Mooca,Mooca,Leste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Vale do Anhangabaú,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Monumento às Bandeiras,,,355030832,Moema,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Edifício Itália,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu da Imagem e do Som (MIS),,,355030862,Pinheiros,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Natureza,—,Praça Liberdade África-Japão - Praça da Liberdade,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu do Ipiranga ,,,355030834,Ipiranga,Ipiranga,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Estação da Luz,,,355030809,Bom Retiro,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Praça Pôr do Sol,,,355030802,Alto de Pinheiros,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Natureza,—,Parque Estadual Alberto Löefgren - Horto Florestal,,,355030851,Mandaqui,Santana/Tucuruvi,Norte
+SMTUR,Atrativo turístico,Cultura e lazer,—,Conjunto Nacional,,,355030845,Jardim Paulista,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Templo religioso,—,Capela Santa Cruz das Almas dos Enforcados,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Compras,—,Rua Oscar Freire,,,355030845,Jardim Paulista,Pinheiros,Oeste
+SMTUR,Atrativo turístico,Cultura e lazer,—,Auditório do Ibirapuera,,,355030832,Moema,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu Anchieta,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Obelisco do Piques,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Pólo Cultural e Esportivo Grande Otelo - Sambódromo,,,355030870,Santana,Santana/Tucuruvi,Norte
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu de Arte Sacra,,,355030809,Bom Retiro,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Mesquita Brasil,,,355030814,Cambuci,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Praça da Sé,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Praça da República,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Parque Burle Marx,,,355030883,Vila Andrade,Campo Limpo,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Distrito Anhembi,,,355030870,Santana,Santana/Tucuruvi,Norte
+SMTUR,Atrativo turístico,Cultura e lazer,—,Edifício Martinelli,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Igreja Nossa Senhora da Paz,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Santuário Mãe de Deus - Theotókos,,,355030816,Campo Grande,Santo Amaro,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Centro Cultural São Paulo,,,355030849,Liberdade,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Igreja Nossa Senhora da Boa Morte,,,355030878,Sé,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Parque Buenos Aires,,,355030826,Consolação,Sé,Centro
+SMTUR,Atrativo turístico,Templo religioso,—,Igreja de Santa Ifigênia,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Parque Estadual da Cantareira (Núcleo Engordador),,,355030881,Tremembé,Jaçanã/Tremembé,Norte
+SMTUR,Atrativo turístico,Natureza,—,Parque do Carmo - Olavo Egydio Setúbal,,,355030857,Parque do Carmo,Itaquera,Leste
+SMTUR,Atrativo turístico,Cultura e lazer,—,MASP - Museu de Arte de São Paulo,,,355030807,Bela Vista,Sé,Centro
+SMTUR,Atrativo turístico,Cultura e lazer,—,Museu de Arte Contemporânea MAC - USP,,,355030832,Moema,Vila Mariana,Sul
+SMTUR,Atrativo turístico,Cultura e lazer,—,Praça das Artes,,,355030866,República,Sé,Centro
+SMTUR,Atrativo turístico,Natureza,—,Praça Franklin Roosevelt,,,355030866,República,Sé,Centro
